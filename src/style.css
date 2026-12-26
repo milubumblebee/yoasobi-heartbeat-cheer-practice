@@ -917,7 +917,7 @@ dialog::backdrop {
   }
   main {
     grid-template-columns: 100%;
-    grid-template-rows: 54% minmax(0, 1fr);
+    grid-template-rows: min(54%, calc(100% - 280px)) minmax(0, 1fr);
     gap: 6px;
     padding: 6px 10px;
   }
@@ -1241,9 +1241,14 @@ dialog::backdrop {
 }
 
 /* Stable positions let singers follow one part throughout a response. */
+.vocal-grid {
+  display: grid;
+  gap: inherit;
+}
 .spotlights {
   margin: 4px 18px 12px;
-  display: grid;
+  display: flex;
+  flex-direction: column;
   gap: 7px;
   flex-shrink: 0;
 }
@@ -1392,9 +1397,12 @@ dialog::backdrop {
   .spotlights {
     flex: 1;
     min-height: 0;
+    margin: 4px 7px 7px;
+  }
+  .vocal-grid {
+    flex: 1;
     grid-template-rows: repeat(3, minmax(min-content, 1fr));
     overflow: auto;
-    margin: 4px 7px 7px;
   }
   .spot {
     min-height: 42px;

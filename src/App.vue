@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import ClapCue from './ClapCue.vue';
 import {
   computed,
   ref,
@@ -484,45 +485,48 @@ useEventListener(window, 'keydown', (e) => {
           </button>
         </div>
         <div v-show="!browsing" class="spotlights" aria-label="分部進唱提示">
-          <div
-            v-for="spot in spots"
-            :key="spot.voice"
-            class="spot"
-            :class="[
-              spot.voice,
-              {
-                on: spot.live,
-                muted: side !== 'all' && side !== spot.voice,
-                soon: !spot.live && spot.countdown > 0 && spot.countdown <= 3,
-              },
-            ]"
-          >
-            <div class="voice">
-              <b>{{ spot.voice === 'lead' ? '主唱' : roles[spot.voice] }}</b>
-              <span v-if="spot.live"><AudioLines />進唱</span>
-              <span v-else-if="spot.countdown > 0 && spot.countdown <= 3"
-                >{{ spot.countdown }} 秒</span
-              >
-              <span v-else>{{
-                spot.lines.length ? clock(spot.lines[0].start) : '結束'
-              }}</span>
-            </div>
-            <div class="phrases">
-              <button
-                v-for="phrase in spot.lines"
-                :key="phrase.row.id + '/' + phrase.index"
-                @click="goToPhrase(phrase.start)"
-                :aria-label="roles[spot.voice] + ' 定位 ' + phrase.text"
-                :title="'定位 ' + phrase.text"
-              >
-                <strong lang="ja">{{ phrase.text }}</strong>
-                <small v-if="rom && phrase.rom && phrase.rom !== phrase.text">{{
-                  phrase.rom
-                }}</small>
-              </button>
-              <span v-if="!spot.lines.length">—</span>
+          <div class="vocal-grid">
+            <div
+              v-for="spot in spots"
+              :key="spot.voice"
+              class="spot"
+              :class="[
+                spot.voice,
+                {
+                  on: spot.live,
+                  muted: side !== 'all' && side !== spot.voice,
+                  soon: !spot.live && spot.countdown > 0 && spot.countdown <= 3,
+                },
+              ]"
+            >
+              <div class="voice">
+                <b>{{ spot.voice === 'lead' ? '主唱' : roles[spot.voice] }}</b>
+                <span v-if="spot.live"><AudioLines />進唱</span>
+                <span v-else-if="spot.countdown > 0 && spot.countdown <= 3"
+                  >{{ spot.countdown }} 秒</span
+                >
+                <span v-else>{{
+                  spot.lines.length ? clock(spot.lines[0].start) : '結束'
+                }}</span>
+              </div>
+              <div class="phrases">
+                <button
+                  v-for="phrase in spot.lines"
+                  :key="phrase.row.id + '/' + phrase.index"
+                  @click="goToPhrase(phrase.start)"
+                  :aria-label="roles[spot.voice] + ' 定位 ' + phrase.text"
+                  :title="'定位 ' + phrase.text"
+                >
+                  <strong lang="ja">{{ phrase.text }}</strong>
+                  <small v-if="rom && phrase.rom && phrase.rom !== phrase.text">{{
+                    phrase.rom
+                  }}</small>
+                </button>
+                <span v-if="!spot.lines.length">—</span>
+              </div>
             </div>
           </div>
+          <ClapCue :time="now" />
         </div>
         <div ref="list" class="lines" @wheel="scroll" @touchmove="scroll">
           <div

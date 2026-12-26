@@ -22,6 +22,10 @@ import {
   type Line,
   type Lanes,
 } from './voices';
+import ClapEditor from './ClapEditor.vue';
+const clapTab = ref(false);
+const clapBusy = ref(false);
+const clapEditor = ref<InstanceType<typeof ClapEditor>>();
 import { defaults } from './defaults';
 const props = defineProps<{
   sheet: Row[];
@@ -273,7 +277,12 @@ function locate() {
 }
 function close() {
   if (invalid.value.length) {
-    go(invalid.value[0].id);
+    clapTab.value = false;
+    nextTick(() => go(invalid.value[0].id));
+    return;
+  }
+  if (clapEditor.value?.mayClose() === false) {
+    clapTab.value = true;
     return;
   }
   emit('close');
@@ -314,15 +323,44 @@ watch(
 <template>
   <section class="editor lyrics">
     <div class="edit-title">
-      <strong>全曲校正</strong><span>{{ rawTime.toFixed(2) }} 秒</span>
+      <button
+        :disabled="clapBusy"
+        :aria-pressed="!clapTab"
+        @click="clapTab = false"
+      >
+        歌詞校正
+      </button>
+      <button
+        :disabled="saving"
+        :aria-pressed="clapTab"
+        @click="clapTab = true"
+      >
+        拍手校正</button
+      ><span>{{ rawTime.toFixed(2) }} 秒</span>
       <div class="grow" />
-      <button v-if="invalid.length" class="warning" @click="go(invalid[0].id)">
+      <button
+        v-if="invalid.length && !clapTab"
+        class="warning"
+        @click="go(invalid[0].id)"
+      >
         {{ invalid.length }} 句待修正
       </button>
-      <small v-else>草稿自動儲存</small>
-      <button :disabled="saving" @click="close" class="done">完成</button>
+      <small v-else-if="!clapTab">草稿自動儲存</small>
+      <button :disabled="saving || clapBusy" @click="close" class="done">
+        完成
+      </button>
     </div>
-    <div class="project-save">
+    <ClapEditor
+      ref="clapEditor"
+      v-show="clapTab"
+      :visible="clapTab"
+      :now="now"
+      :loop="loop"
+      :offset="offset"
+      @busy="clapBusy = $event"
+      @listen="(start, end) => emit('listen', start, end)"
+    />
+    <div v-show="!clapTab" class="project-save">
       <button
         class="done"
         :disabled="saving || !!invalid.length || !!split"
@@ -338,7 +376,7 @@ watch(
             : result || '寫入 src/song.json'
       }}</small>
     </div>
-    <div class="edit-nav">
+    <div v-show="!clapTab" class="edit-nav">
       <select
         aria-label="跳到歌詞"
         :value="focused"
@@ -357,6 +395,7 @@ watch(
     </div>
     <div
       class="book"
+      v-show="!clapTab"
       :inert="saving"
       ref="editor"
       @wheel="following = false"
@@ -567,8 +606,19 @@ watch(
 .edit-title {
   padding: 12px 14px 4px;
 }
-.edit-title strong {
-  font-size: 17px;
+.edit-title {
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.edit-title button {
+  padding: 4px 7px;
+  font-size: 13px;
+  min-height: 32px;
+}
+@media (max-width: 1000px) {
+  .edit-title small {
+    display: none;
+  }
 }
 .edit-title span,
 .heading b {
