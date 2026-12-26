@@ -6,6 +6,7 @@ import {
   watch,
   nextTick,
   onMounted,
+  onUnmounted,
   defineAsyncComponent,
   shallowRef,
 } from 'vue';
@@ -40,10 +41,15 @@ import {
   LocateFixed,
   LoaderCircle,
   Github,
+  MessageCircle,
+  CircleQuestionMark,
   HeartPulse,
 } from 'lucide-vue-next';
 import { clock, duration, links, modes, player } from './player';
 import { canEdit, defaults } from './defaults';
+const repository =
+  'https://github.com/milubumblebee/yoasobi-heartbeat-cheer-practice';
+const issuesUrl = repository + '/issues';
 const editingEnabled = !!canEdit;
 const Editor = canEdit
   ? defineAsyncComponent(() => import('./Editor.vue'))
@@ -227,7 +233,13 @@ function follow() {
   nextTick(center);
 }
 watch([idx, rom], () => nextTick(center));
-onMounted(center);
+const showHelpLabel = ref(true);
+let helpTimer: number;
+onMounted(() => {
+  center();
+  helpTimer = window.setTimeout(() => (showHelpLabel.value = false), 10_000);
+});
+onUnmounted(() => window.clearTimeout(helpTimer));
 useEventListener(window, 'resize', center);
 function jump(r: Row, pre = 0) {
   if (!r) return;
@@ -348,6 +360,16 @@ useEventListener(window, 'keydown', (e) => {
         Taipei Doom Cheer Practice <small>2027.01.09 — 01.10</small>
       </div>
       <div class="grow"></div>
+      <button
+        class="help-trigger"
+        :class="{ expanded: showHelpLabel }"
+        aria-label="練習時遇到問題嗎？"
+        aria-haspopup="dialog"
+        @click="show('回報問題')"
+      >
+        <span>練習時遇到問題嗎</span>
+        <CircleQuestionMark aria-hidden="true" />
+      </button>
       <button class="chip" @click="show('主題')" title="切換主題">
         <Palette /><span>{{ themes[theme as keyof typeof themes] }}</span
         ><ChevronDown />
@@ -360,7 +382,7 @@ useEventListener(window, 'keydown', (e) => {
       </button>
       <a
         class="github-link"
-        href="https://github.com/milubumblebee/yoasobi-heartbeat-cheer-practice"
+        :href="repository"
         target="_blank"
         rel="noopener noreferrer"
         title="在 GitHub 查看專案"
@@ -417,11 +439,7 @@ useEventListener(window, 'keydown', (e) => {
             </button>
           </div>
           <div class="stage" :class="{ bright: part === 'all' }">
-            <Arena
-              :theme="theme"
-              :part="part"
-              :ready="preparing?.part || ''"
-            />
+            <Arena :theme="theme" :part="part" :ready="preparing?.part || ''" />
           </div>
         </div>
         <div class="legend">
@@ -529,9 +547,10 @@ useEventListener(window, 'keydown', (e) => {
                   :title="'定位 ' + phrase.text"
                 >
                   <strong lang="ja">{{ phrase.text }}</strong>
-                  <small v-if="rom && phrase.rom && phrase.rom !== phrase.text">{{
-                    phrase.rom
-                  }}</small>
+                  <small
+                    v-if="rom && phrase.rom && phrase.rom !== phrase.text"
+                    >{{ phrase.rom }}</small
+                  >
                 </button>
                 <span v-if="!spot.lines.length">—</span>
               </div>
@@ -728,19 +747,42 @@ useEventListener(window, 'keydown', (e) => {
         </div>
       </div>
     </footer>
-    <dialog ref="dlg" aria-labelledby="heading">
+    <dialog
+      ref="dlg"
+      aria-labelledby="heading"
+      :aria-describedby="panel === '回報問題' ? 'issue-note' : undefined"
+    >
       <div class="top">
+        <MessageCircle v-if="panel === '回報問題'" aria-hidden="true" />
         <strong id="heading">{{
           panel === '設定'
             ? '練習設定'
             : panel === '音源'
               ? '練習音源'
-              : '選擇主題'
+              : panel === '回報問題'
+                ? '練習時遇到問題嗎？'
+                : '選擇主題'
         }}</strong>
         <div class="grow" />
         <button title="關閉" @click="dlg?.close()"><X /></button>
       </div>
       <div class="body">
+        <template v-if="panel === '回報問題'">
+          <p id="issue-note">
+            如果有任何問題，歡迎到 GitHub Issues
+            回報。若發現歌詞或拍手時間不準，請附上音源版本和歌曲時間，方便我們核對。
+          </p>
+          <div class="issue-actions">
+            <a :href="issuesUrl" target="_blank" rel="noopener noreferrer">
+              <Github aria-hidden="true" />前往 GitHub Issues<ExternalLink
+                aria-hidden="true"
+              />
+            </a>
+            <button class="primary" autofocus @click="dlg?.close()">
+              開始練習
+            </button>
+          </div>
+        </template>
         <template v-if="panel === '主題'"
           ><button
             class="choice"
@@ -828,7 +870,14 @@ useEventListener(window, 'keydown', (e) => {
             <a href="https://lrclib.net" target="_blank">LRCLIB 時間參考</a>
           </p>
         </template>
-        <p role="status">{{ message }}</p>
+        <a
+          v-if="panel === '設定'"
+          :href="issuesUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          >到 GitHub Issues 回報問題 <ExternalLink aria-hidden="true"
+        /></a>
+        <p v-if="panel !== '回報問題'" role="status">{{ message }}</p>
       </div>
     </dialog>
   </div>
