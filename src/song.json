@@ -17,7 +17,26 @@
     "rom": "Ooh-oh",
     "part": "hum",
     "cue": "",
-    "enter": 14.73
+    "enter": 14.73,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "Ooh-oh",
+          "start": 13.73,
+          "end": 18.32,
+          "rom": "Ooh-oh"
+        }
+      ],
+      "boy": [
+        {
+          "text": "Ooh-oh",
+          "start": 13.73,
+          "end": 18.32,
+          "rom": "Ooh-oh"
+        }
+      ]
+    }
   },
   {
     "id": 1,
@@ -27,7 +46,19 @@
     "rom": "Itsuka",
     "part": "lead",
     "cue": "",
-    "enter": 18.32
+    "enter": 18.32,
+    "lanes": {
+      "lead": [
+        {
+          "text": "いつか",
+          "start": 19.33,
+          "end": 19.8,
+          "rom": "Itsuka"
+        }
+      ],
+      "girl": [],
+      "boy": []
+    }
   },
   {
     "id": 2,
@@ -37,7 +68,19 @@
     "rom": "Kokoro ni mo nai karukuchi de",
     "part": "lead",
     "cue": "",
-    "enter": 19.65
+    "enter": 19.65,
+    "lanes": {
+      "lead": [
+        {
+          "text": "心にも無い軽口で",
+          "start": 19.98,
+          "end": 23.43,
+          "rom": "Kokoro ni mo nai karukuchi de"
+        }
+      ],
+      "girl": [],
+      "boy": []
+    }
   },
   {
     "id": 3,
@@ -47,7 +90,19 @@
     "rom": "Midari ni kimi o okorasete shimatta ne",
     "part": "lead",
     "cue": "",
-    "enter": 22.81
+    "enter": 22.81,
+    "lanes": {
+      "lead": [
+        {
+          "text": "みだりに君を怒らせてしまったね",
+          "start": 23.47,
+          "end": 29.03,
+          "rom": "Midari ni kimi o okorasete shimatta ne"
+        }
+      ],
+      "girl": [],
+      "boy": []
+    }
   },
   {
     "id": 4,
@@ -57,7 +112,19 @@
     "rom": "Gomen ne sae iidasenakatta",
     "part": "lead",
     "cue": "",
-    "enter": 28.49
+    "enter": 28.49,
+    "lanes": {
+      "lead": [
+        {
+          "text": "「ごめんね」さえ言い出せなかった",
+          "start": 29.41,
+          "end": 33.27,
+          "rom": "Gomen ne sae iidasenakatta"
+        }
+      ],
+      "girl": [],
+      "boy": []
+    }
   },
   {
     "id": 5,
@@ -67,7 +134,45 @@
     "rom": "Kono shinzou no oto ga urusakute",
     "part": "all",
     "cue": "うるさくて",
-    "enter": 35.21
+    "enter": 35.21,
+    "lanes": {
+      "lead": [
+        {
+          "text": "この心臓の音がうるさくて",
+          "start": 33.73,
+          "end": 38.19,
+          "rom": "Kono shinzou no oto ga urusakute"
+        }
+      ],
+      "girl": [
+        {
+          "text": "Woo-Woo",
+          "rom": "Woo-Woo",
+          "start": 34.81,
+          "end": 36.42
+        },
+        {
+          "text": "うるさくて",
+          "rom": "Urusakute",
+          "start": 36.42,
+          "end": 38.63
+        }
+      ],
+      "boy": [
+        {
+          "text": "Woo-Woo",
+          "rom": "Woo-Woo",
+          "start": 34.81,
+          "end": 36.42
+        },
+        {
+          "text": "うるさくて",
+          "rom": "Urusakute",
+          "start": 36.42,
+          "end": 38.63
+        }
+      ]
+    }
   },
   {
     "id": 6,
@@ -77,7 +182,19 @@
     "rom": "Itsu dakke",
     "part": "hum",
     "cue": "Woo",
-    "enter": 37.63
+    "enter": 37.63,
+    "lanes": {
+      "lead": [
+        {
+          "text": "いつだっけ",
+          "start": 38.57,
+          "end": 39.5,
+          "rom": "Itsu dakke"
+        }
+      ],
+      "girl": [],
+      "boy": []
+    }
   },
   {
     "id": 7,
@@ -87,7 +204,33 @@
     "rom": "Kore ijou wa yame ni shiyou to",
     "part": "hum",
     "cue": "Woo 延續",
-    "enter": 38.57
+    "enter": 38.57,
+    "lanes": {
+      "lead": [
+        {
+          "text": "これ以上は止めにしようと",
+          "start": 39.56,
+          "end": 43.1,
+          "rom": "Kore ijou wa yame ni shiyou to"
+        }
+      ],
+      "girl": [
+        {
+          "text": "Woo 延續",
+          "start": 40.31,
+          "end": 42.29,
+          "rom": ""
+        }
+      ],
+      "boy": [
+        {
+          "text": "Woo 延續",
+          "start": 40.31,
+          "end": 42.29,
+          "rom": ""
+        }
+      ]
+    }
   },
   {
     "id": 8,
@@ -97,7 +240,33 @@
     "rom": "Kumiagete kita tsumiki o tebanashita",
     "part": "hum",
     "cue": "Woo 收尾",
-    "enter": 42.65
+    "enter": 42.65,
+    "lanes": {
+      "lead": [
+        {
+          "text": "組み上げてきた積み木を手放した",
+          "start": 43.52,
+          "end": 48.64,
+          "rom": "Kumiagete kita tsumiki o tebanashita"
+        }
+      ],
+      "girl": [
+        {
+          "text": "Woo 收尾",
+          "start": 42.65,
+          "end": 48.22,
+          "rom": ""
+        }
+      ],
+      "boy": [
+        {
+          "text": "Woo 收尾",
+          "start": 42.65,
+          "end": 48.22,
+          "rom": ""
+        }
+      ]
+    }
   },
   {
     "id": 9,
@@ -107,7 +276,33 @@
     "rom": "Kodou ni yureta yubisaki ni furete",
     "part": "hum",
     "cue": "ah-ah-ah → 触れて",
-    "enter": 48.22
+    "enter": 48.22,
+    "lanes": {
+      "lead": [
+        {
+          "text": "鼓動に揺れた指先に触れて",
+          "start": 49.09,
+          "end": 53.21,
+          "rom": "Kodou ni yureta yubisaki ni furete"
+        }
+      ],
+      "girl": [
+        {
+          "text": "ah-ah-ah → 触れて",
+          "start": 50.08,
+          "end": 55.81,
+          "rom": "Ah-ah-ah → furete"
+        }
+      ],
+      "boy": [
+        {
+          "text": "ah-ah-ah → 触れて",
+          "start": 50.08,
+          "end": 55.81,
+          "rom": "Ah-ah-ah → furete"
+        }
+      ]
+    }
   },
   {
     "id": 10,
@@ -117,7 +312,19 @@
     "rom": "Kuzurete shimau mae ni to",
     "part": "lead",
     "cue": "",
-    "enter": 52.42
+    "enter": 52.42,
+    "lanes": {
+      "lead": [
+        {
+          "text": "崩れてしまう前にと",
+          "start": 53.41,
+          "end": 56.53,
+          "rom": "Kuzurete shimau mae ni to"
+        }
+      ],
+      "girl": [],
+      "boy": []
+    }
   },
   {
     "id": 11,
@@ -127,7 +334,26 @@
     "rom": "Sou nayami no tane wa",
     "part": "girl",
     "cue": "",
-    "enter": 55.68
+    "enter": 55.68,
+    "lanes": {
+      "lead": [
+        {
+          "text": "そう 悩みの種は",
+          "start": 56.87,
+          "end": 58.92,
+          "rom": "Sou nayami no tane wa"
+        }
+      ],
+      "girl": [
+        {
+          "text": "そう 悩みの種は",
+          "start": 56.87,
+          "end": 58.92,
+          "rom": "Sou nayami no tane wa"
+        }
+      ],
+      "boy": []
+    }
   },
   {
     "id": 12,
@@ -137,7 +363,26 @@
     "rom": "Itsumo",
     "part": "girl",
     "cue": "",
-    "enter": 58.09
+    "enter": 58.09,
+    "lanes": {
+      "lead": [
+        {
+          "text": "いつも",
+          "start": 59.03,
+          "end": 59.56,
+          "rom": "Itsumo"
+        }
+      ],
+      "girl": [
+        {
+          "text": "いつも",
+          "start": 59.03,
+          "end": 59.56,
+          "rom": "Itsumo"
+        }
+      ],
+      "boy": []
+    }
   },
   {
     "id": 120,
@@ -147,7 +392,19 @@
     "rom": "Itsumo",
     "part": "boy",
     "cue": "いつも",
-    "enter": 58.75
+    "enter": 58.75,
+    "lanes": {
+      "lead": [],
+      "girl": [],
+      "boy": [
+        {
+          "text": "いつも",
+          "start": 59.68,
+          "end": 60.36,
+          "rom": "Itsumo"
+        }
+      ]
+    }
   },
   {
     "id": 13,
@@ -157,7 +414,26 @@
     "rom": "Dareka no koto to",
     "part": "girl",
     "cue": "",
-    "enter": 59.4
+    "enter": 59.4,
+    "lanes": {
+      "lead": [
+        {
+          "text": "誰かのことと",
+          "start": 60.23,
+          "end": 62.51,
+          "rom": "Dareka no koto to"
+        }
+      ],
+      "girl": [
+        {
+          "text": "誰かのことと",
+          "start": 60.23,
+          "end": 62.51,
+          "rom": "Dareka no koto to"
+        }
+      ],
+      "boy": []
+    }
   },
   {
     "id": 14,
@@ -167,7 +443,26 @@
     "rom": "Ashita no koto to",
     "part": "boy",
     "cue": "",
-    "enter": 61.53
+    "enter": 61.53,
+    "lanes": {
+      "lead": [
+        {
+          "text": "明日のことと",
+          "start": 62.7,
+          "end": 63.72,
+          "rom": "Ashita no koto to"
+        }
+      ],
+      "girl": [],
+      "boy": [
+        {
+          "text": "明日のことと",
+          "start": 62.7,
+          "end": 63.72,
+          "rom": "Ashita no koto to"
+        }
+      ]
+    }
   },
   {
     "id": 15,
@@ -177,7 +472,33 @@
     "rom": "Mirai no koto",
     "part": "girl",
     "cue": "",
-    "enter": 62.76
+    "enter": 62.76,
+    "lanes": {
+      "lead": [
+        {
+          "text": "未来のこと",
+          "start": 63.74,
+          "end": 65.11,
+          "rom": "Mirai no koto"
+        }
+      ],
+      "girl": [
+        {
+          "text": "未来のこと",
+          "start": 63.74,
+          "end": 65.11,
+          "rom": "Mirai no koto"
+        }
+      ],
+      "boy": [
+        {
+          "text": "未来のこと",
+          "rom": "Mirai no koto",
+          "start": 63.74,
+          "end": 65.11
+        }
+      ]
+    }
   },
   {
     "id": 16,
@@ -187,7 +508,33 @@
     "rom": "Bakari da",
     "part": "all",
     "cue": "",
-    "enter": 64.26
+    "enter": 64.26,
+    "lanes": {
+      "lead": [
+        {
+          "text": "ばかりだ",
+          "start": 65.33,
+          "end": 66.63,
+          "rom": "Bakari da"
+        }
+      ],
+      "girl": [
+        {
+          "text": "ばかりだ",
+          "start": 65.33,
+          "end": 66.63,
+          "rom": "Bakari da"
+        }
+      ],
+      "boy": [
+        {
+          "text": "ばかりだ",
+          "start": 65.33,
+          "end": 66.63,
+          "rom": "Bakari da"
+        }
+      ]
+    }
   },
   {
     "id": 17,
@@ -197,7 +544,26 @@
     "rom": "Nee kangaeru hodo kakeashi de",
     "part": "girl",
     "cue": "",
-    "enter": 65.79
+    "enter": 65.79,
+    "lanes": {
+      "lead": [
+        {
+          "text": "ねえ 考えるほど駆け足で",
+          "start": 66.78,
+          "end": 69.71,
+          "rom": "Nee kangaeru hodo kakeashi de"
+        }
+      ],
+      "girl": [
+        {
+          "text": "ねえ 考えるほど駆け足で",
+          "start": 66.78,
+          "end": 69.71,
+          "rom": "Nee kangaeru hodo kakeashi de"
+        }
+      ],
+      "boy": []
+    }
   },
   {
     "id": 18,
@@ -207,7 +573,26 @@
     "rom": "Myakuutsu rizumu",
     "part": "girl",
     "cue": "",
-    "enter": 68.72
+    "enter": 68.72,
+    "lanes": {
+      "lead": [
+        {
+          "text": "脈打つリズム",
+          "start": 69.71,
+          "end": 71.68,
+          "rom": "Myakuutsu rizumu"
+        }
+      ],
+      "girl": [
+        {
+          "text": "脈打つリズム",
+          "start": 69.71,
+          "end": 71.68,
+          "rom": "Myakuutsu rizumu"
+        }
+      ],
+      "boy": []
+    }
   },
   {
     "id": 19,
@@ -217,7 +602,26 @@
     "rom": "Motto jouzu ni",
     "part": "all",
     "cue": "",
-    "enter": 71.18
+    "enter": 71.18,
+    "lanes": {
+      "lead": [
+        {
+          "text": "もっと上手に",
+          "start": 71.83,
+          "end": 73.81,
+          "rom": "Motto jouzu ni"
+        }
+      ],
+      "girl": [
+        {
+          "text": "もっと上手に",
+          "start": 71.83,
+          "end": 73.81,
+          "rom": "Motto jouzu ni"
+        }
+      ],
+      "boy": []
+    }
   },
   {
     "id": 20,
@@ -227,7 +631,26 @@
     "rom": "Motto kirei ni",
     "part": "all",
     "cue": "",
-    "enter": 73.48
+    "enter": 73.48,
+    "lanes": {
+      "lead": [
+        {
+          "text": "もっと綺麗に",
+          "start": 74.48,
+          "end": 76.16,
+          "rom": "Motto kirei ni"
+        }
+      ],
+      "girl": [],
+      "boy": [
+        {
+          "text": "もっと綺麗に",
+          "start": 74.48,
+          "end": 76.16,
+          "rom": "Motto kirei ni"
+        }
+      ]
+    }
   },
   {
     "id": 21,
@@ -237,7 +660,33 @@
     "rom": "Kizametara",
     "part": "all",
     "cue": "",
-    "enter": 75.36
+    "enter": 75.36,
+    "lanes": {
+      "lead": [
+        {
+          "text": "刻めたら",
+          "start": 76.14,
+          "end": 79.33,
+          "rom": "Kizametara"
+        }
+      ],
+      "girl": [
+        {
+          "text": "刻めたら",
+          "start": 76.14,
+          "end": 79.33,
+          "rom": "Kizametara"
+        }
+      ],
+      "boy": [
+        {
+          "text": "刻めたら",
+          "start": 76.14,
+          "end": 79.33,
+          "rom": "Kizametara"
+        }
+      ]
+    }
   },
   {
     "id": 22,
@@ -247,7 +696,19 @@
     "rom": "Ashi ga sukunde shimatte mo",
     "part": "lead",
     "cue": "",
-    "enter": 79.53
+    "enter": 79.53,
+    "lanes": {
+      "lead": [
+        {
+          "text": "足がすくんでしまっても",
+          "start": 80.75,
+          "end": 83.68,
+          "rom": "Ashi ga sukunde shimatte mo"
+        }
+      ],
+      "girl": [],
+      "boy": []
+    }
   },
   {
     "id": 23,
@@ -257,7 +718,19 @@
     "rom": "Koe ga furuete mo",
     "part": "lead",
     "cue": "",
-    "enter": 82.73
+    "enter": 82.73,
+    "lanes": {
+      "lead": [
+        {
+          "text": "声が震えても",
+          "start": 83.75,
+          "end": 85.79,
+          "rom": "Koe ga furuete mo"
+        }
+      ],
+      "girl": [],
+      "boy": []
+    }
   },
   {
     "id": 24,
@@ -267,7 +740,33 @@
     "rom": "Okamainashi",
     "part": "hum",
     "cue": "Ah 延音，跨到下一句",
-    "enter": 85.04
+    "enter": 85.04,
+    "lanes": {
+      "lead": [
+        {
+          "text": "お構いなし",
+          "start": 85.85,
+          "end": 87.73,
+          "rom": "Okamainashi"
+        }
+      ],
+      "girl": [
+        {
+          "text": "Ah ~~",
+          "start": 86.76,
+          "end": 89.16,
+          "rom": ""
+        }
+      ],
+      "boy": [
+        {
+          "text": "Ah ~~",
+          "start": 86.76,
+          "end": 89.16,
+          "rom": ""
+        }
+      ]
+    }
   },
   {
     "id": 25,
@@ -277,7 +776,33 @@
     "rom": "Kokoro wa okizari no mama de",
     "part": "all",
     "cue": "ままで",
-    "enter": 89.67
+    "enter": 89.67,
+    "lanes": {
+      "lead": [
+        {
+          "text": "心は置き去りのままで",
+          "start": 88.12,
+          "end": 93.05,
+          "rom": "Kokoro wa okizari no mama de"
+        }
+      ],
+      "girl": [
+        {
+          "text": "ままで",
+          "start": 91.57,
+          "end": 93.66,
+          "rom": "Mama de"
+        }
+      ],
+      "boy": [
+        {
+          "text": "ままで",
+          "start": 91.57,
+          "end": 93.66,
+          "rom": "Mama de"
+        }
+      ]
+    }
   },
   {
     "id": 26,
@@ -287,7 +812,33 @@
     "rom": "Kasoku shite iku biito",
     "part": "all",
     "cue": "いく",
-    "enter": 93.55
+    "enter": 93.55,
+    "lanes": {
+      "lead": [
+        {
+          "text": "加速していくビート",
+          "start": 93.31,
+          "end": 95.57,
+          "rom": "Kasoku shite iku biito"
+        }
+      ],
+      "girl": [
+        {
+          "text": "Woo~",
+          "start": 95.34,
+          "end": 96.91,
+          "rom": ""
+        }
+      ],
+      "boy": [
+        {
+          "text": "Woo~",
+          "start": 95.34,
+          "end": 96.91,
+          "rom": ""
+        }
+      ]
+    }
   },
   {
     "id": 27,
@@ -297,7 +848,19 @@
     "rom": "Mada junbi mo dekite inai no ni",
     "part": "lead",
     "cue": "",
-    "enter": 94.89
+    "enter": 94.89,
+    "lanes": {
+      "lead": [
+        {
+          "text": "まだ準備も出来ていないのに",
+          "start": 95.6,
+          "end": 99.08,
+          "rom": "Mada junbi mo dekite inai no ni"
+        }
+      ],
+      "girl": [],
+      "boy": []
+    }
   },
   {
     "id": 28,
@@ -307,7 +870,33 @@
     "rom": "Migi muke migi no toori ni",
     "part": "all",
     "cue": "",
-    "enter": 99.28
+    "enter": 99.28,
+    "lanes": {
+      "lead": [
+        {
+          "text": "右向け右の通りに",
+          "start": 100.12,
+          "end": 103.7,
+          "rom": "Migi muke migi no toori ni"
+        }
+      ],
+      "girl": [
+        {
+          "text": "右向け右の通りに",
+          "start": 100.12,
+          "end": 103.7,
+          "rom": "Migi muke migi no toori ni"
+        }
+      ],
+      "boy": [
+        {
+          "text": "右向け右の通りに",
+          "start": 100.12,
+          "end": 103.7,
+          "rom": "Migi muke migi no toori ni"
+        }
+      ]
+    }
   },
   {
     "id": 29,
@@ -317,7 +906,33 @@
     "rom": "Hamidasanai you ni",
     "part": "all",
     "cue": "",
-    "enter": 102.63
+    "enter": 102.63,
+    "lanes": {
+      "lead": [
+        {
+          "text": "はみ出さないように",
+          "start": 103.59,
+          "end": 105.58,
+          "rom": "Hamidasanai you ni"
+        }
+      ],
+      "girl": [
+        {
+          "text": "はみ出さないように",
+          "start": 103.59,
+          "end": 105.58,
+          "rom": "Hamidasanai you ni"
+        }
+      ],
+      "boy": [
+        {
+          "text": "はみ出さないように",
+          "start": 103.59,
+          "end": 105.58,
+          "rom": "Hamidasanai you ni"
+        }
+      ]
+    }
   },
   {
     "id": 30,
@@ -327,7 +942,33 @@
     "rom": "Soroerareta boku o torinokoshita mama de",
     "part": "all",
     "cue": "",
-    "enter": 104.76
+    "enter": 104.76,
+    "lanes": {
+      "lead": [
+        {
+          "text": "揃えられた僕を取り残したままで",
+          "start": 105.55,
+          "end": 112.96,
+          "rom": "Soroerareta boku o torinokoshita mama de"
+        }
+      ],
+      "girl": [
+        {
+          "text": "揃えられた僕を取り残したままで",
+          "start": 105.55,
+          "end": 112.96,
+          "rom": "Soroerareta boku o torinokoshita mama de"
+        }
+      ],
+      "boy": [
+        {
+          "text": "揃えられた僕を取り残したままで",
+          "start": 105.55,
+          "end": 112.96,
+          "rom": "Soroerareta boku o torinokoshita mama de"
+        }
+      ]
+    }
   },
   {
     "id": 31,
@@ -337,7 +978,33 @@
     "rom": "Kasoku suru hibi yo",
     "part": "all",
     "cue": "",
-    "enter": 112.2
+    "enter": 112.2,
+    "lanes": {
+      "lead": [
+        {
+          "text": "加速する日々よ",
+          "start": 113.13,
+          "end": 115.36,
+          "rom": "Kasoku suru hibi yo"
+        }
+      ],
+      "girl": [
+        {
+          "text": "加速する日々よ",
+          "start": 113.13,
+          "end": 115.36,
+          "rom": "Kasoku suru hibi yo"
+        }
+      ],
+      "boy": [
+        {
+          "text": "加速する日々よ",
+          "start": 113.13,
+          "end": 115.36,
+          "rom": "Kasoku suru hibi yo"
+        }
+      ]
+    }
   },
   {
     "id": 32,
@@ -347,7 +1014,33 @@
     "rom": "Donna fuu ni aruite ita kke",
     "part": "all",
     "cue": "",
-    "enter": 114.57
+    "enter": 114.57,
+    "lanes": {
+      "lead": [
+        {
+          "text": "どんな風に歩いていたっけ",
+          "start": 115.68,
+          "end": 119.05,
+          "rom": "Donna fuu ni aruite ita kke"
+        }
+      ],
+      "girl": [
+        {
+          "text": "どんな風に歩いていたっけ",
+          "start": 115.68,
+          "end": 119.05,
+          "rom": "Donna fuu ni aruite ita kke"
+        }
+      ],
+      "boy": [
+        {
+          "text": "どんな風に歩いていたっけ",
+          "start": 115.68,
+          "end": 119.05,
+          "rom": "Donna fuu ni aruite ita kke"
+        }
+      ]
+    }
   },
   {
     "id": 320,
@@ -357,7 +1050,26 @@
     "rom": "tu ru tu",
     "part": "hum",
     "cue": "",
-    "enter": 118.28
+    "enter": 118.28,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "tu ru tu",
+          "start": 119.28,
+          "end": 120.29,
+          "rom": "tu ru tu"
+        }
+      ],
+      "boy": [
+        {
+          "text": "tu ru tu",
+          "start": 119.28,
+          "end": 120.29,
+          "rom": "tu ru tu"
+        }
+      ]
+    }
   },
   {
     "id": 33,
@@ -367,7 +1079,33 @@
     "rom": "Donna boku ga boku datta kke",
     "part": "all",
     "cue": "だったっけー",
-    "enter": 122.02
+    "enter": 122.02,
+    "lanes": {
+      "lead": [
+        {
+          "text": "どんな僕が僕だったっけ",
+          "start": 120.26,
+          "end": 124.86,
+          "rom": "Donna boku ga boku datta kke"
+        }
+      ],
+      "girl": [
+        {
+          "text": "だったっけー",
+          "start": 122.46,
+          "end": 124.86,
+          "rom": "Datta kke"
+        }
+      ],
+      "boy": [
+        {
+          "text": "だったっけー",
+          "start": 122.46,
+          "end": 124.86,
+          "rom": "Datta kke"
+        }
+      ]
+    }
   },
   {
     "id": 34,
@@ -377,7 +1115,19 @@
     "rom": "Ah-ah-ah",
     "part": "hum",
     "cue": "",
-    "enter": 123.91
+    "enter": 123.91,
+    "lanes": {
+      "lead": [
+        {
+          "text": "Ah-ah-ah",
+          "rom": "Ah-ah-ah",
+          "start": 124.89,
+          "end": 129.41
+        }
+      ],
+      "girl": [],
+      "boy": []
+    }
   },
   {
     "id": 35,
@@ -387,7 +1137,26 @@
     "rom": "Zutto tooku ni mite ita",
     "part": "all",
     "cue": "",
-    "enter": 125.77
+    "enter": 125.77,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "ずっと遠くに見ていた",
+          "start": 126.76,
+          "end": 131.34,
+          "rom": "Zutto tooku ni mite ita"
+        }
+      ],
+      "boy": [
+        {
+          "text": "ずっと遠くに見ていた",
+          "start": 126.76,
+          "end": 131.34,
+          "rom": "Zutto tooku ni mite ita"
+        }
+      ]
+    }
   },
   {
     "id": 36,
@@ -397,7 +1166,26 @@
     "rom": "Zutto saki no mirai wa",
     "part": "all",
     "cue": "",
-    "enter": 130.7
+    "enter": 130.7,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "ずっと先の未来は",
+          "start": 131.66,
+          "end": 135.93,
+          "rom": "Zutto saki no mirai wa"
+        }
+      ],
+      "boy": [
+        {
+          "text": "ずっと先の未来は",
+          "start": 131.66,
+          "end": 135.93,
+          "rom": "Zutto saki no mirai wa"
+        }
+      ]
+    }
   },
   {
     "id": 37,
@@ -407,7 +1195,26 @@
     "rom": "Zutto chikaku ni kite ita",
     "part": "all",
     "cue": "",
-    "enter": 135.75
+    "enter": 135.75,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "ずっと近くに来ていた",
+          "start": 136.68,
+          "end": 141.18,
+          "rom": "Zutto chikaku ni kite ita"
+        }
+      ],
+      "boy": [
+        {
+          "text": "ずっと近くに来ていた",
+          "start": 136.68,
+          "end": 141.18,
+          "rom": "Zutto chikaku ni kite ita"
+        }
+      ]
+    }
   },
   {
     "id": 38,
@@ -417,7 +1224,26 @@
     "rom": "Zutto zutto",
     "part": "all",
     "cue": "",
-    "enter": 140.54
+    "enter": 140.54,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "ずっとずっと",
+          "start": 141.45,
+          "end": 146.53,
+          "rom": "Zutto zutto"
+        }
+      ],
+      "boy": [
+        {
+          "text": "ずっとずっと",
+          "start": 141.45,
+          "end": 146.53,
+          "rom": "Zutto zutto"
+        }
+      ]
+    }
   },
   {
     "id": -3,
@@ -437,7 +1263,26 @@
     "rom": "Ooh-oh",
     "part": "hum",
     "cue": "",
-    "enter": 148.25
+    "enter": 148.25,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "Ooh-oh",
+          "start": 149.55,
+          "end": 159.75,
+          "rom": "Ooh-oh"
+        }
+      ],
+      "boy": [
+        {
+          "text": "Ooh-oh",
+          "start": 149.55,
+          "end": 159.75,
+          "rom": "Ooh-oh"
+        }
+      ]
+    }
   },
   {
     "id": -5,
@@ -447,7 +1292,26 @@
     "rom": "Ah-ah-ah",
     "part": "hum",
     "cue": "",
-    "enter": 159.68
+    "enter": 159.68,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "Ah-ah-ah",
+          "start": 160.73,
+          "end": 165.3,
+          "rom": "Ah-ah-ah"
+        }
+      ],
+      "boy": [
+        {
+          "text": "Ah-ah-ah",
+          "start": 160.73,
+          "end": 165.3,
+          "rom": "Ah-ah-ah"
+        }
+      ]
+    }
   },
   {
     "id": 39,
@@ -457,7 +1321,26 @@
     "rom": "Hontou ni daiji na koto wa",
     "part": "all",
     "cue": "本当に",
-    "enter": 163.75
+    "enter": 163.75,
+    "lanes": {
+      "lead": [
+        {
+          "text": "本当に大事なことは",
+          "start": 164.79,
+          "end": 167.67,
+          "rom": "Hontou ni daiji na koto wa"
+        }
+      ],
+      "girl": [],
+      "boy": [
+        {
+          "text": "本当に",
+          "start": 166.67,
+          "end": 169.46,
+          "rom": "Hontou ni"
+        }
+      ]
+    }
   },
   {
     "id": 40,
@@ -467,7 +1350,26 @@
     "rom": "Itsumo",
     "part": "all",
     "cue": "誰も",
-    "enter": 166.97
+    "enter": 166.97,
+    "lanes": {
+      "lead": [
+        {
+          "text": "いつも",
+          "start": 167.95,
+          "end": 168.36,
+          "rom": "Itsumo"
+        }
+      ],
+      "girl": [
+        {
+          "text": "誰も",
+          "start": 168.62,
+          "end": 169.26,
+          "rom": "Dare mo"
+        }
+      ],
+      "boy": []
+    }
   },
   {
     "id": 41,
@@ -477,7 +1379,26 @@
     "rom": "Oshiete kurenai",
     "part": "all",
     "cue": "誰もー",
-    "enter": 168.27
+    "enter": 168.27,
+    "lanes": {
+      "lead": [
+        {
+          "text": "教えてくれない",
+          "start": 169.15,
+          "end": 171.33,
+          "rom": "Oshiete kurenai"
+        }
+      ],
+      "girl": [],
+      "boy": [
+        {
+          "text": "誰もー",
+          "start": 170.24,
+          "end": 173.34,
+          "rom": "Dare mo"
+        }
+      ]
+    }
   },
   {
     "id": 42,
@@ -487,7 +1408,19 @@
     "rom": "Kore kara no koto",
     "part": "lead",
     "cue": "",
-    "enter": 170.38
+    "enter": 170.38,
+    "lanes": {
+      "lead": [
+        {
+          "text": "これからのこと",
+          "start": 171.5,
+          "end": 172.78,
+          "rom": "Kore kara no koto"
+        }
+      ],
+      "girl": [],
+      "boy": []
+    }
   },
   {
     "id": 43,
@@ -497,7 +1430,33 @@
     "rom": "Kanjin na toko",
     "part": "all",
     "cue": "",
-    "enter": 171.93
+    "enter": 171.93,
+    "lanes": {
+      "lead": [
+        {
+          "text": "肝心なとこ",
+          "start": 172.84,
+          "end": 174.82,
+          "rom": "Kanjin na toko"
+        }
+      ],
+      "girl": [
+        {
+          "text": "肝心なとこ",
+          "start": 174.09,
+          "end": 177.14,
+          "rom": "Kanjin na toko"
+        }
+      ],
+      "boy": [
+        {
+          "text": "肝心なとこ",
+          "start": 174.09,
+          "end": 177.14,
+          "rom": "Kanjin na toko"
+        }
+      ]
+    }
   },
   {
     "id": 44,
@@ -507,7 +1466,33 @@
     "rom": "Ima mo kangaereba kangaeru hodo",
     "part": "all",
     "cue": "ほど",
-    "enter": 177.03
+    "enter": 177.03,
+    "lanes": {
+      "lead": [
+        {
+          "text": "今も考えれば考えるほど",
+          "start": 175.05,
+          "end": 178.92,
+          "rom": "Ima mo kangaereba kangaeru hodo"
+        }
+      ],
+      "girl": [
+        {
+          "text": "ほど",
+          "start": 178.52,
+          "end": 178.78,
+          "rom": "Hodo"
+        }
+      ],
+      "boy": [
+        {
+          "text": "ほど",
+          "start": 178.52,
+          "end": 178.78,
+          "rom": "Hodo"
+        }
+      ]
+    }
   },
   {
     "id": 45,
@@ -517,7 +1502,33 @@
     "rom": "Wakaranakute",
     "part": "all",
     "cue": "",
-    "enter": 177.78
+    "enter": 177.78,
+    "lanes": {
+      "lead": [
+        {
+          "text": "分からなくて",
+          "start": 178.78,
+          "end": 180.69,
+          "rom": "Wakaranakute"
+        }
+      ],
+      "girl": [
+        {
+          "text": "分からなくて",
+          "start": 178.78,
+          "end": 180.69,
+          "rom": "Wakaranakute"
+        }
+      ],
+      "boy": [
+        {
+          "text": "分からなくて",
+          "start": 178.78,
+          "end": 180.69,
+          "rom": "Wakaranakute"
+        }
+      ]
+    }
   },
   {
     "id": 46,
@@ -527,7 +1538,33 @@
     "rom": "Motto kakkoyoku",
     "part": "all",
     "cue": "",
-    "enter": 179.86
+    "enter": 179.86,
+    "lanes": {
+      "lead": [
+        {
+          "text": "もっと格好良く",
+          "start": 180.81,
+          "end": 182.84,
+          "rom": "Motto kakkoyoku"
+        }
+      ],
+      "girl": [
+        {
+          "text": "もっと格好良く",
+          "start": 180.81,
+          "end": 182.84,
+          "rom": "Motto kakkoyoku"
+        }
+      ],
+      "boy": [
+        {
+          "text": "もっと格好良く",
+          "start": 180.81,
+          "end": 182.84,
+          "rom": "Motto kakkoyoku"
+        }
+      ]
+    }
   },
   {
     "id": 47,
@@ -537,7 +1574,33 @@
     "rom": "Motto mune hatte",
     "part": "all",
     "cue": "",
-    "enter": 182.22
+    "enter": 182.22,
+    "lanes": {
+      "lead": [
+        {
+          "text": "もっと胸張って",
+          "start": 183.33,
+          "end": 184.95,
+          "rom": "Motto mune hatte"
+        }
+      ],
+      "girl": [
+        {
+          "text": "もっと胸張って",
+          "start": 183.33,
+          "end": 184.95,
+          "rom": "Motto mune hatte"
+        }
+      ],
+      "boy": [
+        {
+          "text": "もっと胸張って",
+          "start": 183.33,
+          "end": 184.95,
+          "rom": "Motto mune hatte"
+        }
+      ]
+    }
   },
   {
     "id": 48,
@@ -547,7 +1610,19 @@
     "rom": "Susumetara",
     "part": "lead",
     "cue": "",
-    "enter": 184.17
+    "enter": 184.17,
+    "lanes": {
+      "lead": [
+        {
+          "text": "進めたら",
+          "start": 185.19,
+          "end": 188.57,
+          "rom": "Susumetara"
+        }
+      ],
+      "girl": [],
+      "boy": []
+    }
   },
   {
     "id": 49,
@@ -557,7 +1632,26 @@
     "rom": "Ashi ga sukunde shimatte mo",
     "part": "all",
     "cue": "",
-    "enter": 188.32
+    "enter": 188.32,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "足がすくんでしまっても",
+          "start": 189.57,
+          "end": 192.42,
+          "rom": "Ashi ga sukunde shimatte mo"
+        }
+      ],
+      "boy": [
+        {
+          "text": "足がすくんでしまっても",
+          "start": 189.57,
+          "end": 192.42,
+          "rom": "Ashi ga sukunde shimatte mo"
+        }
+      ]
+    }
   },
   {
     "id": 50,
@@ -567,7 +1661,26 @@
     "rom": "Koe ga furuete mo",
     "part": "all",
     "cue": "",
-    "enter": 191.46
+    "enter": 191.46,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "声が震えても",
+          "start": 192.63,
+          "end": 194.64,
+          "rom": "Koe ga furuete mo"
+        }
+      ],
+      "boy": [
+        {
+          "text": "声が震えても",
+          "start": 192.63,
+          "end": 194.64,
+          "rom": "Koe ga furuete mo"
+        }
+      ]
+    }
   },
   {
     "id": 51,
@@ -577,7 +1690,26 @@
     "rom": "Okamainashi",
     "part": "all",
     "cue": "",
-    "enter": 193.8
+    "enter": 193.8,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "お構いなし",
+          "start": 194.87,
+          "end": 196.79,
+          "rom": "Okamainashi"
+        }
+      ],
+      "boy": [
+        {
+          "text": "お構いなし",
+          "start": 194.87,
+          "end": 196.79,
+          "rom": "Okamainashi"
+        }
+      ]
+    }
   },
   {
     "id": 52,
@@ -587,7 +1719,26 @@
     "rom": "Kokoro wa okizari no mama de",
     "part": "all",
     "cue": "",
-    "enter": 195.97
+    "enter": 195.97,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "心は置き去りのままで",
+          "start": 196.92,
+          "end": 202.12,
+          "rom": "Kokoro wa okizari no mama de"
+        }
+      ],
+      "boy": [
+        {
+          "text": "心は置き去りのままで",
+          "start": 196.92,
+          "end": 202.12,
+          "rom": "Kokoro wa okizari no mama de"
+        }
+      ]
+    }
   },
   {
     "id": 53,
@@ -597,7 +1748,26 @@
     "rom": "Kasoku shite iku biito",
     "part": "all",
     "cue": "",
-    "enter": 201.23
+    "enter": 201.23,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "加速していくビート",
+          "start": 202.16,
+          "end": 204.41,
+          "rom": "Kasoku shite iku biito"
+        }
+      ],
+      "boy": [
+        {
+          "text": "加速していくビート",
+          "start": 202.16,
+          "end": 204.41,
+          "rom": "Kasoku shite iku biito"
+        }
+      ]
+    }
   },
   {
     "id": 54,
@@ -607,7 +1777,26 @@
     "rom": "Harisakete shimai sou da",
     "part": "all",
     "cue": "",
-    "enter": 203.66
+    "enter": 203.66,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "張り裂けてしまいそうだ",
+          "start": 204.69,
+          "end": 207.97,
+          "rom": "Harisakete shimai sou da"
+        }
+      ],
+      "boy": [
+        {
+          "text": "張り裂けてしまいそうだ",
+          "start": 204.69,
+          "end": 207.97,
+          "rom": "Harisakete shimai sou da"
+        }
+      ]
+    }
   },
   {
     "id": 55,
@@ -617,7 +1806,33 @@
     "rom": "Nodo ni tsukaeta gomen ne",
     "part": "hum",
     "cue": "Ah",
-    "enter": 208.06
+    "enter": 208.06,
+    "lanes": {
+      "lead": [
+        {
+          "text": "喉につかえた「ごめんね」",
+          "start": 209.12,
+          "end": 211.59,
+          "rom": "Nodo ni tsukaeta gomen ne"
+        }
+      ],
+      "girl": [
+        {
+          "text": "Ah~ah",
+          "start": 210.36,
+          "end": 214.97,
+          "rom": "Ah~ah"
+        }
+      ],
+      "boy": [
+        {
+          "text": "Ah~ah",
+          "start": 210.36,
+          "end": 214.97,
+          "rom": "Ah~ah"
+        }
+      ]
+    }
   },
   {
     "id": 56,
@@ -627,7 +1842,33 @@
     "rom": "Yureugoku yubisaki",
     "part": "hum",
     "cue": "Ah 延續",
-    "enter": 210.61
+    "enter": 210.61,
+    "lanes": {
+      "lead": [
+        {
+          "text": "揺れ動く指先",
+          "start": 211.95,
+          "end": 214.6,
+          "rom": "Yureugoku yubisaki"
+        }
+      ],
+      "girl": [
+        {
+          "text": "Ah 延續",
+          "start": 215.42,
+          "end": 217.72,
+          "rom": ""
+        }
+      ],
+      "boy": [
+        {
+          "text": "Ah 延續",
+          "start": 215.42,
+          "end": 217.72,
+          "rom": ""
+        }
+      ]
+    }
   },
   {
     "id": 57,
@@ -637,7 +1878,33 @@
     "rom": "Itsumo omoeba kono mune no oku ga",
     "part": "all",
     "cue": "胸の奥が",
-    "enter": 216.59
+    "enter": 216.59,
+    "lanes": {
+      "lead": [
+        {
+          "text": "いつも思えばこの胸の奥が",
+          "start": 214.66,
+          "end": 219.69,
+          "rom": "Itsumo omoeba kono mune no oku ga"
+        }
+      ],
+      "girl": [
+        {
+          "text": "胸の奥が",
+          "start": 217.72,
+          "end": 219.67,
+          "rom": "Mune no oku ga"
+        }
+      ],
+      "boy": [
+        {
+          "text": "胸の奥が",
+          "start": 217.72,
+          "end": 219.67,
+          "rom": "Mune no oku ga"
+        }
+      ]
+    }
   },
   {
     "id": 58,
@@ -647,7 +1914,33 @@
     "rom": "Itai hodo myakuutsu no wa",
     "part": "hum",
     "cue": "Ah",
-    "enter": 218.83
+    "enter": 218.83,
+    "lanes": {
+      "lead": [
+        {
+          "text": "痛いほど脈打つのは",
+          "start": 219.86,
+          "end": 223.51,
+          "rom": "Itai hodo myakuutsu no wa"
+        }
+      ],
+      "girl": [
+        {
+          "text": "Ah",
+          "start": 220.85,
+          "end": 223.39,
+          "rom": ""
+        }
+      ],
+      "boy": [
+        {
+          "text": "Ah",
+          "start": 220.85,
+          "end": 223.39,
+          "rom": ""
+        }
+      ]
+    }
   },
   {
     "id": 59,
@@ -657,7 +1950,33 @@
     "rom": "Kakegaenai mono ni",
     "part": "hum",
     "cue": "Ah 漸強",
-    "enter": 222.62
+    "enter": 222.62,
+    "lanes": {
+      "lead": [
+        {
+          "text": "かけがえないものに",
+          "start": 223.53,
+          "end": 226.56,
+          "rom": "Kakegaenai mono ni"
+        }
+      ],
+      "girl": [
+        {
+          "text": "Ah 漸強",
+          "start": 223.39,
+          "end": 230.87,
+          "rom": ""
+        }
+      ],
+      "boy": [
+        {
+          "text": "Ah 漸強",
+          "start": 223.39,
+          "end": 230.87,
+          "rom": ""
+        }
+      ]
+    }
   },
   {
     "id": 60,
@@ -667,7 +1986,26 @@
     "rom": "Aisuru beki mono ni",
     "part": "all",
     "cue": "愛するべきものに ＋ Ah",
-    "enter": 225.07
+    "enter": 225.07,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "愛するべきものに",
+          "start": 226.01,
+          "end": 228.68,
+          "rom": "Aisuru beki mono ni"
+        }
+      ],
+      "boy": [
+        {
+          "text": "愛するべきものに",
+          "start": 226.01,
+          "end": 228.68,
+          "rom": "Aisuru beki mono ni"
+        }
+      ]
+    }
   },
   {
     "id": 61,
@@ -677,7 +2015,33 @@
     "rom": "Fureta shunkan bakari da",
     "part": "all",
     "cue": "ばかりだー ＋ Ah",
-    "enter": 230.87
+    "enter": 230.87,
+    "lanes": {
+      "lead": [
+        {
+          "text": "触れた瞬間ばかりだ",
+          "start": 228.45,
+          "end": 235.03,
+          "rom": "Fureta shunkan bakari da"
+        }
+      ],
+      "girl": [
+        {
+          "text": "ばかりだー ＋ Ah",
+          "start": 230.87,
+          "end": 235.03,
+          "rom": "Bakari da + Ah"
+        }
+      ],
+      "boy": [
+        {
+          "text": "ばかりだー ＋ Ah",
+          "start": 230.87,
+          "end": 235.03,
+          "rom": "Bakari da + Ah"
+        }
+      ]
+    }
   },
   {
     "id": 62,
@@ -687,7 +2051,19 @@
     "rom": "Kitto",
     "part": "lead",
     "cue": "",
-    "enter": 235.03
+    "enter": 235.03,
+    "lanes": {
+      "lead": [
+        {
+          "text": "きっと",
+          "start": 236.19,
+          "end": 237.23,
+          "rom": "Kitto"
+        }
+      ],
+      "girl": [],
+      "boy": []
+    }
   },
   {
     "id": 63,
@@ -697,7 +2073,33 @@
     "rom": "Tobihaneru shinzou ga narashita oto wa",
     "part": "all",
     "cue": "鳴らした音は",
-    "enter": 238.34
+    "enter": 238.34,
+    "lanes": {
+      "lead": [
+        {
+          "text": "飛び跳ねる心臓が 鳴らした音は",
+          "start": 237.41,
+          "end": 241.68,
+          "rom": "Tobihaneru shinzou ga narashita oto wa"
+        }
+      ],
+      "girl": [
+        {
+          "text": "鳴らした音は",
+          "start": 239.43,
+          "end": 241.68,
+          "rom": "Narashita oto wa"
+        }
+      ],
+      "boy": [
+        {
+          "text": "鳴らした音は",
+          "start": 239.43,
+          "end": 241.68,
+          "rom": "Narashita oto wa"
+        }
+      ]
+    }
   },
   {
     "id": 64,
@@ -707,7 +2109,33 @@
     "rom": "Boku ni totte hontou ni taisetsu na mono o",
     "part": "all",
     "cue": "",
-    "enter": 240.83
+    "enter": 240.83,
+    "lanes": {
+      "lead": [
+        {
+          "text": "僕にとって本当に大切なものを",
+          "start": 241.84,
+          "end": 249.01,
+          "rom": "Boku ni totte hontou ni taisetsu na mono o"
+        }
+      ],
+      "girl": [
+        {
+          "text": "僕にとって本当に大切なものを",
+          "start": 241.84,
+          "end": 249.01,
+          "rom": "Boku ni totte hontou ni taisetsu na mono o"
+        }
+      ],
+      "boy": [
+        {
+          "text": "僕にとって本当に大切なものを",
+          "start": 241.84,
+          "end": 249.01,
+          "rom": "Boku ni totte hontou ni taisetsu na mono o"
+        }
+      ]
+    }
   },
   {
     "id": 640,
@@ -717,7 +2145,33 @@
     "rom": "Oshiete kurete ita n da zutto",
     "part": "all",
     "cue": "",
-    "enter": 248.29
+    "enter": 248.29,
+    "lanes": {
+      "lead": [
+        {
+          "text": "教えてくれていたんだずっと",
+          "start": 249.11,
+          "end": 252.99,
+          "rom": "Oshiete kurete ita n da zutto"
+        }
+      ],
+      "girl": [
+        {
+          "text": "教えてくれていたんだずっと",
+          "start": 249.11,
+          "end": 252.99,
+          "rom": "Oshiete kurete ita n da zutto"
+        }
+      ],
+      "boy": [
+        {
+          "text": "教えてくれていたんだずっと",
+          "start": 249.11,
+          "end": 252.99,
+          "rom": "Oshiete kurete ita n da zutto"
+        }
+      ]
+    }
   },
   {
     "id": 65,
@@ -727,7 +2181,33 @@
     "rom": "Itsu datte",
     "part": "all",
     "cue": "",
-    "enter": 252.29
+    "enter": 252.29,
+    "lanes": {
+      "lead": [
+        {
+          "text": "いつだって",
+          "start": 253.22,
+          "end": 254.98,
+          "rom": "Itsu datte"
+        }
+      ],
+      "girl": [
+        {
+          "text": "いつだって",
+          "start": 253.22,
+          "end": 254.98,
+          "rom": "Itsu datte"
+        }
+      ],
+      "boy": [
+        {
+          "text": "いつだって",
+          "start": 253.22,
+          "end": 254.98,
+          "rom": "Itsu datte"
+        }
+      ]
+    }
   },
   {
     "id": 66,
@@ -737,7 +2217,33 @@
     "rom": "Dareka ni harareta rashisa wa iranai",
     "part": "hum",
     "cue": "Ah",
-    "enter": 254.69
+    "enter": 254.69,
+    "lanes": {
+      "lead": [
+        {
+          "text": "誰かに貼られた「らしさ」は要らない",
+          "start": 255.74,
+          "end": 261.07,
+          "rom": "Dareka ni harareta rashisa wa iranai"
+        }
+      ],
+      "girl": [
+        {
+          "text": "Ah",
+          "start": 256.99,
+          "end": 264.6,
+          "rom": ""
+        }
+      ],
+      "boy": [
+        {
+          "text": "Ah",
+          "start": 256.99,
+          "end": 264.6,
+          "rom": ""
+        }
+      ]
+    }
   },
   {
     "id": 67,
@@ -747,7 +2253,33 @@
     "rom": "Doko made mo hibike boku no haato biito",
     "part": "all",
     "cue": "までも → 響け僕のハートビート",
-    "enter": 260.86
+    "enter": 260.86,
+    "lanes": {
+      "lead": [
+        {
+          "text": "どこまでも 響け僕のハートビート",
+          "start": 261.32,
+          "end": 266.07,
+          "rom": "Doko made mo hibike boku no haato biito"
+        }
+      ],
+      "girl": [
+        {
+          "text": "までも → 響け僕のハートビート",
+          "start": 262.1,
+          "end": 266.03,
+          "rom": "Made mo → hibike boku no haato biito"
+        }
+      ],
+      "boy": [
+        {
+          "text": "までも → 響け僕のハートビート",
+          "start": 262.1,
+          "end": 266.03,
+          "rom": "Made mo → hibike boku no haato biito"
+        }
+      ]
+    }
   },
   {
     "id": 68,
@@ -757,7 +2289,33 @@
     "rom": "Dare demo nai jibun no akashi",
     "part": "hum",
     "cue": "Ah",
-    "enter": 265.15
+    "enter": 265.15,
+    "lanes": {
+      "lead": [
+        {
+          "text": "誰でもない 自分の証",
+          "start": 266.29,
+          "end": 271.27,
+          "rom": "Dare demo nai jibun no akashi"
+        }
+      ],
+      "girl": [
+        {
+          "text": "Ah",
+          "start": 266.29,
+          "end": 271.27,
+          "rom": ""
+        }
+      ],
+      "boy": [
+        {
+          "text": "Ah",
+          "start": 266.29,
+          "end": 271.27,
+          "rom": ""
+        }
+      ]
+    }
   },
   {
     "id": 69,
@@ -767,7 +2325,33 @@
     "rom": "Hokorashiku narase",
     "part": "all",
     "cue": "",
-    "enter": 270.42
+    "enter": 270.42,
+    "lanes": {
+      "lead": [
+        {
+          "text": "誇らしく鳴らせ",
+          "start": 271.49,
+          "end": 274.79,
+          "rom": "Hokorashiku narase"
+        }
+      ],
+      "girl": [
+        {
+          "text": "誇らしく鳴らせ",
+          "start": 271.49,
+          "end": 274.79,
+          "rom": "Hokorashiku narase"
+        }
+      ],
+      "boy": [
+        {
+          "text": "誇らしく鳴らせ",
+          "start": 271.49,
+          "end": 274.79,
+          "rom": "Hokorashiku narase"
+        }
+      ]
+    }
   },
   {
     "id": 690,
@@ -777,7 +2361,26 @@
     "rom": "tu ru tu",
     "part": "hum",
     "cue": "",
-    "enter": 273.78
+    "enter": 273.78,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "tu ru tu",
+          "start": 275.15,
+          "end": 276.62,
+          "rom": "tu ru tu"
+        }
+      ],
+      "boy": [
+        {
+          "text": "tu ru tu",
+          "start": 275.15,
+          "end": 276.62,
+          "rom": "tu ru tu"
+        }
+      ]
+    }
   },
   {
     "id": 70,
@@ -787,7 +2390,33 @@
     "rom": "Harisake sou na",
     "part": "hum",
     "cue": "Ah",
-    "enter": 274.97
+    "enter": 274.97,
+    "lanes": {
+      "lead": [
+        {
+          "text": "張り裂けそうな",
+          "start": 276.25,
+          "end": 278.62,
+          "rom": "Harisake sou na"
+        }
+      ],
+      "girl": [
+        {
+          "text": "Ah",
+          "start": 277.14,
+          "end": 280.54,
+          "rom": ""
+        }
+      ],
+      "boy": [
+        {
+          "text": "Ah",
+          "start": 277.14,
+          "end": 280.54,
+          "rom": ""
+        }
+      ]
+    }
   },
   {
     "id": 71,
@@ -797,7 +2426,33 @@
     "rom": "Kokoro de narase",
     "part": "all",
     "cue": "せー",
-    "enter": 279.48
+    "enter": 279.48,
+    "lanes": {
+      "lead": [
+        {
+          "text": "心で鳴らせ",
+          "start": 279.02,
+          "end": 283.8,
+          "rom": "Kokoro de narase"
+        }
+      ],
+      "girl": [
+        {
+          "text": "せー",
+          "start": 280.54,
+          "end": 283.8,
+          "rom": "Se"
+        }
+      ],
+      "boy": [
+        {
+          "text": "せー",
+          "start": 280.54,
+          "end": 283.8,
+          "rom": "Se"
+        }
+      ]
+    }
   },
   {
     "id": 72,
@@ -807,7 +2462,33 @@
     "rom": "Sekai de hitotsu no akashi",
     "part": "all",
     "cue": "",
-    "enter": 283.91
+    "enter": 283.91,
+    "lanes": {
+      "lead": [
+        {
+          "text": "世界で一つの証",
+          "start": 284.8,
+          "end": 288.38,
+          "rom": "Sekai de hitotsu no akashi"
+        }
+      ],
+      "girl": [
+        {
+          "text": "世界で一つの証",
+          "start": 284.8,
+          "end": 288.38,
+          "rom": "Sekai de hitotsu no akashi"
+        }
+      ],
+      "boy": [
+        {
+          "text": "世界で一つの証",
+          "start": 284.8,
+          "end": 288.38,
+          "rom": "Sekai de hitotsu no akashi"
+        }
+      ]
+    }
   },
   {
     "id": 73,
@@ -817,7 +2498,38 @@
     "rom": "Zutto tooku ni mite ita",
     "part": "all",
     "cue": "",
-    "enter": 290.34
+    "enter": 290.34,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "ずっと遠くに見ていた",
+          "start": 291.38,
+          "end": 295.7,
+          "rom": "Zutto tooku ni mite ita"
+        },
+        {
+          "text": "Ah~",
+          "rom": "Ah~",
+          "start": 291.38,
+          "end": 295.7
+        }
+      ],
+      "boy": [
+        {
+          "text": "ずっと遠くに見ていた",
+          "start": 291.38,
+          "end": 295.7,
+          "rom": "Zutto tooku ni mite ita"
+        },
+        {
+          "text": "Ah~",
+          "rom": "Ah~",
+          "start": 291.38,
+          "end": 295.7
+        }
+      ]
+    }
   },
   {
     "id": 74,
@@ -827,7 +2539,38 @@
     "rom": "Zutto saki no mirai wa",
     "part": "all",
     "cue": "",
-    "enter": 295.1
+    "enter": 295.1,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "ずっと先の未来は",
+          "start": 295.81,
+          "end": 300.63,
+          "rom": "Zutto saki no mirai wa"
+        },
+        {
+          "text": "Ah~",
+          "rom": "Ah~",
+          "start": 295.81,
+          "end": 300.63
+        }
+      ],
+      "boy": [
+        {
+          "text": "ずっと先の未来は",
+          "start": 295.81,
+          "end": 300.63,
+          "rom": "Zutto saki no mirai wa"
+        },
+        {
+          "text": "Ah~",
+          "rom": "Ah~",
+          "start": 295.81,
+          "end": 300.63
+        }
+      ]
+    }
   },
   {
     "id": 75,
@@ -837,7 +2580,38 @@
     "rom": "Zutto chikaku ni kite iru",
     "part": "all",
     "cue": "",
-    "enter": 300.07
+    "enter": 300.07,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "ずっと近くに来ている",
+          "start": 301.15,
+          "end": 305.63,
+          "rom": "Zutto chikaku ni kite iru"
+        },
+        {
+          "text": "Ah~",
+          "rom": "Ah~",
+          "start": 301.15,
+          "end": 305.63
+        }
+      ],
+      "boy": [
+        {
+          "text": "ずっと近くに来ている",
+          "start": 301.15,
+          "end": 305.63,
+          "rom": "Zutto chikaku ni kite iru"
+        },
+        {
+          "text": "Ah~",
+          "rom": "Ah~",
+          "start": 301.15,
+          "end": 305.63
+        }
+      ]
+    }
   },
   {
     "id": 76,
@@ -847,7 +2621,38 @@
     "rom": "Zutto zutto",
     "part": "all",
     "cue": "",
-    "enter": 305.16
+    "enter": 305.16,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "ずっとずっと",
+          "start": 305.87,
+          "end": 310.25,
+          "rom": "Zutto zutto"
+        },
+        {
+          "text": "Ah~",
+          "rom": "Ah~",
+          "start": 305.87,
+          "end": 310.25
+        }
+      ],
+      "boy": [
+        {
+          "text": "ずっとずっと",
+          "start": 305.16,
+          "end": 310.25,
+          "rom": "Zutto zutto"
+        },
+        {
+          "text": "Ah~",
+          "rom": "Ah~",
+          "start": 305.87,
+          "end": 310.25
+        }
+      ]
+    }
   },
   {
     "id": 77,
@@ -857,7 +2662,38 @@
     "rom": "Zutto mae kara boku ga",
     "part": "all",
     "cue": "",
-    "enter": 309.97
+    "enter": 309.97,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "ずっと前から僕が",
+          "start": 311.01,
+          "end": 315.56,
+          "rom": "Zutto mae kara boku ga"
+        },
+        {
+          "text": "Ah~",
+          "rom": "Ah~",
+          "start": 311.01,
+          "end": 315.56
+        }
+      ],
+      "boy": [
+        {
+          "text": "ずっと前から僕が",
+          "start": 311.01,
+          "end": 315.56,
+          "rom": "Zutto mae kara boku ga"
+        },
+        {
+          "text": "Ah~",
+          "rom": "Ah~",
+          "start": 311.01,
+          "end": 315.56
+        }
+      ]
+    }
   },
   {
     "id": 78,
@@ -867,27 +2703,120 @@
     "rom": "Zutto sagashite ita mono wa",
     "part": "all",
     "cue": "",
-    "enter": 314.97
+    "enter": 314.97,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "ずっと探していたものは",
+          "start": 315.82,
+          "end": 320.3,
+          "rom": "Zutto sagashite ita mono wa"
+        },
+        {
+          "text": "Ah~",
+          "rom": "Ah~",
+          "start": 315.82,
+          "end": 320.3
+        }
+      ],
+      "boy": [
+        {
+          "text": "ずっと探していたものは",
+          "start": 315.82,
+          "end": 320.3,
+          "rom": "Zutto sagashite ita mono wa"
+        },
+        {
+          "text": "Ah~",
+          "rom": "Ah~",
+          "start": 315.82,
+          "end": 320.3
+        }
+      ]
+    }
   },
   {
     "id": 79,
     "start": 319.93,
-    "end": 325.0,
+    "end": 325,
     "jp": "ずっと近くにあったんだ",
     "rom": "Zutto chikaku ni atta n da",
     "part": "all",
     "cue": "",
-    "enter": 319.93
+    "enter": 319.93,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "ずっと近くにあったんだ",
+          "start": 320.97,
+          "end": 325.37,
+          "rom": "Zutto chikaku ni atta n da"
+        },
+        {
+          "text": "Ah~",
+          "rom": "Ah~",
+          "start": 320.97,
+          "end": 325.37
+        }
+      ],
+      "boy": [
+        {
+          "text": "ずっと近くにあったんだ",
+          "start": 320.97,
+          "end": 325.37,
+          "rom": "Zutto chikaku ni atta n da"
+        },
+        {
+          "text": "Ah~",
+          "rom": "Ah~",
+          "start": 320.97,
+          "end": 325.37
+        }
+      ]
+    }
   },
   {
     "id": 80,
-    "start": 325.0,
+    "start": 325,
     "end": 328.23,
     "jp": "ずっとずっと",
     "rom": "Zutto zutto",
     "part": "all",
     "cue": "",
-    "enter": 325.0
+    "enter": 325,
+    "lanes": {
+      "lead": [],
+      "girl": [
+        {
+          "text": "ずっとずっと",
+          "start": 325.95,
+          "end": 329.1,
+          "rom": "Zutto zutto"
+        },
+        {
+          "text": "Ah~",
+          "rom": "Ah~",
+          "start": 325.95,
+          "end": 329.1
+        }
+      ],
+      "boy": [
+        {
+          "text": "ずっとずっと",
+          "start": 325.95,
+          "end": 329.1,
+          "rom": "Zutto zutto"
+        },
+        {
+          "text": "Ah~",
+          "rom": "Ah~",
+          "start": 325.95,
+          "end": 329.1
+        }
+      ]
+    }
   },
   {
     "id": 81,
@@ -897,7 +2826,33 @@
     "rom": "Kore wa hajimari no aizu da",
     "part": "all",
     "cue": "始まりの合図だ",
-    "enter": 329.03
+    "enter": 329.03,
+    "lanes": {
+      "lead": [
+        {
+          "text": "これは始まりの合図だ",
+          "start": 329.38,
+          "end": 332.65,
+          "rom": "Kore wa hajimari no aizu da"
+        }
+      ],
+      "girl": [
+        {
+          "text": "始まりの合図だ",
+          "start": 330.56,
+          "end": 332.65,
+          "rom": "Hajimari no aizu da"
+        }
+      ],
+      "boy": [
+        {
+          "text": "始まりの合図だ",
+          "start": 330.56,
+          "end": 332.65,
+          "rom": "Hajimari no aizu da"
+        }
+      ]
+    }
   },
   {
     "id": 82,
@@ -907,6 +2862,11 @@
     "rom": "Outro",
     "part": "music",
     "cue": "",
-    "enter": 332
+    "enter": 332,
+    "lanes": {
+      "lead": [],
+      "girl": [],
+      "boy": []
+    }
   }
 ]
