@@ -288,18 +288,30 @@
       ],
       "girl": [
         {
-          "text": "ah-ah-ah → 触れて",
+          "text": "ah-ah-ah",
           "start": 50.08,
-          "end": 55.81,
-          "rom": "Ah-ah-ah → furete"
+          "end": 52.34,
+          "rom": "Ah-ah-ah"
+        },
+        {
+          "text": "触れて",
+          "rom": "furete",
+          "start": 53.4,
+          "end": 56.53
         }
       ],
       "boy": [
         {
-          "text": "ah-ah-ah → 触れて",
+          "text": "ah-ah-ah",
           "start": 50.08,
-          "end": 55.81,
-          "rom": "Ah-ah-ah → furete"
+          "end": 52.34,
+          "rom": "Ah-ah-ah"
+        },
+        {
+          "text": "触れて",
+          "rom": "furete",
+          "start": 53.4,
+          "end": 56.53
         }
       ]
     }
@@ -2505,7 +2517,14 @@
     "cue": "",
     "enter": 290.34,
     "lanes": {
-      "lead": [],
+      "lead": [
+        {
+          "text": "ずっと遠くに見ていた",
+          "rom": "Zutto tooku ni mite ita",
+          "start": 291.38,
+          "end": 295.7
+        }
+      ],
       "girl": [
         {
           "text": "ずっと遠くに見ていた",
@@ -2546,7 +2565,14 @@
     "cue": "",
     "enter": 295.1,
     "lanes": {
-      "lead": [],
+      "lead": [
+        {
+          "text": "ずっと先の未来は",
+          "rom": "Zutto saki no mirai wa",
+          "start": 295.7,
+          "end": 300.63
+        }
+      ],
       "girl": [
         {
           "text": "ずっと先の未来は",
@@ -2587,7 +2613,14 @@
     "cue": "",
     "enter": 300.07,
     "lanes": {
-      "lead": [],
+      "lead": [
+        {
+          "text": "ずっと近くに来ている",
+          "rom": "Zutto chikaku ni kite iru",
+          "start": 301.15,
+          "end": 305.63
+        }
+      ],
       "girl": [
         {
           "text": "ずっと近くに来ている",
@@ -2628,7 +2661,14 @@
     "cue": "",
     "enter": 305.16,
     "lanes": {
-      "lead": [],
+      "lead": [
+        {
+          "text": "ずっとずっと",
+          "rom": "Zutto zutto",
+          "start": 305.63,
+          "end": 310.25
+        }
+      ],
       "girl": [
         {
           "text": "ずっとずっと",
@@ -2669,7 +2709,14 @@
     "cue": "",
     "enter": 309.97,
     "lanes": {
-      "lead": [],
+      "lead": [
+        {
+          "text": "ずっと前から僕が",
+          "rom": "Zutto mae kara boku ga",
+          "start": 311.01,
+          "end": 315.56
+        }
+      ],
       "girl": [
         {
           "text": "ずっと前から僕が",
@@ -2710,7 +2757,14 @@
     "cue": "",
     "enter": 314.97,
     "lanes": {
-      "lead": [],
+      "lead": [
+        {
+          "text": "ずっと探していたものは",
+          "rom": "Zutto sagashite ita mono wa",
+          "start": 315.56,
+          "end": 320.3
+        }
+      ],
       "girl": [
         {
           "text": "ずっと探していたものは",
@@ -2751,7 +2805,14 @@
     "cue": "",
     "enter": 319.93,
     "lanes": {
-      "lead": [],
+      "lead": [
+        {
+          "text": "ずっと近くにあったんだ",
+          "rom": "Zutto chikaku ni atta n da",
+          "start": 320.3,
+          "end": 325.37
+        }
+      ],
       "girl": [
         {
           "text": "ずっと近くにあったんだ",
@@ -2792,7 +2853,14 @@
     "cue": "",
     "enter": 325,
     "lanes": {
-      "lead": [],
+      "lead": [
+        {
+          "text": "ずっとずっと",
+          "rom": "Zutto zutto",
+          "start": 325.37,
+          "end": 329.1
+        }
+      ],
       "girl": [
         {
           "text": "ずっとずっと",
