@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import CopyrightNotice from './CopyrightNotice.vue';
 import ClapCue from './ClapCue.vue';
 import {
   computed,
@@ -41,6 +42,7 @@ import {
   LocateFixed,
   LoaderCircle,
   Github,
+  Info,
   MessageCircle,
   CircleQuestionMark,
   HeartPulse,
@@ -247,10 +249,20 @@ function jump(r: Row, pre = 0) {
   seek(r.start - offset() - pre);
   follow();
 }
+const headings: Record<string, string> = {
+  設定: '練習設定',
+  音源: '練習音源',
+  回報問題: '練習時遇到問題嗎？',
+  聲明: '著作權聲明 · 著作権について',
+  主題: '選擇主題',
+};
 function show(name: string) {
   message.value = '';
   panel.value = name;
-  dlg.value?.showModal();
+  nextTick(() => {
+    dlg.value?.showModal();
+    dlg.value?.scrollTo(0, 0);
+  });
 }
 function edit(r: Row) {
   dlg.value?.close();
@@ -356,6 +368,9 @@ useEventListener(window, 'keydown', (e) => {
         <HeartPulse :size="34" stroke-width="2.4" />
         <div><strong>HEART BEAT</strong><small>YOASOBI</small></div>
       </div>
+      <span class="fan-badge"
+        >非官方 <span>/</span> <span lang="ja">非公式</span></span
+      >
       <div class="title">
         Taipei Dome Cheer Practice <small>2027.01.09 — 01.10</small>
       </div>
@@ -654,6 +669,21 @@ useEventListener(window, 'keydown', (e) => {
           >
         </div>
         <time>05:37</time>
+        <button
+          class="rights"
+          title="著作權聲明 / 著作権について"
+          aria-label="著作權聲明 / 著作権について"
+          aria-haspopup="dialog"
+          @click="show('聲明')"
+        >
+          <Info aria-hidden="true" />
+          <span
+            >著作權<span class="detail">聲明</span> /
+            <span lang="ja"
+              >著作権<span class="detail">について</span></span
+            ></span
+          >
+        </button>
       </div>
       <div class="controls">
         <div class="left">
@@ -749,24 +779,18 @@ useEventListener(window, 'keydown', (e) => {
     </footer>
     <dialog
       ref="dlg"
+      :class="{ 'rights-dialog': panel === '聲明' }"
       aria-labelledby="heading"
       :aria-describedby="panel === '回報問題' ? 'issue-note' : undefined"
     >
       <div class="top">
         <MessageCircle v-if="panel === '回報問題'" aria-hidden="true" />
-        <strong id="heading">{{
-          panel === '設定'
-            ? '練習設定'
-            : panel === '音源'
-              ? '練習音源'
-              : panel === '回報問題'
-                ? '練習時遇到問題嗎？'
-                : '選擇主題'
-        }}</strong>
+        <strong id="heading">{{ headings[panel] }}</strong>
         <div class="grow" />
         <button title="關閉" @click="dlg?.close()"><X /></button>
       </div>
       <div class="body">
+        <CopyrightNotice v-if="panel === '聲明'" />
         <template v-if="panel === '回報問題'">
           <p id="issue-note">
             如果有任何問題，歡迎到 GitHub Issues
@@ -865,10 +889,9 @@ useEventListener(window, 'keydown', (e) => {
             點歌詞從前兩秒開始練習，按 A–B
             依序標記起點、終點及取消。空白鍵播放，方向鍵快轉或倒退五秒。
           </p>
-          <p>
-            非官方應援分區，依聽感編排。詞曲 Ayase · 演唱 YOASOBI ·
-            <a href="https://lrclib.net" target="_blank">LRCLIB 時間參考</a>
-          </p>
+          <button class="choice" @click="show('聲明')">
+            <Info />著作權聲明 / 著作権について
+          </button>
         </template>
         <a
           v-if="panel === '設定'"
@@ -877,7 +900,7 @@ useEventListener(window, 'keydown', (e) => {
           rel="noopener noreferrer"
           >到 GitHub Issues 回報問題 <ExternalLink aria-hidden="true"
         /></a>
-        <p v-if="panel !== '回報問題'" role="status">{{ message }}</p>
+        <p v-if="message" role="status">{{ message }}</p>
       </div>
     </dialog>
   </div>

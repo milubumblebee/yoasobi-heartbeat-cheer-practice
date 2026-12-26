@@ -1,5 +1,13 @@
 # YOASOBI Heart Beat - Taipei Dome Cheer Practice
 
+> **非公式ファンサイト｜Unofficial Fan Project**
+>
+> 当サイトは台湾のファンによる非営利の応援練習サイトです。
+>
+> 本站由台灣粉絲自主製作，為非官方、非營利的應援練習網站。
+
+[著作權聲明與素材來源](#著作權聲明) · [著作権について](#著作権について)
+
 Vue 3、TypeScript、Vite。使用 Node.js 22.12+ 或 24 LTS。在專案目錄執行 npm ci 安裝依賴，執行 npm run dev 啟動開發伺服器，或 npm run build 建置 dist，再用 npm run preview 預覽。使用 HTTP 或 HTTPS 開啟，請保持相同的主機名稱與連接埠以沿用設定。
 
 ## 練習
@@ -41,9 +49,29 @@ Vue 3、TypeScript、Vite。使用 Node.js 22.12+ 或 24 LTS。在專案目錄�
 - **B 自訂拍手** 由該段規律拍點複製一份，可逐拍修改、試聽、刪除或按「記拍」加入目前時間。要重錄整段可先清空拍點，按「試聽」及「開啟錄製」，用空白鍵記拍，Esc 停止。其他時候空白鍵沿用播放器原操作。切回 A 會要求確認再取代自訂拍點。
 - 有效草稿自動存於此瀏覽器。按「儲存為專案預設拍手」並確認後才會寫入 `src/claps.json`。可用 `git diff -- src/claps.json` 核對後提交 PR。正式版只使用建置時的拍手資料。
 
-## 資料
+## 著作權聲明
 
-歌詞由使用者提供，詞曲 Ayase，演唱 YOASOBI。基本時間參考 [LRCLIB](https://lrclib.net/api/get?artist_name=YOASOBI&track_name=HEART%20BEAT)，配合聽辨估算進唱點。背景包含主唱和聲，聲部屬練習安排，實際進唱時間可手動修正。專案供個人練習，對外發佈前應確認素材授權。
+本站由台灣粉絲自主製作，免費提供《HEART BEAT》合唱及拍手練習，無營利目的。本站與 YOASOBI、Ayase、ikura、經紀公司、唱片公司及演唱會主辦單位均無官方合作或背書關係。聲部分配、座位分區與拍手節奏僅供練習，請以官方公告及現場指示為準。
+
+歌詞、樂曲、錄音、影像及其他第三方素材的權利歸各權利人所有。原始碼公開不代表授權重用第三方素材。若要另行發布，請先確認並取得所需授權。
+
+權利人如有疑慮，請來信 [ayuha406645@gmail.com](mailto:ayuha406645@gmail.com)，告知涉及的內容及希望的處理方式。我們會儘速核對，並視情況修改或移除。
+
+## 著作権について
+
+台湾のファンが「HEART BEAT」の合唱と手拍子を練習するために制作した、無料・非営利のサイトです。YOASOBI、Ayase、ikura、所属事務所、レコード会社、公演主催者の公式企画ではなく、提携や推薦を受けていません。パート分けや手拍子は練習用の目安です。当日は公式の案内と会場での指示に従ってください。
+
+歌詞、楽曲、音源、映像などの権利は、それぞれの権利者に帰属します。ソースコードの公開は、第三者の素材の再利用を許諾するものではありません。再公開の際は、必要な許諾を事前に取得してください。
+
+権利者の皆様へ。掲載内容については、該当箇所とご希望の対応を [ayuha406645@gmail.com](mailto:ayuha406645@gmail.com) までお知らせください。速やかに確認のうえ、修正・削除等に対応いたします。
+
+## 素材來源與參考資料 · 楽曲と参考資料
+
+- 《HEART BEAT》團體／ユニット YOASOBI，詞曲／作詞・作曲 Ayase，主唱／歌唱 ikura。[官方 MV／公式 MV](https://www.youtube.com/watch?v=ZSr3P-Rn6x0)
+- Piapro · yoasobi_staff — [合唱版](https://piapro.jp/t/JLzO) · [純伴奏版／インスト版](https://piapro.jp/t/2Wm9)
+- 歌詞時間參考／歌詞のタイミング — [LRCLIB](https://lrclib.net/api/get?artist_name=YOASOBI&track_name=HEART%20BEAT)。歌詞由使用者提供，分唱時間另依聽辨校正。
+- 拍手時間參考／手拍子のタイミング — [YOASOBI 應援教室](https://yoasouentw.com/#song/heart-beat)
+- 座位圖參考台北場售票座位圖重繪。座席図は台北公演のチケット販売用座席図を参考に描き直しました。
 
 ## 測試
 
