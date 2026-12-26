@@ -52,7 +52,7 @@
         {
           "text": "いつか",
           "start": 19.33,
-          "end": 19.8,
+          "end": 19.98,
           "rom": "Itsuka"
         }
       ],
@@ -95,8 +95,8 @@
       "lead": [
         {
           "text": "みだりに君を怒らせてしまったね",
-          "start": 23.47,
-          "end": 29.03,
+          "start": 23.43,
+          "end": 29.41,
           "rom": "Midari ni kimi o okorasete shimatta ne"
         }
       ],
@@ -139,7 +139,7 @@
       "lead": [
         {
           "text": "この心臓の音がうるさくて",
-          "start": 33.73,
+          "start": 33.27,
           "end": 38.19,
           "rom": "Kono shinzou no oto ga urusakute"
         }
@@ -187,7 +187,7 @@
       "lead": [
         {
           "text": "いつだっけ",
-          "start": 38.57,
+          "start": 38.19,
           "end": 39.5,
           "rom": "Itsu dakke"
         }
@@ -209,7 +209,7 @@
       "lead": [
         {
           "text": "これ以上は止めにしようと",
-          "start": 39.56,
+          "start": 39.5,
           "end": 43.1,
           "rom": "Kore ijou wa yame ni shiyou to"
         }
@@ -245,7 +245,7 @@
       "lead": [
         {
           "text": "組み上げてきた積み木を手放した",
-          "start": 43.52,
+          "start": 43.1,
           "end": 48.64,
           "rom": "Kumiagete kita tsumiki o tebanashita"
         }
@@ -253,7 +253,7 @@
       "girl": [
         {
           "text": "Woo~",
-          "start": 42.65,
+          "start": 44.02,
           "end": 48.22,
           "rom": "Woo~"
         }
@@ -261,7 +261,7 @@
       "boy": [
         {
           "text": "Woo~",
-          "start": 42.65,
+          "start": 44.02,
           "end": 48.22,
           "rom": "Woo~"
         }
@@ -281,7 +281,7 @@
       "lead": [
         {
           "text": "鼓動に揺れた指先に触れて",
-          "start": 49.09,
+          "start": 48.64,
           "end": 53.21,
           "rom": "Kodou ni yureta yubisaki ni furete"
         }
@@ -317,7 +317,7 @@
       "lead": [
         {
           "text": "崩れてしまう前にと",
-          "start": 53.41,
+          "start": 53.21,
           "end": 56.53,
           "rom": "Kuzurete shimau mae ni to"
         }
@@ -339,7 +339,7 @@
       "lead": [
         {
           "text": "そう 悩みの種は",
-          "start": 56.87,
+          "start": 56.53,
           "end": 58.92,
           "rom": "Sou nayami no tane wa"
         }
@@ -347,7 +347,7 @@
       "girl": [
         {
           "text": "そう 悩みの種は",
-          "start": 56.87,
+          "start": 56.53,
           "end": 58.92,
           "rom": "Sou nayami no tane wa"
         }
@@ -368,7 +368,7 @@
       "lead": [
         {
           "text": "いつも",
-          "start": 59.03,
+          "start": 58.92,
           "end": 59.56,
           "rom": "Itsumo"
         }
@@ -376,7 +376,7 @@
       "girl": [
         {
           "text": "いつも",
-          "start": 59.03,
+          "start": 58.92,
           "end": 59.56,
           "rom": "Itsumo"
         }
@@ -448,7 +448,7 @@
       "lead": [
         {
           "text": "明日のことと",
-          "start": 62.7,
+          "start": 62.51,
           "end": 63.72,
           "rom": "Ashita no koto to"
         }
@@ -457,7 +457,7 @@
       "boy": [
         {
           "text": "明日のことと",
-          "start": 62.7,
+          "start": 62.51,
           "end": 63.72,
           "rom": "Ashita no koto to"
         }
@@ -477,7 +477,7 @@
       "lead": [
         {
           "text": "未来のこと",
-          "start": 63.74,
+          "start": 63.72,
           "end": 65.11,
           "rom": "Mirai no koto"
         }
@@ -485,7 +485,7 @@
       "girl": [
         {
           "text": "未来のこと",
-          "start": 63.74,
+          "start": 63.72,
           "end": 65.11,
           "rom": "Mirai no koto"
         }
@@ -494,7 +494,7 @@
         {
           "text": "未来のこと",
           "rom": "Mirai no koto",
-          "start": 63.74,
+          "start": 63.72,
           "end": 65.11
         }
       ]
@@ -513,7 +513,7 @@
       "lead": [
         {
           "text": "ばかりだ",
-          "start": 65.33,
+          "start": 65.11,
           "end": 66.63,
           "rom": "Bakari da"
         }
@@ -521,7 +521,7 @@
       "girl": [
         {
           "text": "ばかりだ",
-          "start": 65.33,
+          "start": 65.11,
           "end": 66.63,
           "rom": "Bakari da"
         }
@@ -529,7 +529,7 @@
       "boy": [
         {
           "text": "ばかりだ",
-          "start": 65.33,
+          "start": 65.11,
           "end": 66.63,
           "rom": "Bakari da"
         }
@@ -549,7 +549,7 @@
       "lead": [
         {
           "text": "ねえ 考えるほど駆け足で",
-          "start": 66.78,
+          "start": 66.63,
           "end": 69.71,
           "rom": "Nee kangaeru hodo kakeashi de"
         }
@@ -557,7 +557,7 @@
       "girl": [
         {
           "text": "ねえ 考えるほど駆け足で",
-          "start": 66.78,
+          "start": 66.63,
           "end": 69.71,
           "rom": "Nee kangaeru hodo kakeashi de"
         }
@@ -607,7 +607,7 @@
       "lead": [
         {
           "text": "もっと上手に",
-          "start": 71.83,
+          "start": 71.68,
           "end": 73.81,
           "rom": "Motto jouzu ni"
         }
@@ -615,7 +615,7 @@
       "girl": [
         {
           "text": "もっと上手に",
-          "start": 71.83,
+          "start": 71.68,
           "end": 73.81,
           "rom": "Motto jouzu ni"
         }
@@ -665,7 +665,7 @@
       "lead": [
         {
           "text": "刻めたら",
-          "start": 76.14,
+          "start": 76.16,
           "end": 79.33,
           "rom": "Kizametara"
         }
@@ -673,7 +673,7 @@
       "girl": [
         {
           "text": "刻めたら",
-          "start": 76.14,
+          "start": 76.16,
           "end": 79.33,
           "rom": "Kizametara"
         }
@@ -681,7 +681,7 @@
       "boy": [
         {
           "text": "刻めたら",
-          "start": 76.14,
+          "start": 76.16,
           "end": 79.33,
           "rom": "Kizametara"
         }
@@ -723,7 +723,7 @@
       "lead": [
         {
           "text": "声が震えても",
-          "start": 83.75,
+          "start": 83.68,
           "end": 85.79,
           "rom": "Koe ga furuete mo"
         }
@@ -745,7 +745,7 @@
       "lead": [
         {
           "text": "お構いなし",
-          "start": 85.85,
+          "start": 85.79,
           "end": 87.73,
           "rom": "Okamainashi"
         }
@@ -781,8 +781,8 @@
       "lead": [
         {
           "text": "心は置き去りのままで",
-          "start": 88.12,
-          "end": 93.05,
+          "start": 87.73,
+          "end": 93.15,
           "rom": "Kokoro wa okizari no mama de"
         }
       ],
@@ -817,7 +817,7 @@
       "lead": [
         {
           "text": "加速していくビート",
-          "start": 93.31,
+          "start": 93.15,
           "end": 95.57,
           "rom": "Kasoku shite iku biito"
         }
@@ -853,7 +853,7 @@
       "lead": [
         {
           "text": "まだ準備も出来ていないのに",
-          "start": 95.6,
+          "start": 95.57,
           "end": 99.08,
           "rom": "Mada junbi mo dekite inai no ni"
         }
@@ -911,7 +911,7 @@
       "lead": [
         {
           "text": "はみ出さないように",
-          "start": 103.59,
+          "start": 103.7,
           "end": 105.58,
           "rom": "Hamidasanai you ni"
         }
@@ -919,7 +919,7 @@
       "girl": [
         {
           "text": "はみ出さないように",
-          "start": 103.59,
+          "start": 103.7,
           "end": 105.58,
           "rom": "Hamidasanai you ni"
         }
@@ -927,7 +927,7 @@
       "boy": [
         {
           "text": "はみ出さないように",
-          "start": 103.59,
+          "start": 103.7,
           "end": 105.58,
           "rom": "Hamidasanai you ni"
         }
@@ -947,7 +947,7 @@
       "lead": [
         {
           "text": "揃えられた僕を取り残したままで",
-          "start": 105.55,
+          "start": 105.58,
           "end": 112.96,
           "rom": "Soroerareta boku o torinokoshita mama de"
         }
@@ -955,7 +955,7 @@
       "girl": [
         {
           "text": "揃えられた僕を取り残したままで",
-          "start": 105.55,
+          "start": 105.58,
           "end": 112.96,
           "rom": "Soroerareta boku o torinokoshita mama de"
         }
@@ -963,7 +963,7 @@
       "boy": [
         {
           "text": "揃えられた僕を取り残したままで",
-          "start": 105.55,
+          "start": 105.58,
           "end": 112.96,
           "rom": "Soroerareta boku o torinokoshita mama de"
         }
@@ -983,7 +983,7 @@
       "lead": [
         {
           "text": "加速する日々よ",
-          "start": 113.13,
+          "start": 112.96,
           "end": 115.36,
           "rom": "Kasoku suru hibi yo"
         }
@@ -991,7 +991,7 @@
       "girl": [
         {
           "text": "加速する日々よ",
-          "start": 113.13,
+          "start": 112.96,
           "end": 115.36,
           "rom": "Kasoku suru hibi yo"
         }
@@ -999,7 +999,7 @@
       "boy": [
         {
           "text": "加速する日々よ",
-          "start": 113.13,
+          "start": 112.96,
           "end": 115.36,
           "rom": "Kasoku suru hibi yo"
         }
@@ -1019,7 +1019,7 @@
       "lead": [
         {
           "text": "どんな風に歩いていたっけ",
-          "start": 115.68,
+          "start": 115.36,
           "end": 119.05,
           "rom": "Donna fuu ni aruite ita kke"
         }
@@ -1027,7 +1027,7 @@
       "girl": [
         {
           "text": "どんな風に歩いていたっけ",
-          "start": 115.68,
+          "start": 115.36,
           "end": 119.05,
           "rom": "Donna fuu ni aruite ita kke"
         }
@@ -1035,7 +1035,7 @@
       "boy": [
         {
           "text": "どんな風に歩いていたっけ",
-          "start": 115.68,
+          "start": 115.36,
           "end": 119.05,
           "rom": "Donna fuu ni aruite ita kke"
         }
@@ -1172,7 +1172,7 @@
       "girl": [
         {
           "text": "ずっと先の未来は",
-          "start": 131.66,
+          "start": 131.34,
           "end": 135.93,
           "rom": "Zutto saki no mirai wa"
         }
@@ -1180,7 +1180,7 @@
       "boy": [
         {
           "text": "ずっと先の未来は",
-          "start": 131.66,
+          "start": 131.34,
           "end": 135.93,
           "rom": "Zutto saki no mirai wa"
         }
@@ -1230,7 +1230,7 @@
       "girl": [
         {
           "text": "ずっとずっと",
-          "start": 141.45,
+          "start": 141.18,
           "end": 146.53,
           "rom": "Zutto zutto"
         }
@@ -1238,7 +1238,7 @@
       "boy": [
         {
           "text": "ずっとずっと",
-          "start": 141.45,
+          "start": 141.18,
           "end": 146.53,
           "rom": "Zutto zutto"
         }
@@ -1355,7 +1355,7 @@
       "lead": [
         {
           "text": "いつも",
-          "start": 167.95,
+          "start": 167.67,
           "end": 168.36,
           "rom": "Itsumo"
         }
@@ -1413,7 +1413,7 @@
       "lead": [
         {
           "text": "これからのこと",
-          "start": 171.5,
+          "start": 171.33,
           "end": 172.78,
           "rom": "Kore kara no koto"
         }
@@ -1435,7 +1435,7 @@
       "lead": [
         {
           "text": "肝心なとこ",
-          "start": 172.84,
+          "start": 172.78,
           "end": 174.82,
           "rom": "Kanjin na toko"
         }
@@ -1471,8 +1471,8 @@
       "lead": [
         {
           "text": "今も考えれば考えるほど",
-          "start": 175.05,
-          "end": 178.92,
+          "start": 174.82,
+          "end": 178.78,
           "rom": "Ima mo kangaereba kangaeru hodo"
         }
       ],
@@ -1543,7 +1543,7 @@
       "lead": [
         {
           "text": "もっと格好良く",
-          "start": 180.81,
+          "start": 180.69,
           "end": 182.84,
           "rom": "Motto kakkoyoku"
         }
@@ -1551,7 +1551,7 @@
       "girl": [
         {
           "text": "もっと格好良く",
-          "start": 180.81,
+          "start": 180.69,
           "end": 182.84,
           "rom": "Motto kakkoyoku"
         }
@@ -1559,7 +1559,7 @@
       "boy": [
         {
           "text": "もっと格好良く",
-          "start": 180.81,
+          "start": 180.69,
           "end": 182.84,
           "rom": "Motto kakkoyoku"
         }
@@ -1615,7 +1615,7 @@
       "lead": [
         {
           "text": "進めたら",
-          "start": 185.19,
+          "start": 184.95,
           "end": 188.57,
           "rom": "Susumetara"
         }
@@ -1667,7 +1667,7 @@
       "girl": [
         {
           "text": "声が震えても",
-          "start": 192.63,
+          "start": 192.42,
           "end": 194.64,
           "rom": "Koe ga furuete mo"
         }
@@ -1675,7 +1675,7 @@
       "boy": [
         {
           "text": "声が震えても",
-          "start": 192.63,
+          "start": 192.42,
           "end": 194.64,
           "rom": "Koe ga furuete mo"
         }
@@ -1696,7 +1696,7 @@
       "girl": [
         {
           "text": "お構いなし",
-          "start": 194.87,
+          "start": 194.64,
           "end": 196.79,
           "rom": "Okamainashi"
         }
@@ -1704,7 +1704,7 @@
       "boy": [
         {
           "text": "お構いなし",
-          "start": 194.87,
+          "start": 194.64,
           "end": 196.79,
           "rom": "Okamainashi"
         }
@@ -1725,7 +1725,7 @@
       "girl": [
         {
           "text": "心は置き去りのままで",
-          "start": 196.92,
+          "start": 196.79,
           "end": 202.12,
           "rom": "Kokoro wa okizari no mama de"
         }
@@ -1733,7 +1733,7 @@
       "boy": [
         {
           "text": "心は置き去りのままで",
-          "start": 196.92,
+          "start": 196.79,
           "end": 202.12,
           "rom": "Kokoro wa okizari no mama de"
         }
@@ -1754,7 +1754,7 @@
       "girl": [
         {
           "text": "加速していくビート",
-          "start": 202.16,
+          "start": 202.12,
           "end": 204.41,
           "rom": "Kasoku shite iku biito"
         }
@@ -1762,7 +1762,7 @@
       "boy": [
         {
           "text": "加速していくビート",
-          "start": 202.16,
+          "start": 202.12,
           "end": 204.41,
           "rom": "Kasoku shite iku biito"
         }
@@ -1783,7 +1783,7 @@
       "girl": [
         {
           "text": "張り裂けてしまいそうだ",
-          "start": 204.69,
+          "start": 204.41,
           "end": 207.97,
           "rom": "Harisakete shimai sou da"
         }
@@ -1791,7 +1791,7 @@
       "boy": [
         {
           "text": "張り裂けてしまいそうだ",
-          "start": 204.69,
+          "start": 204.41,
           "end": 207.97,
           "rom": "Harisakete shimai sou da"
         }
@@ -1847,7 +1847,7 @@
       "lead": [
         {
           "text": "揺れ動く指先",
-          "start": 211.95,
+          "start": 211.59,
           "end": 214.6,
           "rom": "Yureugoku yubisaki"
         }
@@ -1883,7 +1883,7 @@
       "lead": [
         {
           "text": "いつも思えばこの胸の奥が",
-          "start": 214.66,
+          "start": 214.6,
           "end": 219.69,
           "rom": "Itsumo omoeba kono mune no oku ga"
         }
@@ -1919,7 +1919,7 @@
       "lead": [
         {
           "text": "痛いほど脈打つのは",
-          "start": 219.86,
+          "start": 219.69,
           "end": 223.51,
           "rom": "Itai hodo myakuutsu no wa"
         }
@@ -1955,7 +1955,7 @@
       "lead": [
         {
           "text": "かけがえないものに",
-          "start": 223.53,
+          "start": 223.51,
           "end": 226.56,
           "rom": "Kakegaenai mono ni"
         }
@@ -2078,7 +2078,7 @@
       "lead": [
         {
           "text": "飛び跳ねる心臓が 鳴らした音は",
-          "start": 237.41,
+          "start": 237.23,
           "end": 241.68,
           "rom": "Tobihaneru shinzou ga narashita oto wa"
         }
@@ -2114,7 +2114,7 @@
       "lead": [
         {
           "text": "僕にとって本当に大切なものを",
-          "start": 241.84,
+          "start": 241.68,
           "end": 249.01,
           "rom": "Boku ni totte hontou ni taisetsu na mono o"
         }
@@ -2122,7 +2122,7 @@
       "girl": [
         {
           "text": "僕にとって本当に大切なものを",
-          "start": 241.84,
+          "start": 241.68,
           "end": 249.01,
           "rom": "Boku ni totte hontou ni taisetsu na mono o"
         }
@@ -2130,7 +2130,7 @@
       "boy": [
         {
           "text": "僕にとって本当に大切なものを",
-          "start": 241.84,
+          "start": 241.68,
           "end": 249.01,
           "rom": "Boku ni totte hontou ni taisetsu na mono o"
         }
@@ -2150,7 +2150,7 @@
       "lead": [
         {
           "text": "教えてくれていたんだずっと",
-          "start": 249.11,
+          "start": 249.01,
           "end": 252.99,
           "rom": "Oshiete kurete ita n da zutto"
         }
@@ -2158,7 +2158,7 @@
       "girl": [
         {
           "text": "教えてくれていたんだずっと",
-          "start": 249.11,
+          "start": 249.01,
           "end": 252.99,
           "rom": "Oshiete kurete ita n da zutto"
         }
@@ -2166,7 +2166,7 @@
       "boy": [
         {
           "text": "教えてくれていたんだずっと",
-          "start": 249.11,
+          "start": 249.01,
           "end": 252.99,
           "rom": "Oshiete kurete ita n da zutto"
         }
@@ -2186,7 +2186,7 @@
       "lead": [
         {
           "text": "いつだって",
-          "start": 253.22,
+          "start": 252.99,
           "end": 254.98,
           "rom": "Itsu datte"
         }
@@ -2194,7 +2194,7 @@
       "girl": [
         {
           "text": "いつだって",
-          "start": 253.22,
+          "start": 252.99,
           "end": 254.98,
           "rom": "Itsu datte"
         }
@@ -2202,7 +2202,7 @@
       "boy": [
         {
           "text": "いつだって",
-          "start": 253.22,
+          "start": 252.99,
           "end": 254.98,
           "rom": "Itsu datte"
         }
@@ -2258,7 +2258,7 @@
       "lead": [
         {
           "text": "どこまでも 響け僕のハートビート",
-          "start": 261.32,
+          "start": 261.07,
           "end": 266.07,
           "rom": "Doko made mo hibike boku no haato biito"
         }
@@ -2294,7 +2294,7 @@
       "lead": [
         {
           "text": "誰でもない 自分の証",
-          "start": 266.29,
+          "start": 266.07,
           "end": 271.27,
           "rom": "Dare demo nai jibun no akashi"
         }
@@ -2330,7 +2330,7 @@
       "lead": [
         {
           "text": "誇らしく鳴らせ",
-          "start": 271.49,
+          "start": 271.27,
           "end": 274.79,
           "rom": "Hokorashiku narase"
         }
@@ -2338,7 +2338,7 @@
       "girl": [
         {
           "text": "誇らしく鳴らせ",
-          "start": 271.49,
+          "start": 271.27,
           "end": 274.79,
           "rom": "Hokorashiku narase"
         }
@@ -2346,7 +2346,7 @@
       "boy": [
         {
           "text": "誇らしく鳴らせ",
-          "start": 271.49,
+          "start": 271.27,
           "end": 274.79,
           "rom": "Hokorashiku narase"
         }
@@ -2431,7 +2431,7 @@
       "lead": [
         {
           "text": "心で鳴らせ",
-          "start": 279.02,
+          "start": 278.62,
           "end": 283.8,
           "rom": "Kokoro de narase"
         }
@@ -2511,7 +2511,7 @@
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 291.38,
+          "start": 290.89,
           "end": 295.7
         }
       ],
@@ -2525,7 +2525,7 @@
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 291.38,
+          "start": 290.89,
           "end": 295.7
         }
       ]
@@ -2545,28 +2545,28 @@
       "girl": [
         {
           "text": "ずっと先の未来は",
-          "start": 295.81,
+          "start": 295.7,
           "end": 300.63,
           "rom": "Zutto saki no mirai wa"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 295.81,
+          "start": 295.84,
           "end": 300.63
         }
       ],
       "boy": [
         {
           "text": "ずっと先の未来は",
-          "start": 295.81,
+          "start": 295.7,
           "end": 300.63,
           "rom": "Zutto saki no mirai wa"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 295.81,
+          "start": 295.84,
           "end": 300.63
         }
       ]
@@ -2593,7 +2593,7 @@
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 301.15,
+          "start": 300.63,
           "end": 305.63
         }
       ],
@@ -2607,7 +2607,7 @@
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 301.15,
+          "start": 300.63,
           "end": 305.63
         }
       ]
@@ -2627,28 +2627,28 @@
       "girl": [
         {
           "text": "ずっとずっと",
-          "start": 305.87,
+          "start": 305.63,
           "end": 310.25,
           "rom": "Zutto zutto"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 305.87,
+          "start": 305.61,
           "end": 310.25
         }
       ],
       "boy": [
         {
           "text": "ずっとずっと",
-          "start": 305.16,
+          "start": 305.63,
           "end": 310.25,
           "rom": "Zutto zutto"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 305.87,
+          "start": 305.61,
           "end": 310.25
         }
       ]
@@ -2709,28 +2709,28 @@
       "girl": [
         {
           "text": "ずっと探していたものは",
-          "start": 315.82,
+          "start": 315.56,
           "end": 320.3,
           "rom": "Zutto sagashite ita mono wa"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 315.82,
+          "start": 315.36,
           "end": 320.3
         }
       ],
       "boy": [
         {
           "text": "ずっと探していたものは",
-          "start": 315.82,
+          "start": 315.56,
           "end": 320.3,
           "rom": "Zutto sagashite ita mono wa"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 315.82,
+          "start": 315.36,
           "end": 320.3
         }
       ]
@@ -2750,28 +2750,28 @@
       "girl": [
         {
           "text": "ずっと近くにあったんだ",
-          "start": 320.97,
+          "start": 320.3,
           "end": 325.37,
           "rom": "Zutto chikaku ni atta n da"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 320.97,
+          "start": 320.51,
           "end": 325.37
         }
       ],
       "boy": [
         {
           "text": "ずっと近くにあったんだ",
-          "start": 320.97,
+          "start": 320.3,
           "end": 325.37,
           "rom": "Zutto chikaku ni atta n da"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 320.97,
+          "start": 320.51,
           "end": 325.37
         }
       ]
@@ -2791,28 +2791,28 @@
       "girl": [
         {
           "text": "ずっとずっと",
-          "start": 325.95,
+          "start": 325.37,
           "end": 329.1,
           "rom": "Zutto zutto"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 325.95,
+          "start": 325.37,
           "end": 329.1
         }
       ],
       "boy": [
         {
           "text": "ずっとずっと",
-          "start": 325.95,
+          "start": 325.37,
           "end": 329.1,
           "rom": "Zutto zutto"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 325.95,
+          "start": 325.37,
           "end": 329.1
         }
       ]
