@@ -531,10 +531,11 @@ useEventListener(window, 'keydown', (e) => {
             v-for="(r, i) in rows"
             :key="r.id"
             class="line"
+            :aria-current="i === idx ? 'true' : undefined"
             :class="[
               r.part,
               {
-                current: i === idx && browsing,
+                current: i === idx,
                 dim: !matches(r),
                 sing: browsing && active.some((p) => p.row.id === r.id),
               },

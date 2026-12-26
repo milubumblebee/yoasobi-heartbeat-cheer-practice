@@ -486,15 +486,15 @@ dialog {
   overscroll-behavior: contain;
   scrollbar-width: thin;
   scrollbar-color: var(--line) transparent;
-  padding: 10px 17px 35vh;
+  --lyric-inset: 17px;
+  padding: 10px 0 35vh;
   mask-image: linear-gradient(transparent, #000 5%, #000 87%, transparent);
 }
 .line {
   display: flex;
   align-items: center;
-  padding: 3px 0;
+  padding: 3px var(--lyric-inset);
   position: relative;
-  border-radius: 14px;
   color: var(--sub);
 }
 .text {
@@ -534,20 +534,22 @@ dialog {
 .line.current,
 .line.sing {
   background: var(--wash);
-  box-shadow: inset 3px 0 var(--tone, var(--accent));
   color: var(--ink);
 }
-.current .text strong {
+.browsing .current .text strong {
   font-size: clamp(21px, 1.86vw, 28px);
   color: var(--tone, var(--ink));
 }
-.dim {
+.line.current {
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+}
+.dim:not(.current) {
   opacity: 0.52;
 }
 .pencil {
   opacity: 0;
   position: absolute;
-  right: 3px;
+  right: calc(var(--lyric-inset) + 3px);
   top: 4px;
 }
 .pencil svg {
@@ -841,7 +843,7 @@ dialog::backdrop {
     margin: 0 12px 5px;
   }
   .lines {
-    padding-inline: 10px;
+    --lyric-inset: 10px;
   }
 }
 @media (max-width: 800px) {
@@ -965,7 +967,8 @@ dialog::backdrop {
     font-size: 12px;
   }
   .lines {
-    padding: 4px 7px 21vh;
+    --lyric-inset: 7px;
+    padding: 4px 0 21vh;
   }
   .text {
     gap: 1px;
@@ -974,7 +977,7 @@ dialog::backdrop {
   .text strong {
     font-size: 15px;
   }
-  .current .text strong {
+  .browsing .current .text strong {
     font-size: 18px;
   }
   .text small,
@@ -1075,7 +1078,7 @@ dialog::backdrop {
   .text strong {
     font-size: 15px;
   }
-  .current .text strong {
+  .browsing .current .text strong {
     font-size: 17px;
   }
   .poster span {
