@@ -1,5 +1,13 @@
 <script setup lang="ts">
-import { computed, ref, watch, nextTick, onMounted } from 'vue';
+import {
+  computed,
+  ref,
+  watch,
+  nextTick,
+  onMounted,
+  defineAsyncComponent,
+  shallowRef,
+} from 'vue';
 import { useStorage, useEventListener, useFullscreen } from '@vueuse/core';
 import {
   Activity,
@@ -33,7 +41,11 @@ import {
   HeartPulse,
 } from 'lucide-vue-next';
 import { clock, duration, links, modes, player } from './player';
-import Editor from './Editor.vue';
+import { canEdit, defaults } from './defaults';
+const editingEnabled = !!canEdit;
+const Editor = canEdit
+  ? defineAsyncComponent(() => import('./Editor.vue'))
+  : null;
 import {
   voices,
   phrases,
@@ -43,10 +55,12 @@ import {
   type Lanes,
   summary,
   validLanes,
+  validSheet,
+  linesOf,
   backingAt,
 } from './voices';
 import Arena from './Arena.vue';
-import song from './song.json';
+
 const {
   time,
   mode,
@@ -97,9 +111,13 @@ const sections = [
 const section = computed(
   () => [...sections].reverse().find((s) => time.value >= s[0]) ?? sections[0],
 );
-const data = useStorage<Row[]>('hb-lyrics-v1', structuredClone(song));
+const base = shallowRef(defaults.value);
+const data = canEdit
+  ? useStorage<Row[]>('hb-lyrics-v1', structuredClone(base.value))
+  : defaults;
 
-if (data.value.some((r) => r.id === -1)) data.value = migrate(data.value);
+if (canEdit && data.value.some((r) => r.id === -1))
+  data.value = migrate(data.value);
 const rows = computed(() =>
   data.value.map(summary).sort((a, b) => a.start - b.start),
 );
@@ -244,22 +262,6 @@ function closeEditor() {
   editing.value = null;
   follow();
 }
-function valid(r: Row) {
-  return (
-    r &&
-    Number.isInteger(r.id) &&
-    (r.lanes === undefined || validLanes(r.lanes, duration)) &&
-    [r.jp, r.rom, r.cue].every(
-      (x) => typeof x === 'string' && x.length < 500,
-    ) &&
-    Object.hasOwn(roles, r.part) &&
-    [r.start, r.enter, r.end].every(Number.isFinite) &&
-    r.start >= 0 &&
-    r.start <= r.enter &&
-    r.enter < r.end &&
-    r.end <= duration
-  );
-}
 function download() {
   const a = document.createElement('a');
   a.href = URL.createObjectURL(
@@ -275,13 +277,7 @@ async function restore(e: Event) {
   const input = e.target as HTMLInputElement;
   try {
     const v = migrate(JSON.parse(await input.files![0].text()));
-    if (
-      !Array.isArray(v) ||
-      v.length !== song.length ||
-      !v.every(valid) ||
-      !song.every((r) => v.some((t) => t.id === r.id))
-    )
-      throw Error();
+    if (!validSheet(v, base.value)) throw Error();
     data.value = v;
     editorKey.value++;
     message.value = '已匯入時間軸';
@@ -446,10 +442,13 @@ useEventListener(window, 'keydown', (e) => {
         </div>
       </section>
       <Editor
-        v-if="editing !== null"
+        v-if="editingEnabled && Editor && editing !== null"
         :key="editorKey"
         :initial="editing"
         :sheet="rows"
+        :source="data"
+        :base="base"
+        @saved="base = $event"
         :loop="loop"
         :offset="offset()"
         :current="current.id"
@@ -467,7 +466,11 @@ useEventListener(window, 'keydown', (e) => {
           </button>
           <button class="roma" :aria-pressed="rom" @click="rom = !rom">
             Aa <span>羅馬拼音</span></button
-          ><button title="歌詞校正" @click="edit(current)">
+          ><button
+            v-if="editingEnabled"
+            title="歌詞校正"
+            @click="edit(current)"
+          >
             <SquarePen />
           </button>
         </div>
@@ -509,7 +512,7 @@ useEventListener(window, 'keydown', (e) => {
             <div class="phrases">
               <button
                 v-for="phrase in spot.lines"
-                :key="phrase.row.id"
+                :key="phrase.row.id + '/' + phrase.index"
                 @click="goToPhrase(phrase.start)"
                 :aria-label="roles[spot.voice] + ' 定位 ' + phrase.text"
                 :title="'定位 ' + phrase.text"
@@ -541,12 +544,14 @@ useEventListener(window, 'keydown', (e) => {
               <template v-if="r.lanes && r.part !== 'music'">
                 <small>{{ clock(r.start) }}</small>
                 <template v-for="v in voices" :key="v">
-                  <em v-if="r.lanes[v]" :class="v"
-                    >{{ roles[v] }} · {{ r.lanes[v]?.text }}</em
-                  >
-                  <span v-if="rom && r.lanes[v]?.rom">{{
-                    r.lanes[v]?.rom
-                  }}</span>
+                  <template v-for="(line, n) in linesOf(r.lanes[v])" :key="n">
+                    <em :class="v"
+                      >{{ roles[v] }} · {{ clock(line.start) }}　{{
+                        line.text
+                      }}</em
+                    >
+                    <span v-if="rom && line.rom">{{ line.rom }}</span>
+                  </template>
                 </template>
               </template>
               <template v-else>
@@ -566,7 +571,12 @@ useEventListener(window, 'keydown', (e) => {
                   {{ r.cue }}</em
                 ></template
               ></button
-            ><button class="pencil" :title="'校正 ' + r.jp" @click="edit(r)">
+            ><button
+              v-if="editingEnabled"
+              class="pencil"
+              :title="'校正 ' + r.jp"
+              @click="edit(r)"
+            >
               <SquarePen />
             </button>
           </div>
@@ -765,7 +775,7 @@ useEventListener(window, 'keydown', (e) => {
           <button class="primary" @click="dlg?.close()">完成</button>
         </template>
         <template v-if="panel === '設定'">
-          <label
+          <label v-if="editingEnabled"
             >{{ modes[mode] }} · 歌詞提前秒數（負數為延後）<input
               type="number"
               min="-30"
@@ -782,18 +792,19 @@ useEventListener(window, 'keydown', (e) => {
           <button class="choice" @click="show('音源')">
             <FolderOpen />切換或管理音源
           </button>
-          <button class="choice" @click="edit(current)">
-            <SquarePen />全曲歌詞校正
-          </button>
-          <button class="choice" @click="download">
-            <Download />匯出時間軸 JSON
-          </button>
-          <label
-            ><Upload /> 匯入並取代時間軸<input
-              type="file"
-              accept=".json"
-              @change="restore"
-          /></label>
+          <template v-if="editingEnabled"
+            ><button class="choice" @click="edit(current)">
+              <SquarePen />全曲歌詞校正
+            </button>
+            <button class="choice" @click="download">
+              <Download />匯出時間軸 JSON
+            </button>
+            <label
+              ><Upload /> 匯入並取代時間軸<input
+                type="file"
+                accept=".json"
+                @change="restore" /></label
+          ></template>
           <p>
             點歌詞從前兩秒開始練習，按 A–B
             依序標記起點、終點及取消。空白鍵播放，方向鍵快轉或倒退五秒。

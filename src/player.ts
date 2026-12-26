@@ -6,7 +6,9 @@ declare global {
 import { computed, ref, watch, onMounted, onUnmounted } from 'vue';
 import { useStorage } from '@vueuse/core';
 import { get, set, del } from 'idb-keyval';
-export const duration = 337;
+import { duration } from './voices';
+export { duration };
+import { canEdit } from './defaults';
 export const modes = ['原唱 MV', '合唱練習', '純伴奏', '無聲預演'];
 export const links = [
   'https://www.youtube.com/watch?v=ZSr3P-Rn6x0',
@@ -27,7 +29,9 @@ export function player() {
     mode = useStorage('hb-source', 0),
     volume = useStorage('hb-volume', 75),
     speed = useStorage('hb-speed', 1);
-  const offsets = useStorage('hb-offsets', [0, 0, 0, 0]);
+  const offsets = canEdit
+    ? useStorage('hb-offsets', [0, 0, 0, 0])
+    : ref([0, 0, 0, 0]);
   const playing = ref(false),
     error = ref(''),
     pending = ref(false),
