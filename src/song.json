@@ -1,0 +1,912 @@
+[
+  {
+    "id": 0,
+    "start": 0,
+    "end": 14.73,
+    "jp": "前奏",
+    "rom": "Intro",
+    "part": "music",
+    "cue": "",
+    "enter": 0
+  },
+  {
+    "id": -2,
+    "start": 14.73,
+    "end": 18.32,
+    "jp": "Ooh-oh",
+    "rom": "Ooh-oh",
+    "part": "hum",
+    "cue": "",
+    "enter": 14.73
+  },
+  {
+    "id": 1,
+    "start": 18.32,
+    "end": 19.65,
+    "jp": "いつか",
+    "rom": "Itsuka",
+    "part": "lead",
+    "cue": "",
+    "enter": 18.32
+  },
+  {
+    "id": 2,
+    "start": 19.65,
+    "end": 22.81,
+    "jp": "心にも無い軽口で",
+    "rom": "Kokoro ni mo nai karukuchi de",
+    "part": "lead",
+    "cue": "",
+    "enter": 19.65
+  },
+  {
+    "id": 3,
+    "start": 22.81,
+    "end": 28.49,
+    "jp": "みだりに君を怒らせてしまったね",
+    "rom": "Midari ni kimi o okorasete shimatta ne",
+    "part": "lead",
+    "cue": "",
+    "enter": 22.81
+  },
+  {
+    "id": 4,
+    "start": 28.49,
+    "end": 32.61,
+    "jp": "「ごめんね」さえ言い出せなかった",
+    "rom": "Gomen ne sae iidasenakatta",
+    "part": "lead",
+    "cue": "",
+    "enter": 28.49
+  },
+  {
+    "id": 5,
+    "start": 32.61,
+    "end": 37.63,
+    "jp": "この心臓の音がうるさくて",
+    "rom": "Kono shinzou no oto ga urusakute",
+    "part": "all",
+    "cue": "うるさくて",
+    "enter": 35.21
+  },
+  {
+    "id": 6,
+    "start": 37.63,
+    "end": 38.57,
+    "jp": "いつだっけ",
+    "rom": "Itsu dakke",
+    "part": "hum",
+    "cue": "Woo",
+    "enter": 37.63
+  },
+  {
+    "id": 7,
+    "start": 38.57,
+    "end": 42.65,
+    "jp": "これ以上は止めにしようと",
+    "rom": "Kore ijou wa yame ni shiyou to",
+    "part": "hum",
+    "cue": "Woo 延續",
+    "enter": 38.57
+  },
+  {
+    "id": 8,
+    "start": 42.65,
+    "end": 48.22,
+    "jp": "組み上げてきた積み木を手放した",
+    "rom": "Kumiagete kita tsumiki o tebanashita",
+    "part": "hum",
+    "cue": "Woo 收尾",
+    "enter": 42.65
+  },
+  {
+    "id": 9,
+    "start": 48.22,
+    "end": 52.42,
+    "jp": "鼓動に揺れた指先に触れて",
+    "rom": "Kodou ni yureta yubisaki ni furete",
+    "part": "hum",
+    "cue": "ah-ah-ah → 触れて",
+    "enter": 48.22
+  },
+  {
+    "id": 10,
+    "start": 52.42,
+    "end": 55.68,
+    "jp": "崩れてしまう前にと",
+    "rom": "Kuzurete shimau mae ni to",
+    "part": "lead",
+    "cue": "",
+    "enter": 52.42
+  },
+  {
+    "id": 11,
+    "start": 55.68,
+    "end": 58.09,
+    "jp": "そう 悩みの種は",
+    "rom": "Sou nayami no tane wa",
+    "part": "girl",
+    "cue": "",
+    "enter": 55.68
+  },
+  {
+    "id": 12,
+    "start": 58.09,
+    "end": 58.75,
+    "jp": "いつも",
+    "rom": "Itsumo",
+    "part": "girl",
+    "cue": "",
+    "enter": 58.09
+  },
+  {
+    "id": 120,
+    "start": 58.75,
+    "end": 59.4,
+    "jp": "いつも",
+    "rom": "Itsumo",
+    "part": "boy",
+    "cue": "いつも",
+    "enter": 58.75
+  },
+  {
+    "id": 13,
+    "start": 59.4,
+    "end": 61.53,
+    "jp": "誰かのことと",
+    "rom": "Dareka no koto to",
+    "part": "girl",
+    "cue": "",
+    "enter": 59.4
+  },
+  {
+    "id": 14,
+    "start": 61.53,
+    "end": 62.76,
+    "jp": "明日のことと",
+    "rom": "Ashita no koto to",
+    "part": "boy",
+    "cue": "",
+    "enter": 61.53
+  },
+  {
+    "id": 15,
+    "start": 62.76,
+    "end": 64.26,
+    "jp": "未来のこと",
+    "rom": "Mirai no koto",
+    "part": "girl",
+    "cue": "",
+    "enter": 62.76
+  },
+  {
+    "id": 16,
+    "start": 64.26,
+    "end": 65.79,
+    "jp": "ばかりだ",
+    "rom": "Bakari da",
+    "part": "all",
+    "cue": "",
+    "enter": 64.26
+  },
+  {
+    "id": 17,
+    "start": 65.79,
+    "end": 68.72,
+    "jp": "ねえ 考えるほど駆け足で",
+    "rom": "Nee kangaeru hodo kakeashi de",
+    "part": "girl",
+    "cue": "",
+    "enter": 65.79
+  },
+  {
+    "id": 18,
+    "start": 68.72,
+    "end": 71.18,
+    "jp": "脈打つリズム",
+    "rom": "Myakuutsu rizumu",
+    "part": "girl",
+    "cue": "",
+    "enter": 68.72
+  },
+  {
+    "id": 19,
+    "start": 71.18,
+    "end": 73.48,
+    "jp": "もっと上手に",
+    "rom": "Motto jouzu ni",
+    "part": "all",
+    "cue": "",
+    "enter": 71.18
+  },
+  {
+    "id": 20,
+    "start": 73.48,
+    "end": 75.36,
+    "jp": "もっと綺麗に",
+    "rom": "Motto kirei ni",
+    "part": "all",
+    "cue": "",
+    "enter": 73.48
+  },
+  {
+    "id": 21,
+    "start": 75.36,
+    "end": 79.53,
+    "jp": "刻めたら",
+    "rom": "Kizametara",
+    "part": "all",
+    "cue": "",
+    "enter": 75.36
+  },
+  {
+    "id": 22,
+    "start": 79.53,
+    "end": 82.73,
+    "jp": "足がすくんでしまっても",
+    "rom": "Ashi ga sukunde shimatte mo",
+    "part": "lead",
+    "cue": "",
+    "enter": 79.53
+  },
+  {
+    "id": 23,
+    "start": 82.73,
+    "end": 85.04,
+    "jp": "声が震えても",
+    "rom": "Koe ga furuete mo",
+    "part": "lead",
+    "cue": "",
+    "enter": 82.73
+  },
+  {
+    "id": 24,
+    "start": 85.04,
+    "end": 87.17,
+    "jp": "お構いなし",
+    "rom": "Okamainashi",
+    "part": "hum",
+    "cue": "Ah 延音，跨到下一句",
+    "enter": 85.04
+  },
+  {
+    "id": 25,
+    "start": 87.17,
+    "end": 92.25,
+    "jp": "心は置き去りのままで",
+    "rom": "Kokoro wa okizari no mama de",
+    "part": "all",
+    "cue": "ままで",
+    "enter": 89.67
+  },
+  {
+    "id": 26,
+    "start": 92.25,
+    "end": 94.89,
+    "jp": "加速していくビート",
+    "rom": "Kasoku shite iku biito",
+    "part": "all",
+    "cue": "いく",
+    "enter": 93.55
+  },
+  {
+    "id": 27,
+    "start": 94.89,
+    "end": 99.28,
+    "jp": "まだ準備も出来ていないのに",
+    "rom": "Mada junbi mo dekite inai no ni",
+    "part": "lead",
+    "cue": "",
+    "enter": 94.89
+  },
+  {
+    "id": 28,
+    "start": 99.28,
+    "end": 102.63,
+    "jp": "右向け右の通りに",
+    "rom": "Migi muke migi no toori ni",
+    "part": "all",
+    "cue": "",
+    "enter": 99.28
+  },
+  {
+    "id": 29,
+    "start": 102.63,
+    "end": 104.76,
+    "jp": "はみ出さないように",
+    "rom": "Hamidasanai you ni",
+    "part": "all",
+    "cue": "",
+    "enter": 102.63
+  },
+  {
+    "id": 30,
+    "start": 104.76,
+    "end": 112.2,
+    "jp": "揃えられた僕を取り残したままで",
+    "rom": "Soroerareta boku o torinokoshita mama de",
+    "part": "all",
+    "cue": "",
+    "enter": 104.76
+  },
+  {
+    "id": 31,
+    "start": 112.2,
+    "end": 114.57,
+    "jp": "加速する日々よ",
+    "rom": "Kasoku suru hibi yo",
+    "part": "all",
+    "cue": "",
+    "enter": 112.2
+  },
+  {
+    "id": 32,
+    "start": 114.57,
+    "end": 118.28,
+    "jp": "どんな風に歩いていたっけ",
+    "rom": "Donna fuu ni aruite ita kke",
+    "part": "all",
+    "cue": "",
+    "enter": 114.57
+  },
+  {
+    "id": 320,
+    "start": 118.28,
+    "end": 119.12,
+    "jp": "tu ru tu",
+    "rom": "tu ru tu",
+    "part": "hum",
+    "cue": "",
+    "enter": 118.28
+  },
+  {
+    "id": 33,
+    "start": 119.12,
+    "end": 123.91,
+    "jp": "どんな僕が僕だったっけ",
+    "rom": "Donna boku ga boku datta kke",
+    "part": "all",
+    "cue": "だったっけー",
+    "enter": 122.02
+  },
+  {
+    "id": 34,
+    "start": 123.91,
+    "end": 125.77,
+    "jp": "Ah-ah-ah",
+    "rom": "Ah-ah-ah",
+    "part": "hum",
+    "cue": "",
+    "enter": 123.91
+  },
+  {
+    "id": 35,
+    "start": 125.77,
+    "end": 130.7,
+    "jp": "ずっと遠くに見ていた",
+    "rom": "Zutto tooku ni mite ita",
+    "part": "all",
+    "cue": "",
+    "enter": 125.77
+  },
+  {
+    "id": 36,
+    "start": 130.7,
+    "end": 135.75,
+    "jp": "ずっと先の未来は",
+    "rom": "Zutto saki no mirai wa",
+    "part": "all",
+    "cue": "",
+    "enter": 130.7
+  },
+  {
+    "id": 37,
+    "start": 135.75,
+    "end": 140.54,
+    "jp": "ずっと近くに来ていた",
+    "rom": "Zutto chikaku ni kite ita",
+    "part": "all",
+    "cue": "",
+    "enter": 135.75
+  },
+  {
+    "id": 38,
+    "start": 140.54,
+    "end": 144.52,
+    "jp": "ずっとずっと",
+    "rom": "Zutto zutto",
+    "part": "all",
+    "cue": "",
+    "enter": 140.54
+  },
+  {
+    "id": -3,
+    "start": 144.52,
+    "end": 148.25,
+    "jp": "間奏",
+    "rom": "Interlude",
+    "part": "music",
+    "cue": "",
+    "enter": 144.52
+  },
+  {
+    "id": -4,
+    "start": 148.25,
+    "end": 159.68,
+    "jp": "Ooh-oh",
+    "rom": "Ooh-oh",
+    "part": "hum",
+    "cue": "",
+    "enter": 148.25
+  },
+  {
+    "id": -5,
+    "start": 159.68,
+    "end": 163.75,
+    "jp": "Ah-ah-ah",
+    "rom": "Ah-ah-ah",
+    "part": "hum",
+    "cue": "",
+    "enter": 159.68
+  },
+  {
+    "id": 39,
+    "start": 163.75,
+    "end": 166.97,
+    "jp": "本当に大事なことは",
+    "rom": "Hontou ni daiji na koto wa",
+    "part": "all",
+    "cue": "本当に",
+    "enter": 163.75
+  },
+  {
+    "id": 40,
+    "start": 166.97,
+    "end": 168.27,
+    "jp": "いつも",
+    "rom": "Itsumo",
+    "part": "all",
+    "cue": "誰も",
+    "enter": 166.97
+  },
+  {
+    "id": 41,
+    "start": 168.27,
+    "end": 170.38,
+    "jp": "教えてくれない",
+    "rom": "Oshiete kurenai",
+    "part": "all",
+    "cue": "誰もー",
+    "enter": 168.27
+  },
+  {
+    "id": 42,
+    "start": 170.38,
+    "end": 171.93,
+    "jp": "これからのこと",
+    "rom": "Kore kara no koto",
+    "part": "lead",
+    "cue": "",
+    "enter": 170.38
+  },
+  {
+    "id": 43,
+    "start": 171.93,
+    "end": 174.03,
+    "jp": "肝心なとこ",
+    "rom": "Kanjin na toko",
+    "part": "all",
+    "cue": "",
+    "enter": 171.93
+  },
+  {
+    "id": 44,
+    "start": 174.03,
+    "end": 177.78,
+    "jp": "今も考えれば考えるほど",
+    "rom": "Ima mo kangaereba kangaeru hodo",
+    "part": "all",
+    "cue": "ほど",
+    "enter": 177.03
+  },
+  {
+    "id": 45,
+    "start": 177.78,
+    "end": 179.86,
+    "jp": "分からなくて",
+    "rom": "Wakaranakute",
+    "part": "all",
+    "cue": "",
+    "enter": 177.78
+  },
+  {
+    "id": 46,
+    "start": 179.86,
+    "end": 182.22,
+    "jp": "もっと格好良く",
+    "rom": "Motto kakkoyoku",
+    "part": "all",
+    "cue": "",
+    "enter": 179.86
+  },
+  {
+    "id": 47,
+    "start": 182.22,
+    "end": 184.17,
+    "jp": "もっと胸張って",
+    "rom": "Motto mune hatte",
+    "part": "all",
+    "cue": "",
+    "enter": 182.22
+  },
+  {
+    "id": 48,
+    "start": 184.17,
+    "end": 188.32,
+    "jp": "進めたら",
+    "rom": "Susumetara",
+    "part": "lead",
+    "cue": "",
+    "enter": 184.17
+  },
+  {
+    "id": 49,
+    "start": 188.32,
+    "end": 191.46,
+    "jp": "足がすくんでしまっても",
+    "rom": "Ashi ga sukunde shimatte mo",
+    "part": "all",
+    "cue": "",
+    "enter": 188.32
+  },
+  {
+    "id": 50,
+    "start": 191.46,
+    "end": 193.8,
+    "jp": "声が震えても",
+    "rom": "Koe ga furuete mo",
+    "part": "all",
+    "cue": "",
+    "enter": 191.46
+  },
+  {
+    "id": 51,
+    "start": 193.8,
+    "end": 195.97,
+    "jp": "お構いなし",
+    "rom": "Okamainashi",
+    "part": "all",
+    "cue": "",
+    "enter": 193.8
+  },
+  {
+    "id": 52,
+    "start": 195.97,
+    "end": 201.23,
+    "jp": "心は置き去りのままで",
+    "rom": "Kokoro wa okizari no mama de",
+    "part": "all",
+    "cue": "",
+    "enter": 195.97
+  },
+  {
+    "id": 53,
+    "start": 201.23,
+    "end": 203.66,
+    "jp": "加速していくビート",
+    "rom": "Kasoku shite iku biito",
+    "part": "all",
+    "cue": "",
+    "enter": 201.23
+  },
+  {
+    "id": 54,
+    "start": 203.66,
+    "end": 208.06,
+    "jp": "張り裂けてしまいそうだ",
+    "rom": "Harisakete shimai sou da",
+    "part": "all",
+    "cue": "",
+    "enter": 203.66
+  },
+  {
+    "id": 55,
+    "start": 208.06,
+    "end": 210.61,
+    "jp": "喉につかえた「ごめんね」",
+    "rom": "Nodo ni tsukaeta gomen ne",
+    "part": "hum",
+    "cue": "Ah",
+    "enter": 208.06
+  },
+  {
+    "id": 56,
+    "start": 210.61,
+    "end": 213.59,
+    "jp": "揺れ動く指先",
+    "rom": "Yureugoku yubisaki",
+    "part": "hum",
+    "cue": "Ah 延續",
+    "enter": 210.61
+  },
+  {
+    "id": 57,
+    "start": 213.59,
+    "end": 218.83,
+    "jp": "いつも思えばこの胸の奥が",
+    "rom": "Itsumo omoeba kono mune no oku ga",
+    "part": "all",
+    "cue": "胸の奥が",
+    "enter": 216.59
+  },
+  {
+    "id": 58,
+    "start": 218.83,
+    "end": 222.62,
+    "jp": "痛いほど脈打つのは",
+    "rom": "Itai hodo myakuutsu no wa",
+    "part": "hum",
+    "cue": "Ah",
+    "enter": 218.83
+  },
+  {
+    "id": 59,
+    "start": 222.62,
+    "end": 225.07,
+    "jp": "かけがえないものに",
+    "rom": "Kakegaenai mono ni",
+    "part": "hum",
+    "cue": "Ah 漸強",
+    "enter": 222.62
+  },
+  {
+    "id": 60,
+    "start": 225.07,
+    "end": 227.62,
+    "jp": "愛するべきものに",
+    "rom": "Aisuru beki mono ni",
+    "part": "all",
+    "cue": "愛するべきものに ＋ Ah",
+    "enter": 225.07
+  },
+  {
+    "id": 61,
+    "start": 227.62,
+    "end": 235.03,
+    "jp": "触れた瞬間ばかりだ",
+    "rom": "Fureta shunkan bakari da",
+    "part": "all",
+    "cue": "ばかりだー ＋ Ah",
+    "enter": 230.87
+  },
+  {
+    "id": 62,
+    "start": 235.03,
+    "end": 235.64,
+    "jp": "きっと",
+    "rom": "Kitto",
+    "part": "lead",
+    "cue": "",
+    "enter": 235.03
+  },
+  {
+    "id": 63,
+    "start": 235.64,
+    "end": 240.83,
+    "jp": "飛び跳ねる心臓が 鳴らした音は",
+    "rom": "Tobihaneru shinzou ga narashita oto wa",
+    "part": "all",
+    "cue": "鳴らした音は",
+    "enter": 238.34
+  },
+  {
+    "id": 64,
+    "start": 240.83,
+    "end": 248.29,
+    "jp": "僕にとって本当に大切なものを",
+    "rom": "Boku ni totte hontou ni taisetsu na mono o",
+    "part": "all",
+    "cue": "",
+    "enter": 240.83
+  },
+  {
+    "id": 640,
+    "start": 248.29,
+    "end": 252.29,
+    "jp": "教えてくれていたんだずっと",
+    "rom": "Oshiete kurete ita n da zutto",
+    "part": "all",
+    "cue": "",
+    "enter": 248.29
+  },
+  {
+    "id": 65,
+    "start": 252.29,
+    "end": 254.69,
+    "jp": "いつだって",
+    "rom": "Itsu datte",
+    "part": "all",
+    "cue": "",
+    "enter": 252.29
+  },
+  {
+    "id": 66,
+    "start": 254.69,
+    "end": 260.16,
+    "jp": "誰かに貼られた「らしさ」は要らない",
+    "rom": "Dareka ni harareta rashisa wa iranai",
+    "part": "hum",
+    "cue": "Ah",
+    "enter": 254.69
+  },
+  {
+    "id": 67,
+    "start": 260.16,
+    "end": 265.15,
+    "jp": "どこまでも 響け僕のハートビート",
+    "rom": "Doko made mo hibike boku no haato biito",
+    "part": "all",
+    "cue": "までも → 響け僕のハートビート",
+    "enter": 260.86
+  },
+  {
+    "id": 68,
+    "start": 265.15,
+    "end": 270.42,
+    "jp": "誰でもない 自分の証",
+    "rom": "Dare demo nai jibun no akashi",
+    "part": "hum",
+    "cue": "Ah",
+    "enter": 265.15
+  },
+  {
+    "id": 69,
+    "start": 270.42,
+    "end": 273.78,
+    "jp": "誇らしく鳴らせ",
+    "rom": "Hokorashiku narase",
+    "part": "all",
+    "cue": "",
+    "enter": 270.42
+  },
+  {
+    "id": 690,
+    "start": 273.78,
+    "end": 274.97,
+    "jp": "tu ru tu",
+    "rom": "tu ru tu",
+    "part": "hum",
+    "cue": "",
+    "enter": 273.78
+  },
+  {
+    "id": 70,
+    "start": 274.97,
+    "end": 277.88,
+    "jp": "張り裂けそうな",
+    "rom": "Harisake sou na",
+    "part": "hum",
+    "cue": "Ah",
+    "enter": 274.97
+  },
+  {
+    "id": 71,
+    "start": 277.88,
+    "end": 283.91,
+    "jp": "心で鳴らせ",
+    "rom": "Kokoro de narase",
+    "part": "all",
+    "cue": "せー",
+    "enter": 279.48
+  },
+  {
+    "id": 72,
+    "start": 283.91,
+    "end": 290.34,
+    "jp": "世界で一つの証",
+    "rom": "Sekai de hitotsu no akashi",
+    "part": "all",
+    "cue": "",
+    "enter": 283.91
+  },
+  {
+    "id": 73,
+    "start": 290.34,
+    "end": 295.1,
+    "jp": "ずっと遠くに見ていた",
+    "rom": "Zutto tooku ni mite ita",
+    "part": "all",
+    "cue": "",
+    "enter": 290.34
+  },
+  {
+    "id": 74,
+    "start": 295.1,
+    "end": 300.07,
+    "jp": "ずっと先の未来は",
+    "rom": "Zutto saki no mirai wa",
+    "part": "all",
+    "cue": "",
+    "enter": 295.1
+  },
+  {
+    "id": 75,
+    "start": 300.07,
+    "end": 305.16,
+    "jp": "ずっと近くに来ている",
+    "rom": "Zutto chikaku ni kite iru",
+    "part": "all",
+    "cue": "",
+    "enter": 300.07
+  },
+  {
+    "id": 76,
+    "start": 305.16,
+    "end": 309.97,
+    "jp": "ずっとずっと",
+    "rom": "Zutto zutto",
+    "part": "all",
+    "cue": "",
+    "enter": 305.16
+  },
+  {
+    "id": 77,
+    "start": 309.97,
+    "end": 314.97,
+    "jp": "ずっと前から僕が",
+    "rom": "Zutto mae kara boku ga",
+    "part": "all",
+    "cue": "",
+    "enter": 309.97
+  },
+  {
+    "id": 78,
+    "start": 314.97,
+    "end": 319.93,
+    "jp": "ずっと探していたものは",
+    "rom": "Zutto sagashite ita mono wa",
+    "part": "all",
+    "cue": "",
+    "enter": 314.97
+  },
+  {
+    "id": 79,
+    "start": 319.93,
+    "end": 325.0,
+    "jp": "ずっと近くにあったんだ",
+    "rom": "Zutto chikaku ni atta n da",
+    "part": "all",
+    "cue": "",
+    "enter": 319.93
+  },
+  {
+    "id": 80,
+    "start": 325.0,
+    "end": 328.23,
+    "jp": "ずっとずっと",
+    "rom": "Zutto zutto",
+    "part": "all",
+    "cue": "",
+    "enter": 325.0
+  },
+  {
+    "id": 81,
+    "start": 328.23,
+    "end": 332,
+    "jp": "これは始まりの合図だ",
+    "rom": "Kore wa hajimari no aizu da",
+    "part": "all",
+    "cue": "始まりの合図だ",
+    "enter": 329.03
+  },
+  {
+    "id": 82,
+    "start": 332,
+    "end": 337,
+    "jp": "尾奏",
+    "rom": "Outro",
+    "part": "music",
+    "cue": "",
+    "enter": 332
+  }
+]

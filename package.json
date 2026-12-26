@@ -1,0 +1,24 @@
+{
+  "name": "cheer-practice",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.0",
+    "lucide-vue-next": "^0.577.0",
+    "@vueuse/core": "^14.0.0",
+    "idb-keyval": "^6.2.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0",
+    "vue-tsc": "^3.2.0",
+    "@types/youtube": "^0.1.0",
+    "vite-plugin-pwa": "^1.2.0"
+  }
+}
