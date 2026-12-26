@@ -99,6 +99,7 @@ input {
   accent-color: var(--accent);
   min-width: 0;
 }
+.github-link,
 button,
 select {
   cursor: pointer;
@@ -116,6 +117,10 @@ select {
     background 0.2s,
     color 0.2s;
 }
+.github-link {
+  color: inherit;
+}
+.github-link:hover,
 button:hover,
 select:hover {
   background: var(--field);
@@ -846,6 +851,12 @@ dialog::backdrop {
     --lyric-inset: 10px;
   }
 }
+@media (max-width: 360px) {
+  header button,
+  header .github-link {
+    padding-inline: 6px;
+  }
+}
 @media (max-width: 800px) {
   .title {
     display: none;
@@ -1031,6 +1042,7 @@ dialog::backdrop {
     min-height: 340px;
     grid-template-rows: 38px minmax(0, 1fr) auto;
   }
+  header .github-link,
   header button {
     min-height: 30px;
   }

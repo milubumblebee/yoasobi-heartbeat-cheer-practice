@@ -39,6 +39,7 @@ import {
   Users,
   LocateFixed,
   LoaderCircle,
+  Github,
   HeartPulse,
 } from 'lucide-vue-next';
 import { clock, duration, links, modes, player } from './player';
@@ -357,6 +358,16 @@ useEventListener(window, 'keydown', (e) => {
       <button v-if="isSupported" title="全螢幕" @click="full()">
         <Minimize v-if="isFullscreen" /><Maximize v-else />
       </button>
+      <a
+        class="github-link"
+        href="https://github.com/milubumblebee/yoasobi-heartbeat-cheer-practice"
+        target="_blank"
+        rel="noopener noreferrer"
+        title="在 GitHub 查看專案"
+        aria-label="在 GitHub 查看專案（另開分頁）"
+      >
+        <Github aria-hidden="true" />
+      </a>
     </header>
     <main :class="{ editing: editing !== null }">
       <section class="scene">
