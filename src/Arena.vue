@@ -4,13 +4,11 @@ const p = defineProps<{
   theme: string
   part: string
   ready: string
-  playing: boolean
-  time: number
 }>()
 const canvas = ref<HTMLCanvasElement>()
 let context: CanvasRenderingContext2D
 const plates: HTMLCanvasElement[] = []
-// Pre-render both halves independently so the animation only blends cached textures.
+// Pre-render both halves independently to reuse the seat textures when vocal parts change.
 function build() {
   const light = p.theme === 'white'
   plates.length = 0
@@ -103,41 +101,27 @@ function build() {
   context = canvas.value!.getContext('2d')!
   render()
 }
-const reduced = matchMedia('(prefers-reduced-motion: reduce)')
 function render() {
   if (!context) return
   context.clearRect(0, 0, 1440, 760)
   for (let i = 0; i < 2; i++) {
     const matches = (s: string) =>
       s === 'all' || s === 'hum' || s === (i ? 'boy' : 'girl')
-    const pulse =
-      p.playing && !reduced.matches ? Math.sin(p.time * 10.2 + i * 0.25) : 0
     context.globalAlpha = 1
     context.drawImage(plates[i * 2]!, 0, 0)
     context.globalAlpha = matches(p.part)
       ? p.part === 'hum'
-        ? 0.52 + 0.25 * pulse
-        : 0.91 + 0.09 * pulse
+        ? 0.77
+        : 1
       : matches(p.ready)
         ? 0.31
         : 0
     context.drawImage(plates[i * 2 + 1]!, 0, 0)
-    if (p.part === 'all' && p.playing && p.time >= 290 && !reduced.matches) {
-      const y = ((p.time * 440) % 940) - 120
-      context.save()
-      context.globalCompositeOperation = 'lighter'
-      context.globalAlpha = 0.55
-      context.beginPath()
-      context.rect(0, y, 1440, 85)
-      context.clip()
-      context.drawImage(plates[i * 2 + 1]!, 0, 0)
-      context.restore()
-    }
   }
 }
 onMounted(build)
 watch(() => p.theme, build)
-watch(() => [p.part, p.ready, p.time, p.playing], render)
+watch(() => [p.part, p.ready], render)
 onUnmounted(() => (plates.length = 0))
 </script>
 <template>

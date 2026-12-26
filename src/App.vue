@@ -409,8 +409,6 @@ useEventListener(window, 'keydown', (e) => {
               :theme="theme"
               :part="part"
               :ready="preparing?.part || ''"
-              :playing="playing"
-              :time="time"
             />
           </div>
         </div>
