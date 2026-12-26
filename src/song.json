@@ -484,10 +484,10 @@
       ],
       "girl": [
         {
-          "text": "未来のこと",
+          "text": "未来の",
           "start": 63.72,
-          "end": 65.11,
-          "rom": "Mirai no koto"
+          "end": 64.7,
+          "rom": "Mirai no"
         }
       ],
       "boy": [
@@ -518,14 +518,7 @@
           "rom": "Bakari da"
         }
       ],
-      "girl": [
-        {
-          "text": "ばかりだ",
-          "start": 65.11,
-          "end": 66.63,
-          "rom": "Bakari da"
-        }
-      ],
+      "girl": [],
       "boy": [
         {
           "text": "ばかりだ",
@@ -680,10 +673,10 @@
       ],
       "boy": [
         {
-          "text": "刻めたら",
-          "start": 76.16,
+          "text": "たら",
+          "start": 77.7,
           "end": 79.33,
-          "rom": "Kizametara"
+          "rom": "tara"
         }
       ]
     }
@@ -2027,18 +2020,18 @@
       ],
       "girl": [
         {
-          "text": "ばかりだー ＋ Ah",
+          "text": "ばかりだー Ah",
           "start": 230.87,
           "end": 235.03,
-          "rom": "Bakari da + Ah"
+          "rom": "Bakari da Ah"
         }
       ],
       "boy": [
         {
-          "text": "ばかりだー ＋ Ah",
+          "text": "ばかりだー Ah",
           "start": 230.87,
           "end": 235.03,
-          "rom": "Bakari da + Ah"
+          "rom": "Bakari da Ah"
         }
       ]
     }
@@ -2231,7 +2224,7 @@
         {
           "text": "Ah",
           "start": 256.99,
-          "end": 264.6,
+          "end": 264.49,
           "rom": ""
         }
       ],
@@ -2239,7 +2232,7 @@
         {
           "text": "Ah",
           "start": 256.99,
-          "end": 264.6,
+          "end": 264.49,
           "rom": ""
         }
       ]
@@ -2265,18 +2258,30 @@
       ],
       "girl": [
         {
-          "text": "までも → 響け僕のハートビート",
-          "start": 262.1,
-          "end": 266.03,
-          "rom": "Made mo → hibike boku no haato biito"
+          "text": "どこまでも 響け僕の",
+          "start": 261.07,
+          "end": 264.49,
+          "rom": "Doko made mo hibike boku no"
+        },
+        {
+          "text": "ハートビート",
+          "rom": "haato biito",
+          "start": 264.49,
+          "end": 266.03
         }
       ],
       "boy": [
         {
-          "text": "までも → 響け僕のハートビート",
-          "start": 262.1,
-          "end": 266.03,
-          "rom": "Made mo → hibike boku no haato biito"
+          "text": "どこまでも 響け僕の",
+          "start": 261.07,
+          "end": 264.49,
+          "rom": "Doko made mo hibike boku no"
+        },
+        {
+          "text": "ハートビート",
+          "rom": "haato biito",
+          "start": 264.49,
+          "end": 266.03
         }
       ]
     }
@@ -2304,7 +2309,7 @@
           "text": "Ah",
           "start": 266.29,
           "end": 271.27,
-          "rom": ""
+          "rom": "Ah"
         }
       ],
       "boy": [
@@ -2312,7 +2317,7 @@
           "text": "Ah",
           "start": 266.29,
           "end": 271.27,
-          "rom": ""
+          "rom": "Ah"
         }
       ]
     }
@@ -2552,7 +2557,7 @@
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 295.84,
+          "start": 295.7,
           "end": 300.63
         }
       ],
@@ -2566,7 +2571,7 @@
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 295.84,
+          "start": 295.7,
           "end": 300.63
         }
       ]
@@ -2634,7 +2639,7 @@
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 305.61,
+          "start": 305.63,
           "end": 310.25
         }
       ],
@@ -2648,7 +2653,7 @@
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 305.61,
+          "start": 305.63,
           "end": 310.25
         }
       ]
@@ -2716,7 +2721,7 @@
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 315.36,
+          "start": 315.56,
           "end": 320.3
         }
       ],
@@ -2730,7 +2735,7 @@
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 315.36,
+          "start": 315.56,
           "end": 320.3
         }
       ]
@@ -2757,7 +2762,7 @@
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 320.51,
+          "start": 320.3,
           "end": 325.37
         }
       ],
@@ -2771,7 +2776,7 @@
         {
           "text": "Ah~",
           "rom": "Ah~",
-          "start": 320.51,
+          "start": 320.3,
           "end": 325.37
         }
       ]
