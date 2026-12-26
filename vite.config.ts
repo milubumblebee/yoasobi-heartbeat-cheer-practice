@@ -12,7 +12,7 @@ export default defineConfig(({ command, mode, isPreview }) => {
       editor && lyricsWriter(),
       VitePWA({
         manifest: {
-          name: 'YOASOBI Heart Beat - Taipei Doom Cheer Practice',
+          name: 'YOASOBI Heart Beat - Taipei Dome Cheer Practice',
           short_name: 'Heart Beat',
           theme_color: '#0b0b18',
           background_color: '#0b0b18',

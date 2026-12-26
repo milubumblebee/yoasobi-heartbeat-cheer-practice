@@ -357,7 +357,7 @@ useEventListener(window, 'keydown', (e) => {
         <div><strong>HEART BEAT</strong><small>YOASOBI</small></div>
       </div>
       <div class="title">
-        Taipei Doom Cheer Practice <small>2027.01.09 — 01.10</small>
+        Taipei Dome Cheer Practice <small>2027.01.09 — 01.10</small>
       </div>
       <div class="grow"></div>
       <button

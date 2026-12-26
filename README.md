@@ -1,4 +1,4 @@
-# YOASOBI Heart Beat - Taipei Doom Cheer Practice
+# YOASOBI Heart Beat - Taipei Dome Cheer Practice
 
 Vue 3、TypeScript、Vite。使用 Node.js 22.12+ 或 24 LTS。在專案目錄執行 npm ci 安裝依賴，執行 npm run dev 啟動開發伺服器，或 npm run build 建置 dist，再用 npm run preview 預覽。使用 HTTP 或 HTTPS 開啟，請保持相同的主機名稱與連接埠以沿用設定。
 
