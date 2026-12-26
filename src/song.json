@@ -216,18 +216,18 @@
       ],
       "girl": [
         {
-          "text": "Woo 延續",
+          "text": "Woo~",
           "start": 40.31,
           "end": 42.29,
-          "rom": ""
+          "rom": "Woo~"
         }
       ],
       "boy": [
         {
-          "text": "Woo 延續",
+          "text": "Woo~",
           "start": 40.31,
           "end": 42.29,
-          "rom": ""
+          "rom": "Woo~"
         }
       ]
     }
@@ -252,18 +252,18 @@
       ],
       "girl": [
         {
-          "text": "Woo 收尾",
+          "text": "Woo~",
           "start": 42.65,
           "end": 48.22,
-          "rom": ""
+          "rom": "Woo~"
         }
       ],
       "boy": [
         {
-          "text": "Woo 收尾",
+          "text": "Woo~",
           "start": 42.65,
           "end": 48.22,
-          "rom": ""
+          "rom": "Woo~"
         }
       ]
     }
@@ -755,7 +755,7 @@
           "text": "Ah ~~",
           "start": 86.76,
           "end": 89.16,
-          "rom": ""
+          "rom": "Ah ~~"
         }
       ],
       "boy": [
@@ -763,7 +763,7 @@
           "text": "Ah ~~",
           "start": 86.76,
           "end": 89.16,
-          "rom": ""
+          "rom": "Ah ~~"
         }
       ]
     }
@@ -827,7 +827,7 @@
           "text": "Woo~",
           "start": 95.34,
           "end": 96.91,
-          "rom": ""
+          "rom": "Woo~"
         }
       ],
       "boy": [
@@ -835,7 +835,7 @@
           "text": "Woo~",
           "start": 95.34,
           "end": 96.91,
-          "rom": ""
+          "rom": "Woo~"
         }
       ]
     }
