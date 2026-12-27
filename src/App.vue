@@ -517,49 +517,52 @@ useEventListener(window, 'keydown', (e) => {
             <span>練習時遇到問題嗎</span>
             <CircleQuestionMark aria-hidden="true" />
           </button>
-          <button title="練習設定" @click="show('設定')">
+          <button aria-label="練習設定" @click="show('設定')">
             <SlidersHorizontal /><span v-if="compactHeader">練習設定</span>
           </button>
-          <div class="icon-actions">
-            <div
-              ref="themePicker"
-              class="theme-picker"
-              @focusout="onThemeBlur"
-              @click.stop
+          <div
+            ref="themePicker"
+            class="theme-picker"
+            @focusout="onThemeBlur"
+            @click.stop
+          >
+            <button
+              ref="themeButton"
+              aria-label="切換主題"
+              aria-controls="theme-options"
+              :aria-expanded="themeOpen"
+              @click="themeOpen = !themeOpen"
             >
-              <button
-                ref="themeButton"
-                title="切換主題"
-                aria-label="切換主題"
-                aria-controls="theme-options"
-                :aria-expanded="themeOpen"
-                @click="themeOpen = true"
-              >
-                <Palette aria-hidden="true" />
-              </button>
-              <div v-show="themeOpen" id="theme-options" role="group" aria-label="佈景主題">
-                <button
-                  v-for="(name, k) in themes"
-                  :key="k"
-                  :aria-pressed="theme === k"
-                  @click="theme = k"
-                >
-                  <i :class="k" />{{ name }}
-                </button>
+              <Palette aria-hidden="true" />
+              <template v-if="compactHeader">
+                切換主題<ChevronDown class="theme-arrow" aria-hidden="true" />
+              </template>
+            </button>
+            <div id="theme-options" :inert="!themeOpen" role="group" aria-label="佈景主題">
+              <div class="theme-clip">
+                <div class="theme-list">
+                  <button
+                    v-for="(name, k) in themes"
+                    :key="k"
+                    :aria-pressed="theme === k"
+                    @click="theme = k"
+                  >
+                    <i :class="k" />{{ name }}
+                  </button>
+                </div>
               </div>
             </div>
-            <button
-              class="partners-trigger"
-              title="其他應援伙伴"
-              aria-label="其他應援伙伴"
-              aria-haspopup="dialog"
-              @click="show('伙伴')"
-            >
-              <HandHeart aria-hidden="true" />
-            </button>
           </div>
           <button
-            title="著作權聲明 / 著作権について"
+            class="partners-trigger"
+            aria-label="其他應援伙伴"
+            aria-haspopup="dialog"
+            @click="show('伙伴')"
+          >
+            <HandHeart aria-hidden="true" />
+            <span v-if="compactHeader">其他應援伙伴</span>
+          </button>
+          <button
             aria-label="著作權聲明 / 著作権について"
             aria-haspopup="dialog"
             @click="show('聲明')"
@@ -572,7 +575,6 @@ useEventListener(window, 'keydown', (e) => {
             :href="repository"
             target="_blank"
             rel="noopener noreferrer"
-            title="在 GitHub 查看專案"
             aria-label="在 GitHub 查看專案（另開分頁）"
           >
             <Github aria-hidden="true" /><template v-if="compactHeader"
