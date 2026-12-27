@@ -51,6 +51,7 @@ import {
   LoaderCircle,
   RefreshCw,
   Github,
+  Copyright,
   Info,
   Menu,
   MessageCircle,
@@ -502,6 +503,15 @@ useEventListener(window, 'keydown', (e) => {
               >{{ isFullscreen ? '退出全螢幕' : '全螢幕' }}</span
             >
           </button>
+          <button
+            title="著作權聲明 / 著作権について"
+            aria-label="著作權聲明 / 著作権について"
+            aria-haspopup="dialog"
+            @click="show('聲明')"
+          >
+            <Copyright aria-hidden="true" />
+            <span v-if="compactHeader">著作權聲明 / <span lang="ja">著作権について</span></span>
+          </button>
           <a
             class="github-link"
             :href="repository"
@@ -787,21 +797,6 @@ useEventListener(window, 'keydown', (e) => {
           >
         </div>
         <time>05:37</time>
-        <button
-          class="rights"
-          title="著作權聲明 / 著作権について"
-          aria-label="著作權聲明 / 著作権について"
-          aria-haspopup="dialog"
-          @click="show('聲明')"
-        >
-          <Info aria-hidden="true" />
-          <span
-            >著作權<span class="detail">聲明</span> /
-            <span lang="ja"
-              >著作権<span class="detail">について</span></span
-            ></span
-          >
-        </button>
       </div>
       <div class="controls">
         <div class="left">
