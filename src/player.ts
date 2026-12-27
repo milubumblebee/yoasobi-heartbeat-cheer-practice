@@ -27,7 +27,8 @@ export const clock = (n: number) =>
 export function player() {
   const time = ref(useStorage('hb-position', 0).value),
     mode = useStorage('hb-source', 0),
-    volume = useStorage('hb-volume', 75),
+    level = useStorage('hb-volume', 75),
+    muted = useStorage('hb-muted', false),
     speed = useStorage('hb-speed', 1);
   const offsets = canEdit
     ? useStorage('hb-offsets', [0, 0, 0, 0])
@@ -40,6 +41,31 @@ export function player() {
   const bound = computed(() => mode.value !== 0 || !!files.value[0]);
   const youtube = computed(() => mode.value === 0 && !bound.value);
   const audio = new Audio();
+  // Older versions stored zero as the mute state.
+  if (level.value === 0) {
+    muted.value = true;
+    level.value = 75;
+  }
+  const volume = computed({
+    get: () => (muted.value ? 0 : level.value),
+    set: (value: number) => {
+      if (value > 0) level.value = value;
+      muted.value = value === 0;
+    },
+  });
+  // Probe before attaching a source. Some browsers silently ignore writes.
+  let writable = false;
+  try {
+    audio.volume = 0.5;
+    writable = audio.volume === 0.5;
+  } catch {
+    /* Device controls media volume. */
+  }
+  const ytVolume = ref(true);
+  const canAdjust = computed(
+    () => writable && (!youtube.value || ytVolume.value),
+  );
+  let verifyVolume = 0;
   let yt: YT.Player | undefined,
     ready = false,
     requested = false,
@@ -82,13 +108,37 @@ export function player() {
     } else if (mode.value !== 3 && bound.value) audio.currentTime = time.value;
     remember();
   }
-  function settings() {
-    audio.volume = volume.value / 100;
-    audio.playbackRate = speed.value;
-    if (ready) {
-      yt?.setVolume(volume.value);
-      yt?.setPlaybackRate(speed.value === 0.9 ? 1 : speed.value);
+  function applySound() {
+    clearTimeout(verifyVolume);
+    if (mode.value === 3) return;
+    if (!youtube.value) {
+      if (writable) audio.volume = level.value / 100;
+      audio.muted = muted.value;
+      return;
     }
+    if (!ready || !yt) return;
+    if (muted.value) {
+      yt.mute();
+      return;
+    }
+    if (canAdjust.value) {
+      const target = level.value;
+      yt.setVolume(target);
+      // The iframe responds asynchronously. Only check the latest request.
+      verifyVolume = window.setTimeout(() => {
+        if (!yt || !youtube.value || muted.value || target !== level.value)
+          return;
+        const actual = yt.getVolume();
+        if (Number.isFinite(actual) && Math.abs(actual - target) > 1)
+          ytVolume.value = false;
+      }, 900);
+    }
+    yt.unMute();
+  }
+  function settings() {
+    applySound();
+    audio.playbackRate = speed.value;
+    if (ready) yt?.setPlaybackRate(speed.value === 0.9 ? 1 : speed.value);
   }
   function fail(message: string) {
     pause();
@@ -274,7 +324,8 @@ export function player() {
       error.value = '無法保存音檔，下次需重新選擇。';
     }
   }
-  watch([volume, speed], settings);
+  watch([level, muted], applySound);
+  watch(speed, settings);
   onMounted(async () => {
     assign();
     raf = requestAnimationFrame(tick);
@@ -296,6 +347,7 @@ export function player() {
     pause();
     cancelAnimationFrame(raf);
     clearTimeout(timer);
+    clearTimeout(verifyVolume);
     yt?.destroy();
     Object.values(urls).forEach((v) => URL.revokeObjectURL(v));
     window.removeEventListener('pagehide', remember);
@@ -307,6 +359,8 @@ export function player() {
     mode,
     speed,
     volume,
+    muted,
+    canAdjust,
     time,
     offset,
     offsets,

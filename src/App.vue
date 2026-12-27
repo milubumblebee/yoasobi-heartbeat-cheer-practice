@@ -84,6 +84,8 @@ const {
   time,
   mode,
   volume,
+  muted,
+  canAdjust,
   speed,
   playing,
   pending,
@@ -851,16 +853,26 @@ useEventListener(window, 'keydown', (e) => {
               :value="n"
             >
               {{ n }}×
-            </option></select
-          ><button title="靜音或恢復音量" @click="volume = volume ? 0 : 75">
-            <Volume2 v-if="volume" /><VolumeX v-else /></button
-          ><input
-            type="range"
-            v-model.number="volume"
-            min="0"
-            max="100"
-            aria-label="音量"
-          />
+            </option>
+          </select>
+          <template v-if="mode !== 3">
+            <button
+              :title="muted ? '解除靜音' : '靜音'"
+              :aria-label="muted ? '解除靜音' : '靜音'"
+              @click="muted = !muted"
+            >
+              <VolumeX v-if="muted" /><Volume2 v-else />
+            </button>
+            <input
+              v-if="canAdjust"
+              type="range"
+              v-model.number="volume"
+              min="0"
+              max="100"
+              aria-label="音量"
+            />
+            <small v-else class="device-volume">請用裝置<br />音量鍵</small>
+          </template>
         </div>
       </div>
     </footer>

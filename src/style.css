@@ -875,8 +875,15 @@ option {
 .right {
   justify-content: flex-end;
 }
+.device-volume {
+  font-size: 11px;
+  line-height: 1.2;
+  color: var(--sub);
+  text-align: center;
+  white-space: nowrap;
+}
 .right input {
-  max-width: 95px;
+  width: clamp(48px, 9vw, 95px);
 }
 .update-notice,
 .version-info > div {
@@ -1107,9 +1114,6 @@ dialog::backdrop {
   .top {
     font-size: 15px;
   }
-  .controls .right input {
-    display: none;
-  }
   .chapter svg {
     display: none;
   }
@@ -1220,8 +1224,7 @@ dialog::backdrop {
     gap: 6vw;
   }
   .controls .right input {
-    display: block;
-    max-width: 65px;
+    width: clamp(44px, calc(100vw - 322px), 65px);
   }
   .controls button,
   .controls select {
@@ -1306,12 +1309,16 @@ dialog::backdrop {
     width: 32px;
     height: 32px;
   }
-  .right input {
-    display: none;
-  }
   .controls button {
     padding: 0 4px;
   }
+}
+@media (max-width: 380px) {
+  .controls .chapter select {
+    max-width: clamp(60px, calc(100vw - 260px), 94px);
+  }
+  .controls .left, .controls .right { gap: 1px; }
+  .controls .right select { padding-inline: 1px; }
 }
 @media (max-width: 360px) {
   .sources svg {
@@ -1319,9 +1326,6 @@ dialog::backdrop {
   }
   .sources button:last-child svg {
     display: block;
-  }
-  .controls .right input {
-    display: none;
   }
 }
 .legend {
