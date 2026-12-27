@@ -205,10 +205,10 @@ header {
   font-weight: 600;
   white-space: nowrap;
 }
-@media (max-width: 1300px) {
+@media (max-width: 1390px) {
   .title small { display: none; }
 }
-@media (max-width: 1170px) {
+@media (max-width: 1220px) {
   .title { display: none; }
 }
 @media (max-width: 800px) {
@@ -227,6 +227,17 @@ header {
   header, .header-actions { gap: 3px; }
   header { padding-inline: 2vw; }
   .header-actions > button, .header-actions > a { padding-inline: 7px; }
+}
+.partners-trigger {
+  font-size: 13px;
+}
+@media (max-width: 1420px) {
+  .header-actions:first-child .partners-trigger span {
+    display: none;
+  }
+}
+@media (min-width: 801px) and (max-width: 870px) {
+  .header-actions .chip span { display: none; }
 }
 .menu-toggle {
   width: 44px;
@@ -995,6 +1006,35 @@ dialog::backdrop {
 }
 .body a {
   color: var(--accent);
+}
+.partner-site {
+  display: grid;
+  gap: 6px;
+  background: var(--field);
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  text-decoration: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .partner-site {
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+  }
+}
+.partner-site:hover, .partner-site:focus-visible {
+  background: var(--wash);
+  border-color: var(--accent);
+}
+.partner-site strong {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 15px;
+}
+.partner-site span {
+  color: var(--sub);
+  line-height: 1.65;
 }
 .issue-actions,
 .issue-actions a {

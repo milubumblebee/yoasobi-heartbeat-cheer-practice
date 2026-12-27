@@ -51,6 +51,7 @@ import {
   LoaderCircle,
   RefreshCw,
   Github,
+  HandHeart,
   Copyright,
   Info,
   Menu,
@@ -296,7 +297,25 @@ function jump(r: Row, pre = 0) {
   seek(r.start - offset() - pre);
   follow();
 }
+const partners = [
+  {
+    name: '超惑星｜YOASOBI應援站',
+    url: 'https://yoasobi2027.caibo-design.cc/',
+    description: '跟著歌詞練唱、試算演唱會周邊預算，也能逛逛粉絲創作市集。',
+  },
+  {
+    name: 'YOASOBEATS｜節奏應援',
+    url: 'https://yoasobeats.vercel.app/',
+    description: '夜遊台灣精選 10 首歌曲，帶你跟著音樂打拍子、合唱，熟悉應援手勢。',
+  },
+  {
+    name: 'YOASOBI 應援教室',
+    url: 'https://yoasouentw.com/',
+    description: '搭配 YouTube 影片和繁體中文教學，分段練習應援口號、日文讀音與拍手節奏。',
+  },
+];
 const headings: Record<string, string> = {
+  伙伴: '其他應援伙伴',
   設定: '練習設定',
   音源: '練習音源',
   回報問題: '練習時遇到問題嗎？',
@@ -502,6 +521,15 @@ useEventListener(window, 'keydown', (e) => {
               v-if="compactHeader"
               >{{ isFullscreen ? '退出全螢幕' : '全螢幕' }}</span
             >
+          </button>
+          <button
+            class="partners-trigger"
+            title="其他應援伙伴"
+            aria-label="其他應援伙伴"
+            aria-haspopup="dialog"
+            @click="show('伙伴')"
+          >
+            <HandHeart aria-hidden="true" /><span>其他應援伙伴</span>
           </button>
           <button
             title="著作權聲明 / 著作権について"
@@ -930,12 +958,26 @@ useEventListener(window, 'keydown', (e) => {
       :aria-describedby="panel === '回報問題' ? 'issue-note' : undefined"
     >
       <div class="top">
+        <HandHeart v-if="panel === '伙伴'" aria-hidden="true" />
         <MessageCircle v-if="panel === '回報問題'" aria-hidden="true" />
         <strong id="heading">{{ headings[panel] }}</strong>
         <div class="grow" />
         <button title="關閉" @click="closeDialog()"><X /></button>
       </div>
       <div class="body">
+        <template v-if="panel === '伙伴'">
+          <a
+            v-for="site in partners"
+            :key="site.url"
+            class="partner-site"
+            :href="site.url"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <strong>{{ site.name }} <ExternalLink aria-label="另開分頁" /></strong>
+            <span>{{ site.description }}</span>
+          </a>
+        </template>
         <CopyrightNotice v-if="panel === '聲明'" />
         <template v-if="panel === '回報問題'">
           <p id="issue-note">
