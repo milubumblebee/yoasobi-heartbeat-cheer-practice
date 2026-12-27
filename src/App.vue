@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { useUpdate, version } from './useUpdate';
 import CopyrightNotice from './CopyrightNotice.vue';
 import ClapCue from './ClapCue.vue';
 import {
@@ -47,6 +48,7 @@ import {
   Users,
   LocateFixed,
   LoaderCircle,
+  RefreshCw,
   Github,
   Info,
   Menu,
@@ -99,6 +101,17 @@ const {
   change,
   attach,
 } = player();
+const {
+  available,
+  dismissed,
+  busy,
+  applying,
+  status: updateStatus,
+  supported,
+  check,
+  apply,
+} = useUpdate(pause);
+const production = import.meta.env.PROD;
 const { toggle: full, isFullscreen, isSupported } = useFullscreen();
 const theme = useStorage('hb-theme', 'space'),
   rom = useStorage('hb-rom', true),
@@ -702,7 +715,14 @@ useEventListener(window, 'keydown', (e) => {
       </section>
     </main>
     <footer>
-      <div v-if="error" class="notice">
+      <div v-if="available && !dismissed" class="update-notice">
+        <span role="status">{{ updateStatus }}</span>
+        <button :disabled="applying" @click="dismissed = true">稍後再說</button>
+        <button class="primary" :disabled="applying" @click="apply">
+          立即更新
+        </button>
+      </div>
+      <div v-else-if="error" class="notice">
         <button @click="show('音源')">{{ error }}</button><button
           title="關閉訊息"
           @click="error = ''"
@@ -967,6 +987,27 @@ useEventListener(window, 'keydown', (e) => {
           rel="noopener noreferrer"
           >到 GitHub Issues 回報問題 <ExternalLink aria-hidden="true"
         /></a>
+        <div v-if="panel === '設定'" class="version-info">
+          <div>
+            <span
+              >{{ production ? '版本' : '開發版' }}
+              <code>{{ version }}</code></span
+            >
+            <button
+              v-if="supported"
+              class="primary"
+              :disabled="applying || busy"
+              @click="available ? apply() : check(true)"
+            >
+              <RefreshCw :class="{ spin: busy || applying }" />{{
+                available ? '立即更新' : '檢查更新'
+              }}
+            </button>
+          </div>
+          <p v-if="production" role="status">
+            {{ supported ? updateStatus : '此瀏覽器不支援自動檢查更新' }}
+          </p>
+        </div>
         <p v-if="message" role="status">{{ message }}</p>
       </div>
     </dialog>
