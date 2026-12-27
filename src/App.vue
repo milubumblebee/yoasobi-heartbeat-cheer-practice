@@ -15,7 +15,6 @@ import {
 import {
   useStorage,
   useEventListener,
-  useFullscreen,
   useMediaQuery,
   onClickOutside,
 } from '@vueuse/core';
@@ -33,8 +32,6 @@ import {
   Repeat2,
   Volume2,
   VolumeX,
-  Maximize,
-  Minimize,
   SlidersHorizontal,
   Music2,
   AudioLines,
@@ -120,7 +117,6 @@ const {
   apply,
 } = useUpdate(pause);
 const production = import.meta.env.PROD;
-const { toggle: full, isFullscreen, isSupported } = useFullscreen();
 const theme = useStorage('hb-theme', 'space'),
   rom = useStorage('hb-rom', true),
   side = useStorage('hb-side', 'all');
@@ -267,12 +263,25 @@ const compactHeader = useMediaQuery(
   '(max-width: 800px), (orientation: landscape) and (max-height: 560px)',
 );
 const menuOpen = ref(false);
+const themeOpen = ref(false);
+const themeButton = ref<HTMLButtonElement>();
+const themePicker = ref<HTMLElement>();
+function closeTheme() {
+  themeOpen.value = false;
+  themeButton.value?.focus({ preventScroll: true });
+}
+onClickOutside(themePicker, () => (themeOpen.value = false));
+watch(menuOpen, () => (themeOpen.value = false));
 const tools = ref<HTMLElement>();
 const menuButton = ref<HTMLButtonElement>();
 function closeMenu() {
   if (!menuOpen.value) return;
   menuOpen.value = false;
   menuButton.value?.focus({ preventScroll: true });
+}
+function onThemeBlur(event: FocusEvent) {
+  if (event.relatedTarget instanceof Node && !themePicker.value?.contains(event.relatedTarget))
+    themeOpen.value = false;
 }
 function onToolsBlur(event: FocusEvent) {
   if (
@@ -282,7 +291,10 @@ function onToolsBlur(event: FocusEvent) {
     menuOpen.value = false;
 }
 onClickOutside(tools, () => (menuOpen.value = false));
-watch(compactHeader, () => (menuOpen.value = false));
+watch(compactHeader, () => {
+  menuOpen.value = false;
+  themeOpen.value = false;
+});
 const showHelpLabel = ref(true);
 let helpTimer: number;
 onMounted(() => {
@@ -320,7 +332,6 @@ const headings: Record<string, string> = {
   音源: '練習音源',
   回報問題: '練習時遇到問題嗎？',
   聲明: '著作權聲明 · 著作権について',
-  主題: '選擇主題',
 };
 const closing = ref(false);
 let startedOnBackdrop = false;
@@ -434,6 +445,10 @@ function inputFile(e: Event) {
   el.value = '';
 }
 useEventListener(window, 'keydown', (e) => {
+  if (themeOpen.value) {
+    if (e.key === 'Escape') closeTheme();
+    return;
+  }
   if (menuOpen.value) {
     if (e.key === 'Escape') closeMenu();
     return;
@@ -502,35 +517,47 @@ useEventListener(window, 'keydown', (e) => {
             <span>練習時遇到問題嗎</span>
             <CircleQuestionMark aria-hidden="true" />
           </button>
-          <button class="chip" @click="show('主題')" title="切換主題">
-            <Palette /><span v-if="compactHeader">切換主題</span
-            ><span class="theme-name">{{
-              themes[theme as keyof typeof themes]
-            }}</span
-            ><ChevronDown />
-          </button>
           <button title="練習設定" @click="show('設定')">
             <SlidersHorizontal /><span v-if="compactHeader">練習設定</span>
           </button>
-          <button
-            v-if="isSupported"
-            :title="isFullscreen ? '退出全螢幕' : '全螢幕'"
-            @click="full()"
-          >
-            <Minimize v-if="isFullscreen" /><Maximize v-else /><span
-              v-if="compactHeader"
-              >{{ isFullscreen ? '退出全螢幕' : '全螢幕' }}</span
+          <div class="icon-actions">
+            <div
+              ref="themePicker"
+              class="theme-picker"
+              @focusout="onThemeBlur"
+              @click.stop
             >
-          </button>
-          <button
-            class="partners-trigger"
-            title="其他應援伙伴"
-            aria-label="其他應援伙伴"
-            aria-haspopup="dialog"
-            @click="show('伙伴')"
-          >
-            <HandHeart aria-hidden="true" /><span>其他應援伙伴</span>
-          </button>
+              <button
+                ref="themeButton"
+                title="切換主題"
+                aria-label="切換主題"
+                aria-controls="theme-options"
+                :aria-expanded="themeOpen"
+                @click="themeOpen = true"
+              >
+                <Palette aria-hidden="true" />
+              </button>
+              <div v-show="themeOpen" id="theme-options" role="group" aria-label="佈景主題">
+                <button
+                  v-for="(name, k) in themes"
+                  :key="k"
+                  :aria-pressed="theme === k"
+                  @click="theme = k"
+                >
+                  <i :class="k" />{{ name }}
+                </button>
+              </div>
+            </div>
+            <button
+              class="partners-trigger"
+              title="其他應援伙伴"
+              aria-label="其他應援伙伴"
+              aria-haspopup="dialog"
+              @click="show('伙伴')"
+            >
+              <HandHeart aria-hidden="true" />
+            </button>
+          </div>
           <button
             title="著作權聲明 / 著作権について"
             aria-label="著作權聲明 / 著作権について"
@@ -995,20 +1022,6 @@ useEventListener(window, 'keydown', (e) => {
             </button>
           </div>
         </template>
-        <template v-if="panel === '主題'"
-          ><button
-            class="choice"
-            v-for="(name, k) in themes"
-            :key="k"
-            :aria-pressed="theme === k"
-            @click="
-              theme = k;
-              closeDialog();
-            "
-          >
-            <i :class="k" />{{ name }}
-          </button></template
-        >
         <template v-if="panel === '音源'">
           <div class="tabs">
             <button
