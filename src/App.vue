@@ -11,7 +11,13 @@ import {
   defineAsyncComponent,
   shallowRef,
 } from 'vue';
-import { useStorage, useEventListener, useFullscreen } from '@vueuse/core';
+import {
+  useStorage,
+  useEventListener,
+  useFullscreen,
+  useMediaQuery,
+  onClickOutside,
+} from '@vueuse/core';
 import {
   Activity,
   ChevronDown,
@@ -43,6 +49,7 @@ import {
   LoaderCircle,
   Github,
   Info,
+  Menu,
   MessageCircle,
   CircleQuestionMark,
   HeartPulse,
@@ -235,6 +242,26 @@ function follow() {
   nextTick(center);
 }
 watch([idx, rom], () => nextTick(center));
+const compactHeader = useMediaQuery(
+  '(max-width: 800px), (orientation: landscape) and (max-height: 560px)',
+);
+const menuOpen = ref(false);
+const tools = ref<HTMLElement>();
+const menuButton = ref<HTMLButtonElement>();
+function closeMenu() {
+  if (!menuOpen.value) return;
+  menuOpen.value = false;
+  menuButton.value?.focus({ preventScroll: true });
+}
+function onToolsBlur(event: FocusEvent) {
+  if (
+    event.relatedTarget instanceof Node &&
+    !tools.value?.contains(event.relatedTarget)
+  )
+    menuOpen.value = false;
+}
+onClickOutside(tools, () => (menuOpen.value = false));
+watch(compactHeader, () => (menuOpen.value = false));
 const showHelpLabel = ref(true);
 let helpTimer: number;
 onMounted(() => {
@@ -343,6 +370,10 @@ function inputFile(e: Event) {
   el.value = '';
 }
 useEventListener(window, 'keydown', (e) => {
+  if (menuOpen.value) {
+    if (e.key === 'Escape') closeMenu();
+    return;
+  }
   if (
     dlg.value?.open ||
     /INPUT|SELECT|TEXTAREA/.test((e.target as HTMLElement).tagName)
@@ -366,7 +397,11 @@ useEventListener(window, 'keydown', (e) => {
     <header>
       <div class="brand">
         <HeartPulse :size="34" stroke-width="2.4" />
-        <div><strong>HEART BEAT</strong><small>YOASOBI</small></div>
+        <div>
+          <small>YOASOBI</small>
+          <strong>HEART BEAT</strong>
+          <span class="brand-purpose">應援練習</span>
+        </div>
       </div>
       <span class="fan-badge"
         >非官方 <span>/</span> <span lang="ja">非公式</span></span
@@ -375,36 +410,68 @@ useEventListener(window, 'keydown', (e) => {
         Taipei Dome Cheer Practice <small>2027.01.09 — 01.10</small>
       </div>
       <div class="grow"></div>
-      <button
-        class="help-trigger"
-        :class="{ expanded: showHelpLabel }"
-        aria-label="練習時遇到問題嗎？"
-        aria-haspopup="dialog"
-        @click="show('回報問題')"
-      >
-        <span>練習時遇到問題嗎</span>
-        <CircleQuestionMark aria-hidden="true" />
-      </button>
-      <button class="chip" @click="show('主題')" title="切換主題">
-        <Palette /><span>{{ themes[theme as keyof typeof themes] }}</span
-        ><ChevronDown />
-      </button>
-      <button title="練習設定" @click="show('設定')">
-        <SlidersHorizontal />
-      </button>
-      <button v-if="isSupported" title="全螢幕" @click="full()">
-        <Minimize v-if="isFullscreen" /><Maximize v-else />
-      </button>
-      <a
-        class="github-link"
-        :href="repository"
-        target="_blank"
-        rel="noopener noreferrer"
-        title="在 GitHub 查看專案"
-        aria-label="在 GitHub 查看專案（另開分頁）"
-      >
-        <Github aria-hidden="true" />
-      </a>
+      <div ref="tools" class="header-tools" @focusout="onToolsBlur">
+        <button
+          v-if="compactHeader"
+          ref="menuButton"
+          class="menu-toggle"
+          aria-controls="header-actions"
+          :aria-expanded="menuOpen"
+          :aria-label="menuOpen ? '關閉選單' : '開啟選單'"
+          @click="menuOpen = !menuOpen"
+        >
+          <X v-if="menuOpen" /><Menu v-else />
+        </button>
+        <div
+          id="header-actions"
+          v-show="!compactHeader || menuOpen"
+          class="header-actions"
+          @click="closeMenu"
+        >
+          <button
+            class="help-trigger"
+            :class="{ expanded: showHelpLabel }"
+            aria-label="練習時遇到問題嗎？"
+            aria-haspopup="dialog"
+            @click="show('回報問題')"
+          >
+            <span>練習時遇到問題嗎</span>
+            <CircleQuestionMark aria-hidden="true" />
+          </button>
+          <button class="chip" @click="show('主題')" title="切換主題">
+            <Palette /><span v-if="compactHeader">切換主題</span
+            ><span class="theme-name">{{
+              themes[theme as keyof typeof themes]
+            }}</span
+            ><ChevronDown />
+          </button>
+          <button title="練習設定" @click="show('設定')">
+            <SlidersHorizontal /><span v-if="compactHeader">練習設定</span>
+          </button>
+          <button
+            v-if="isSupported"
+            :title="isFullscreen ? '退出全螢幕' : '全螢幕'"
+            @click="full()"
+          >
+            <Minimize v-if="isFullscreen" /><Maximize v-else /><span
+              v-if="compactHeader"
+              >{{ isFullscreen ? '退出全螢幕' : '全螢幕' }}</span
+            >
+          </button>
+          <a
+            class="github-link"
+            :href="repository"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="在 GitHub 查看專案"
+            aria-label="在 GitHub 查看專案（另開分頁）"
+          >
+            <Github aria-hidden="true" /><template v-if="compactHeader"
+              >GitHub 專案<ExternalLink class="external" aria-hidden="true"
+            /></template>
+          </a>
+        </div>
+      </div>
     </header>
     <main :class="{ editing: editing !== null }">
       <section class="scene">
