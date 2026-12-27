@@ -1360,15 +1360,6 @@ dialog::backdrop {
 .white .bright .bowl svg {
   filter: hue-rotate(79deg) drop-shadow(0 0 6px #ff8490);
 }
-@container (height < 556px) {
-  .embedded .screen {
-    width: min(100cqw, 356px);
-    height: 200px;
-  }
-  .embedded .stage {
-    width: min(100cqw, calc((100cqh - 209px) * 2));
-  }
-}
 @media (max-width: 740px) and (orientation: portrait), (max-width: 560px) {
   .legend {
     gap: 0;
@@ -1376,12 +1367,6 @@ dialog::backdrop {
   }
   .legend .status {
     font-size: 12px;
-  }
-  .app:has(.embedded) {
-    min-height: 815px;
-  }
-  main:has(.embedded) {
-    grid-template-rows: minmax(424px, 57%) minmax(0, 1fr);
   }
   .text em,
   .sing .text em {
@@ -1399,32 +1384,6 @@ dialog::backdrop {
   .legend .status {
     grid-column: 2;
     font-size: 12px;
-  }
-  .scene:has(.embedded) {
-    display: grid;
-    grid-template-columns: 52% 48%;
-    grid-template-rows: auto 1fr auto;
-    gap: 0;
-  }
-  .scene:has(.embedded) .sources,
-  .scene:has(.embedded) .legend {
-    grid-column: 1/-1;
-  }
-  .embedded.show {
-    display: contents;
-  }
-  .embedded .screen {
-    width: 100%;
-    height: 200px;
-    margin-bottom: 0;
-    min-width: 200px;
-  }
-  .embedded .stage {
-    width: 100%;
-    align-self: center;
-  }
-  .app:has(.embedded) {
-    min-height: 380px;
   }
 }
 
@@ -1619,14 +1578,6 @@ dialog::backdrop {
     display: none;
   }
 }
-@media (max-width: 740px) and (orientation: portrait), (max-width: 560px) {
-  .app:has(.embedded) {
-    min-height: 855px;
-  }
-  main:has(.embedded) {
-    grid-template-rows: 420px minmax(0, 1fr);
-  }
-}
 main.editing {
   grid-template-columns: minmax(0, 1fr) minmax(450px, 1.15fr);
 }
@@ -1639,8 +1590,7 @@ main.editing {
   }
 }
 @media (max-width: 780px) and (orientation: portrait), (max-width: 600px) {
-  main.editing,
-  main.editing:has(.embedded) {
+  main.editing {
     grid-template-columns: 100%;
     grid-template-rows: auto minmax(0, 1fr);
     gap: 4px;
@@ -1656,6 +1606,8 @@ main.editing {
     flex: none;
   }
   .editing .embedded .screen {
+    width: min(100%, 356px);
+    height: 200px;
     margin: 0;
   }
   .app:has(main.editing) {
@@ -1666,9 +1618,6 @@ main.editing {
   }
 }
 @media (max-height: 560px) and (orientation: landscape) {
-  .editing .scene:has(.embedded) {
-    display: flex;
-  }
   .editing .stage,
   .editing .legend,
   .editing .sources button > svg:not(:only-child) {
@@ -1679,7 +1628,8 @@ main.editing {
     height: 200px;
   }
   .editing .embedded .screen {
-    max-width: 100%;
+    width: min(100%, 356px);
+    height: 200px;
     margin-bottom: 0;
   }
 }
