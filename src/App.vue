@@ -302,6 +302,31 @@ const headings: Record<string, string> = {
   聲明: '著作權聲明 · 著作権について',
   主題: '選擇主題',
 };
+const closing = ref(false);
+let startedOnBackdrop = false;
+function onBackdrop(event: MouseEvent) {
+  const dialog = dlg.value;
+  if (!dialog || event.target !== dialog || event.button !== 0) return false;
+  const { left, right, top, bottom } = dialog.getBoundingClientRect();
+  return (
+    event.clientX < left || event.clientX >= right ||
+    event.clientY < top || event.clientY >= bottom
+  );
+}
+function handleDialogClick(event: MouseEvent) {
+  if (startedOnBackdrop && onBackdrop(event)) closeDialog();
+  startedOnBackdrop = false;
+}
+async function closeDialog() {
+  const dialog = dlg.value;
+  if (!dialog?.open || closing.value) return;
+  closing.value = true;
+  await nextTick();
+  // Keep the native dialog and its backdrop in the top layer until both fade out.
+  await Promise.allSettled(dialog.getAnimations().map((animation) => animation.finished));
+  dialog.close();
+  closing.value = false;
+}
 function show(name: string) {
   message.value = '';
   panel.value = name;
@@ -311,7 +336,7 @@ function show(name: string) {
   });
 }
 function edit(r: Row) {
-  dlg.value?.close();
+  closeDialog();
   editing.value = r.id;
   editorKey.value++;
 }
@@ -384,7 +409,7 @@ function inputFile(e: Event) {
   const el = e.target as HTMLInputElement;
   if (el.files?.[0]) {
     attach(el.files[0]);
-    dlg.value?.close();
+    closeDialog();
   }
   el.value = '';
 }
@@ -443,7 +468,7 @@ useEventListener(window, 'keydown', (e) => {
         </button>
         <div
           id="header-actions"
-          v-show="!compactHeader || menuOpen"
+          :inert="compactHeader && !menuOpen"
           class="header-actions"
           @click="closeMenu"
         >
@@ -901,7 +926,11 @@ useEventListener(window, 'keydown', (e) => {
     </footer>
     <dialog
       ref="dlg"
-      :class="{ 'rights-dialog': panel === '聲明' }"
+      :class="{ 'rights-dialog': panel === '聲明', closing }"
+      @pointerdown.capture="startedOnBackdrop = onBackdrop($event)"
+      @pointercancel="startedOnBackdrop = false"
+      @click="handleDialogClick"
+      @cancel.prevent="closeDialog"
       aria-labelledby="heading"
       :aria-describedby="panel === '回報問題' ? 'issue-note' : undefined"
     >
@@ -909,7 +938,7 @@ useEventListener(window, 'keydown', (e) => {
         <MessageCircle v-if="panel === '回報問題'" aria-hidden="true" />
         <strong id="heading">{{ headings[panel] }}</strong>
         <div class="grow" />
-        <button title="關閉" @click="dlg?.close()"><X /></button>
+        <button title="關閉" @click="closeDialog()"><X /></button>
       </div>
       <div class="body">
         <CopyrightNotice v-if="panel === '聲明'" />
@@ -924,7 +953,7 @@ useEventListener(window, 'keydown', (e) => {
                 aria-hidden="true"
               />
             </a>
-            <button class="primary" autofocus @click="dlg?.close()">
+            <button class="primary" autofocus @click="closeDialog()">
               開始練習
             </button>
           </div>
@@ -937,7 +966,7 @@ useEventListener(window, 'keydown', (e) => {
             :aria-pressed="theme === k"
             @click="
               theme = k;
-              dlg?.close();
+              closeDialog();
             "
           >
             <i :class="k" />{{ name }}
@@ -974,7 +1003,7 @@ useEventListener(window, 'keydown', (e) => {
             </button>
           </template>
           <p v-else>不播放音訊，只練習歌詞和燈光。</p>
-          <button class="primary" @click="dlg?.close()">完成</button>
+          <button class="primary" @click="closeDialog()">完成</button>
         </template>
         <template v-if="panel === '設定'">
           <label v-if="editingEnabled"
