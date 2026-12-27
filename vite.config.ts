@@ -7,6 +7,7 @@ export default defineConfig(({ command, mode, isPreview }) => {
   return {
     define: { __CHEER_EDITOR__: JSON.stringify(editor) },
     base: './',
+    server: { host: isPreview ? 'localhost' : '0.0.0.0' },
     plugins: [
       vue(),
       editor && lyricsWriter(),
