@@ -67,6 +67,8 @@ const Editor = canEdit
   : null;
 import {
   voices,
+  type Line,
+  fillMissingReadings,
   phrases,
   spotlight,
   migrate,
@@ -118,8 +120,19 @@ const {
 } = useUpdate(pause);
 const production = import.meta.env.PROD;
 const theme = useStorage('hb-theme', 'space'),
-  rom = useStorage('hb-rom', true),
   side = useStorage('hb-side', 'all');
+const aids = ['羅馬拼音', '中文空耳', '無輔助'] as const;
+const aid = useStorage<(typeof aids)[number]>(
+  'hb-lyric-aid',
+  useStorage('hb-rom', true, undefined, { writeDefaults: false }).value
+    ? '羅馬拼音'
+    : '無輔助',
+);
+const nextAid = computed(() => aids[(aids.indexOf(aid.value) + 1) % aids.length]);
+function hint(line: Line) {
+  if (aid.value === '中文空耳') return line.soramimi ?? '';
+  return aid.value === '羅馬拼音' && line.rom !== line.text ? line.rom : '';
+}
 const themes = { space: '深色宇宙', white: '白晝紅線', anime: '動漫星空' };
 const roles: Record<string, string> = {
   lead: 'ikura',
@@ -152,6 +165,7 @@ const data = canEdit
 
 if (canEdit && data.value.some((r) => r.id === -1))
   data.value = migrate(data.value);
+if (canEdit) fillMissingReadings(data.value, base.value);
 const rows = computed(() =>
   data.value.map(summary).sort((a, b) => a.start - b.start),
 );
@@ -258,7 +272,7 @@ function follow() {
   browsing.value = false;
   nextTick(center);
 }
-watch([idx, rom], () => nextTick(center));
+watch([idx, aid], () => nextTick(center));
 const compactHeader = useMediaQuery(
   '(max-width: 800px), (orientation: landscape) and (max-height: 560px)',
 );
@@ -406,7 +420,7 @@ async function restore(e: Event) {
   try {
     const v = migrate(JSON.parse(await input.files![0].text()));
     if (!validSheet(v, base.value)) throw Error();
-    data.value = v;
+    data.value = fillMissingReadings(v, base.value);
     editorKey.value++;
     message.value = '已匯入時間軸';
   } catch {
@@ -685,9 +699,16 @@ useEventListener(window, 'keydown', (e) => {
           <button class="roma" :aria-pressed="browsing" @click="toggleLyrics()">
             {{ browsing ? '回到分部' : '全詞' }}
           </button>
-          <button class="roma" :aria-pressed="rom" @click="rom = !rom">
-            Aa <span>羅馬拼音</span></button
-          ><button
+          <button
+            class="lyric-aid"
+            :class="{ enabled: aid !== '無輔助' }"
+            :title="'切換至' + nextAid"
+            :aria-label="aid + '，切換至' + nextAid"
+            @click="aid = nextAid"
+          >
+            <span aria-hidden="true">Aa</span>{{ aid }}
+          </button>
+          <button
             v-if="editingEnabled"
             title="歌詞校正"
             @click="edit(current)"
@@ -740,10 +761,7 @@ useEventListener(window, 'keydown', (e) => {
                   :title="'定位 ' + phrase.text"
                 >
                   <strong lang="ja">{{ phrase.text }}</strong>
-                  <small
-                    v-if="rom && phrase.rom && phrase.rom !== phrase.text"
-                    >{{ phrase.rom }}</small
-                  >
+                  <small v-if="hint(phrase)">{{ hint(phrase) }}</small>
                 </button>
                 <span v-if="!spot.lines.length">—</span>
               </div>
@@ -776,7 +794,7 @@ useEventListener(window, 'keydown', (e) => {
                         line.text
                       }}</em
                     >
-                    <span v-if="rom && line.rom">{{ line.rom }}</span>
+                    <span v-if="hint(line)">{{ hint(line) }}</span>
                   </template>
                 </template>
               </template>
@@ -788,10 +806,8 @@ useEventListener(window, 'keydown', (e) => {
                   >
                   {{ clock(r.start) }}</small
                 >
-                <strong lang="ja">{{ r.jp }}</strong><span
-                  v-if="rom && r.jp !== r.rom"
-                  >{{ r.rom }}</span
-                >
+                <strong lang="ja">{{ r.jp }}</strong>
+                <span v-if="aid === '羅馬拼音' && r.jp !== r.rom">{{ r.rom }}</span>
                 <em v-if="r.cue && r.jp !== r.cue"
                   >{{ r.enter > r.start ? '接尾' : roles[r.part] }} ·
                   {{ r.cue }}</em

@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import defaults from '../src/song.json' with { type: 'json' };
 import {
   voices,
+  fillMissingReadings,
   phrases,
   spotlight,
   migrate,
@@ -155,4 +156,49 @@ test('split rejects invalid time and cut, arrays validate every entry', () => {
   const row = summary({ ...song[1], lanes });
   assert.deepEqual([row.start, row.end], [0, 4]);
   assert.equal(spotlight(phrases([row], 'girl'), 2).lines.length, 2);
+});
+
+test('all published lines store their own reading and old drafts inherit it', () => {
+  const draft = structuredClone(defaults);
+  for (const row of draft) {
+    for (const voice of voices) {
+      for (const line of linesOf(lanesFor(row)[voice])) {
+        assert.equal(typeof line.soramimi, 'string');
+        delete line.soramimi;
+      }
+    }
+  }
+  assert.deepEqual(fillMissingReadings(draft, defaults), defaults);
+});
+
+test('draft upgrade preserves custom readings, blanks, timing and changed lyrics', () => {
+  const rows = structuredClone(defaults);
+  const { girl, boy } = rows.find(r => r.id === -2).lanes;
+  girl[0].soramimi = '';
+  boy[0].soramimi = '自己的空耳';
+  boy[0].start += 0.1;
+  const expected = structuredClone(rows);
+  assert.deepEqual(fillMissingReadings(rows, defaults), expected);
+  delete girl[0].soramimi;
+  girl[0].text = '另一句';
+  fillMissingReadings(rows, defaults);
+  assert.equal(girl[0].soramimi, '');
+});
+
+test('individual overrides survive export, allow blank hints and split independently', () => {
+  const rows = structuredClone(defaults);
+  const { girl, boy } = rows.find(r => r.id === -2).lanes;
+  const original = boy[0].soramimi;
+  girl[0].soramimi = '嗚～ 喔～';
+  assert.ok(validSheet(rows, defaults));
+  assert.equal(JSON.parse(JSON.stringify(girl[0])).soramimi, '嗚～ 喔～');
+  assert.equal(boy[0].soramimi, original);
+  const [a, b] = splitLine(girl[0], 16, 3, 3, 2);
+  assert.deepEqual([a.soramimi, b.soramimi], ['嗚～', '喔～']);
+  girl[0].soramimi = '';
+  assert.ok(validSheet(rows, defaults));
+  for (const invalid of [42, null, '字'.repeat(500)]) {
+    girl[0].soramimi = invalid;
+    assert.equal(validSheet(rows, defaults), false);
+  }
 });

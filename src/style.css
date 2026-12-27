@@ -707,6 +707,10 @@ dialog {
   width: 22px;
   height: 22px;
 }
+.top .lyric-aid.enabled {
+  color: var(--accent);
+  background: var(--wash);
+}
 .top button {
   color: var(--sub);
   font-size: 12px;
@@ -1774,7 +1778,7 @@ dialog::backdrop {
     flex-basis: 52px;
     gap: 1px;
   }
-  .top .roma span {
+  .top .lyric-aid span {
     display: none;
   }
 }

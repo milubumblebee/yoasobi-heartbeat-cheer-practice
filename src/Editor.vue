@@ -57,7 +57,7 @@ async function saveProject() {
   if (saving.value || invalid.value.length || split.value) return;
   if (
     !window.confirm(
-      '將三個聲部的歌詞與時間寫入 src/song.json？這會取代專案預設歌詞，不包含個人播放設定。',
+      '將三個聲部的歌詞、拼音、空耳與時間寫入 src/song.json？這會取代專案預設歌詞，不包含個人播放設定。',
     )
   )
     return;
@@ -95,6 +95,7 @@ async function saveProject() {
   }
 }
 const names = { lead: '主唱', girl: '女聲', boy: '男聲' };
+const lyricFields = { text: '歌詞', rom: '羅馬拼音', soramimi: '中文空耳' };
 const bounds = ['start', 'end'] as const;
 const editor = ref<HTMLElement>();
 const focused = ref(props.initial);
@@ -104,7 +105,8 @@ const clone = <T,>(x: T): T => JSON.parse(JSON.stringify(x));
 // The draft order stays fixed while timestamps change. Only valid lanes reach the player.
 let serial = 0;
 function item(line: Line, saved: Line | null = line) {
-  return { uid: ++serial, line: clone(line), saved: clone(saved) };
+  const draft: Line = { ...line, soramimi: line.soramimi ?? '' };
+  return { uid: ++serial, line: draft, saved: clone(saved) };
 }
 type Item = ReturnType<typeof item>;
 function make(r: Row) {
@@ -150,7 +152,13 @@ function persist(b: Block, it: Item) {
   it.saved = clone(it.line);
   publish(b);
 }
-const split = ref<{ uid: number; cut: number; at: number; romCut?: number }>();
+const split = ref<{
+  uid: number;
+  cut: number;
+  at: number;
+  romCut?: number;
+  soramimiCut?: number;
+}>();
 function checkpoint(l: Lane) {
   split.value = undefined;
   l.history.push(clone(l.items));
@@ -229,7 +237,8 @@ function beginSplit(it: Item) {
     (document.getElementById(id + it.uid) as HTMLInputElement)
       ?.selectionStart ?? 0;
   const c = caret('text'),
-    r = caret('rom');
+    r = caret('rom'),
+    h = caret('soramimi');
   const mid = Math.round((line.start + line.end) * 50) / 100;
   const at =
     rawTime.value > line.start && rawTime.value < line.end
@@ -243,6 +252,7 @@ function beginSplit(it: Item) {
       c > 0 && c < line.text.length
         ? c
         : chars.slice(0, Math.ceil(chars.length / 2)).join('').length,
+    soramimiCut: h > 0 && h < (line.soramimi?.length ?? 0) ? h : undefined,
     romCut: r > 0 && r < line.rom.length ? r : undefined,
   };
 }
@@ -250,7 +260,7 @@ function preview(it: Item) {
   const s = split.value;
   if (!s || s.uid !== it.uid || !validLine(it.line, duration)) return;
   try {
-    return splitLine(it.line, s.at, s.cut, s.romCut);
+    return splitLine(it.line, s.at, s.cut, s.romCut, s.soramimiCut);
   } catch {
     return;
   }
@@ -486,10 +496,12 @@ watch(
               </button>
             </div>
             <div class="edit-grid">
-              <div v-for="field in ['text', 'rom'] as const" :key="field">
-                <label :for="field + it.uid">{{
-                  field === 'text' ? '歌詞' : '羅馬拼音'
-                }}</label>
+              <div
+                v-for="(label, field) in lyricFields"
+                :key="field"
+                class="lyric-field"
+              >
+                <label :for="field + it.uid">{{ label }}</label>
                 <input
                   :id="field + it.uid"
                   v-model="it.line[field]"
@@ -536,11 +548,12 @@ watch(
                 min="1"
                 :max="it.line.text.length - 1"
                 v-model.number="split.cut"
-                @input="split.romCut = undefined"
+                @input="split.romCut = split.soramimiCut = undefined"
               />
               <div class="preview" v-if="preview(it)">
                 <div v-for="(piece, j) in preview(it)" :key="j">
                   {{ piece.text }}<small>{{ piece.rom }}</small>
+                  <small>{{ piece.soramimi }}</small>
                 </div>
               </div>
               <small class="warning" v-else
@@ -713,6 +726,9 @@ button:disabled {
 svg.lucide {
   width: 15px;
   height: 15px;
+}
+.lyric-field {
+  grid-column: 1 / -1;
 }
 .edit-grid {
   display: grid;

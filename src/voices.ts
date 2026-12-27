@@ -1,5 +1,12 @@
 export const duration = 337;
-export type Line = { text: string; rom: string; start: number; end: number };
+export type Line = {
+  text: string;
+  rom: string;
+  soramimi?: string;
+  start: number;
+  end: number;
+};
+
 export type Lanes = Record<Voice, Line | Line[] | null>;
 export type Row = {
   id: number;
@@ -14,14 +21,7 @@ export type Row = {
 };
 export const voices = ['lead', 'girl', 'boy'] as const;
 export type Voice = (typeof voices)[number];
-export type Phrase = {
-  row: Row;
-  index: number;
-  start: number;
-  end: number;
-  text: string;
-  rom: string;
-};
+export type Phrase = Line & { row: Row; index: number };
 const response: Record<string, string> = {
   うるさくて: 'Urusakute',
   'ah-ah-ah → 触れて': 'Ah-ah-ah → furete',
@@ -69,6 +69,8 @@ export function validLine(l: Line, limit: number) {
     l.text.length < 500 &&
     typeof l.rom === 'string' &&
     l.rom.length < 500 &&
+    (l.soramimi === undefined ||
+      (typeof l.soramimi === 'string' && l.soramimi.length < 500)) &&
     Number.isFinite(l.start) &&
     Number.isFinite(l.end) &&
     l.start >= 0 &&
@@ -85,6 +87,7 @@ export function splitLine(
   at: number,
   cut: number,
   romCut?: number,
+  soramimiCut?: number,
 ): [Line, Line] {
   if (!Number.isFinite(at) || at <= line.start || at >= line.end)
     throw new RangeError('拆分時間必須介於開始與結束之間');
@@ -99,22 +102,28 @@ export function splitLine(
   )
     throw new RangeError('請將游標放在兩段歌詞之間');
   const ratio = cut / line.text.length;
-  const spaces = Array.from(line.rom.matchAll(/\s+/g), (m) => m.index!);
-  const guess = ratio * line.rom.length;
-  const boundary =
-    romCut ??
-    spaces.sort((a, b) => Math.abs(a - guess) - Math.abs(b - guess))[0] ??
-    Math.round(guess);
+  function splitHint(value: string, cursor?: number) {
+    const spaces = Array.from(value.matchAll(/\s+/g), (m) => m.index);
+    const guess = ratio * value.length;
+    const boundary = cursor ??
+      spaces.sort((a, b) => Math.abs(a - guess) - Math.abs(b - guess))[0] ??
+      Math.round(guess);
+    return [value.slice(0, boundary).trimEnd(), value.slice(boundary).trimStart()];
+  }
+  const rom = splitHint(line.rom, romCut);
+  const soramimi = splitHint(line.soramimi ?? '', soramimiCut);
   return [
     {
       text: left,
-      rom: line.rom.slice(0, boundary).trimEnd(),
+      rom: rom[0],
+      soramimi: soramimi[0],
       start: line.start,
       end: at,
     },
     {
       text: right,
-      rom: line.rom.slice(boundary).trimStart(),
+      rom: rom[1],
+      soramimi: soramimi[1],
       start: at,
       end: line.end,
     },
@@ -209,6 +218,27 @@ export function migrate(sheet: Row[]) {
   const intro = cleaned.find((r) => r.id === 0);
   if (intro?.end === 6.72) intro.end = 14.73;
   return cleaned;
+}
+
+// Upgrade local drafts and imports only. Never replace an edit, even an empty hint.
+export function fillMissingReadings(sheet: Row[], base: Row[]) {
+  const originals = new Map(base.map((row) => [row.id, row]));
+  for (const row of sheet) {
+    const original = originals.get(row.id);
+    if (!original?.lanes || row.part === 'music') continue;
+    row.lanes ??= lanesFor(row);
+    for (const voice of voices) {
+      const source = linesOf(original.lanes[voice]);
+      linesOf(row.lanes[voice]).forEach((line, index) => {
+        if (line.soramimi !== undefined) return;
+        const match = source[index]?.text === line.text
+          ? source[index]
+          : source.find((item) => item.text === line.text);
+        line.soramimi = match?.soramimi ?? '';
+      });
+    }
+  }
+  return sheet;
 }
 
 export function validSheet(rows: Row[], base: Row[]) {

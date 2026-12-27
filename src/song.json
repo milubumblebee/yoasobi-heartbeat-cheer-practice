@@ -22,18 +22,20 @@
       "lead": [],
       "girl": [
         {
-          "text": "Ooh-oh",
+          "text": "Ooh-ooh",
           "start": 13.73,
           "end": 18.32,
-          "rom": "Ooh-oh"
+          "rom": "Ooh-ooh",
+          "soramimi": "嗚～嗚"
         }
       ],
       "boy": [
         {
-          "text": "Ooh-oh",
+          "text": "Ooh-ooh",
           "start": 13.73,
           "end": 18.32,
-          "rom": "Ooh-oh"
+          "rom": "Ooh-ooh",
+          "soramimi": "嗚～嗚"
         }
       ]
     }
@@ -53,7 +55,8 @@
           "text": "いつか",
           "start": 19.33,
           "end": 19.98,
-          "rom": "Itsuka"
+          "rom": "Itsuka",
+          "soramimi": "伊次卡"
         }
       ],
       "girl": [],
@@ -75,7 +78,8 @@
           "text": "心にも無い軽口で",
           "start": 19.98,
           "end": 23.43,
-          "rom": "Kokoro ni mo nai karukuchi de"
+          "rom": "Kokoro ni mo nai karukuchi de",
+          "soramimi": "摳摳囉 尼摸奈伊 卡嚕庫七得"
         }
       ],
       "girl": [],
@@ -97,7 +101,8 @@
           "text": "みだりに君を怒らせてしまったね",
           "start": 23.43,
           "end": 29.41,
-          "rom": "Midari ni kimi o okorasete shimatta ne"
+          "rom": "Midari ni kimi o okorasete shimatta ne",
+          "soramimi": "咪搭哩尼 奇咪喔 喔摳拉色貼 西嘛・他捏"
         }
       ],
       "girl": [],
@@ -119,7 +124,8 @@
           "text": "「ごめんね」さえ言い出せなかった",
           "start": 29.41,
           "end": 33.27,
-          "rom": "Gomen ne sae iidasenakatta"
+          "rom": "Gomen ne sae iidasenakatta",
+          "soramimi": "勾咩恩捏 撒欸 伊伊搭色那咖・他"
         }
       ],
       "girl": [],
@@ -141,7 +147,8 @@
           "text": "この心臓の音がうるさくて",
           "start": 33.27,
           "end": 38.19,
-          "rom": "Kono shinzou no oto ga urusakute"
+          "rom": "Kono shinzou no oto ga urusakute",
+          "soramimi": "摳諾 心走哦諾 喔偷嘎 烏嚕撒庫貼"
         }
       ],
       "girl": [
@@ -149,13 +156,15 @@
           "text": "Woo-Woo",
           "rom": "Woo-Woo",
           "start": 34.81,
-          "end": 36.42
+          "end": 36.42,
+          "soramimi": "嗚～嗚"
         },
         {
           "text": "うるさくて",
           "rom": "Urusakute",
           "start": 36.42,
-          "end": 38.63
+          "end": 38.63,
+          "soramimi": "烏嚕撒庫貼"
         }
       ],
       "boy": [
@@ -163,13 +172,15 @@
           "text": "Woo-Woo",
           "rom": "Woo-Woo",
           "start": 34.81,
-          "end": 36.42
+          "end": 36.42,
+          "soramimi": "嗚～嗚"
         },
         {
           "text": "うるさくて",
           "rom": "Urusakute",
           "start": 36.42,
-          "end": 38.63
+          "end": 38.63,
+          "soramimi": "烏嚕撒庫貼"
         }
       ]
     }
@@ -189,7 +200,8 @@
           "text": "いつだっけ",
           "start": 38.19,
           "end": 39.5,
-          "rom": "Itsu dakke"
+          "rom": "Itsu dakke",
+          "soramimi": "伊次 搭・ㄎㄟ"
         }
       ],
       "girl": [],
@@ -211,7 +223,8 @@
           "text": "これ以上は止めにしようと",
           "start": 39.5,
           "end": 43.1,
-          "rom": "Kore ijou wa yame ni shiyou to"
+          "rom": "Kore ijou wa yame ni shiyou to",
+          "soramimi": "摳咧 以揪哦 哇 亞咩尼 西優～偷"
         }
       ],
       "girl": [
@@ -219,7 +232,8 @@
           "text": "Woo~",
           "start": 40.31,
           "end": 42.29,
-          "rom": "Woo~"
+          "rom": "Woo~",
+          "soramimi": "嗚～"
         }
       ],
       "boy": [
@@ -227,7 +241,8 @@
           "text": "Woo~",
           "start": 40.31,
           "end": 42.29,
-          "rom": "Woo~"
+          "rom": "Woo~",
+          "soramimi": "嗚～"
         }
       ]
     }
@@ -247,7 +262,8 @@
           "text": "組み上げてきた積み木を手放した",
           "start": 43.1,
           "end": 48.64,
-          "rom": "Kumiagete kita tsumiki o tebanashita"
+          "rom": "Kumiagete kita tsumiki o tebanashita",
+          "soramimi": "庫咪阿給貼 奇他 次咪奇喔 貼巴那西他"
         }
       ],
       "girl": [
@@ -255,7 +271,8 @@
           "text": "Woo~",
           "start": 44.02,
           "end": 48.22,
-          "rom": "Woo~"
+          "rom": "Woo~",
+          "soramimi": "嗚～"
         }
       ],
       "boy": [
@@ -263,7 +280,8 @@
           "text": "Woo~",
           "start": 44.02,
           "end": 48.22,
-          "rom": "Woo~"
+          "rom": "Woo~",
+          "soramimi": "嗚～"
         }
       ]
     }
@@ -283,7 +301,8 @@
           "text": "鼓動に揺れた指先に触れて",
           "start": 48.64,
           "end": 53.21,
-          "rom": "Kodou ni yureta yubisaki ni furete"
+          "rom": "Kodou ni yureta yubisaki ni furete",
+          "soramimi": "摳豆哦 尼 優咧他 優比撒奇尼 呼咧貼"
         }
       ],
       "girl": [
@@ -291,13 +310,15 @@
           "text": "ah-ah-ah",
           "start": 50.08,
           "end": 52.34,
-          "rom": "Ah-ah-ah"
+          "rom": "Ah-ah-ah",
+          "soramimi": "啊 啊 啊"
         },
         {
           "text": "触れて",
           "rom": "furete",
           "start": 53.4,
-          "end": 56.53
+          "end": 56.53,
+          "soramimi": "呼咧貼"
         }
       ],
       "boy": [
@@ -305,13 +326,15 @@
           "text": "ah-ah-ah",
           "start": 50.08,
           "end": 52.34,
-          "rom": "Ah-ah-ah"
+          "rom": "Ah-ah-ah",
+          "soramimi": "啊 啊 啊"
         },
         {
           "text": "触れて",
           "rom": "furete",
           "start": 53.4,
-          "end": 56.53
+          "end": 56.53,
+          "soramimi": "呼咧貼"
         }
       ]
     }
@@ -331,7 +354,8 @@
           "text": "崩れてしまう前にと",
           "start": 53.21,
           "end": 56.53,
-          "rom": "Kuzurete shimau mae ni to"
+          "rom": "Kuzurete shimau mae ni to",
+          "soramimi": "庫租咧貼 西嘛嗚 麻欸尼偷"
         }
       ],
       "girl": [],
@@ -353,7 +377,8 @@
           "text": "そう 悩みの種は",
           "start": 56.53,
           "end": 58.92,
-          "rom": "Sou nayami no tane wa"
+          "rom": "Sou nayami no tane wa",
+          "soramimi": "搜～ 那呀咪諾 他捏哇"
         }
       ],
       "girl": [
@@ -361,7 +386,8 @@
           "text": "そう 悩みの種は",
           "start": 56.53,
           "end": 58.92,
-          "rom": "Sou nayami no tane wa"
+          "rom": "Sou nayami no tane wa",
+          "soramimi": "搜～ 那呀咪諾 他捏哇"
         }
       ],
       "boy": []
@@ -382,7 +408,8 @@
           "text": "いつも",
           "start": 58.92,
           "end": 59.56,
-          "rom": "Itsumo"
+          "rom": "Itsumo",
+          "soramimi": "伊次摸"
         }
       ],
       "girl": [
@@ -390,7 +417,8 @@
           "text": "いつも",
           "start": 58.92,
           "end": 59.56,
-          "rom": "Itsumo"
+          "rom": "Itsumo",
+          "soramimi": "伊次摸"
         }
       ],
       "boy": []
@@ -413,7 +441,8 @@
           "text": "いつも",
           "start": 59.68,
           "end": 60.36,
-          "rom": "Itsumo"
+          "rom": "Itsumo",
+          "soramimi": "伊次摸"
         }
       ]
     }
@@ -433,7 +462,8 @@
           "text": "誰かのことと",
           "start": 60.23,
           "end": 62.51,
-          "rom": "Dareka no koto to"
+          "rom": "Dareka no koto to",
+          "soramimi": "搭咧卡諾 摳偷偷"
         }
       ],
       "girl": [
@@ -441,7 +471,8 @@
           "text": "誰かのことと",
           "start": 60.23,
           "end": 62.51,
-          "rom": "Dareka no koto to"
+          "rom": "Dareka no koto to",
+          "soramimi": "搭咧卡諾 摳偷偷"
         }
       ],
       "boy": []
@@ -462,7 +493,8 @@
           "text": "明日のことと",
           "start": 62.51,
           "end": 63.72,
-          "rom": "Ashita no koto to"
+          "rom": "Ashita no koto to",
+          "soramimi": "阿西他諾 摳偷偷"
         }
       ],
       "girl": [],
@@ -471,7 +503,8 @@
           "text": "明日のことと",
           "start": 62.51,
           "end": 63.72,
-          "rom": "Ashita no koto to"
+          "rom": "Ashita no koto to",
+          "soramimi": "阿西他諾 摳偷偷"
         }
       ]
     }
@@ -491,7 +524,8 @@
           "text": "未来のこと",
           "start": 63.72,
           "end": 65.11,
-          "rom": "Mirai no koto"
+          "rom": "Mirai no koto",
+          "soramimi": "咪來諾 摳偷"
         }
       ],
       "girl": [
@@ -499,7 +533,8 @@
           "text": "未来の",
           "start": 63.72,
           "end": 64.7,
-          "rom": "Mirai no"
+          "rom": "Mirai no",
+          "soramimi": "咪來諾"
         }
       ],
       "boy": [
@@ -507,7 +542,8 @@
           "text": "未来のこと",
           "rom": "Mirai no koto",
           "start": 63.72,
-          "end": 65.11
+          "end": 65.11,
+          "soramimi": "咪來諾 摳偷"
         }
       ]
     }
@@ -527,7 +563,8 @@
           "text": "ばかりだ",
           "start": 65.11,
           "end": 66.63,
-          "rom": "Bakari da"
+          "rom": "Bakari da",
+          "soramimi": "巴卡哩搭"
         }
       ],
       "girl": [],
@@ -536,7 +573,8 @@
           "text": "ばかりだ",
           "start": 65.11,
           "end": 66.63,
-          "rom": "Bakari da"
+          "rom": "Bakari da",
+          "soramimi": "巴卡哩搭"
         }
       ]
     }
@@ -556,7 +594,8 @@
           "text": "ねえ 考えるほど駆け足で",
           "start": 66.63,
           "end": 69.71,
-          "rom": "Nee kangaeru hodo kakeashi de"
+          "rom": "Nee kangaeru hodo kakeashi de",
+          "soramimi": "捏～ 康嘎欸嚕 厚豆 卡ㄎㄟ阿西得"
         }
       ],
       "girl": [
@@ -564,7 +603,8 @@
           "text": "ねえ 考えるほど駆け足で",
           "start": 66.63,
           "end": 69.71,
-          "rom": "Nee kangaeru hodo kakeashi de"
+          "rom": "Nee kangaeru hodo kakeashi de",
+          "soramimi": "捏～ 康嘎欸嚕 厚豆 卡ㄎㄟ阿西得"
         }
       ],
       "boy": []
@@ -585,7 +625,8 @@
           "text": "脈打つリズム",
           "start": 69.71,
           "end": 71.68,
-          "rom": "Myakuutsu rizumu"
+          "rom": "Myakuutsu rizumu",
+          "soramimi": "喵庫嗚次 哩租姆"
         }
       ],
       "girl": [
@@ -593,7 +634,8 @@
           "text": "脈打つリズム",
           "start": 69.71,
           "end": 71.68,
-          "rom": "Myakuutsu rizumu"
+          "rom": "Myakuutsu rizumu",
+          "soramimi": "喵庫嗚次 哩租姆"
         }
       ],
       "boy": []
@@ -614,7 +656,8 @@
           "text": "もっと上手に",
           "start": 71.68,
           "end": 73.81,
-          "rom": "Motto jouzu ni"
+          "rom": "Motto jouzu ni",
+          "soramimi": "摸・偷 揪～租尼"
         }
       ],
       "girl": [
@@ -622,7 +665,8 @@
           "text": "もっと上手に",
           "start": 71.68,
           "end": 73.81,
-          "rom": "Motto jouzu ni"
+          "rom": "Motto jouzu ni",
+          "soramimi": "摸・偷 揪～租尼"
         }
       ],
       "boy": []
@@ -643,7 +687,8 @@
           "text": "もっと綺麗に",
           "start": 74.48,
           "end": 76.16,
-          "rom": "Motto kirei ni"
+          "rom": "Motto kirei ni",
+          "soramimi": "摸・偷 奇咧～尼"
         }
       ],
       "girl": [],
@@ -652,7 +697,8 @@
           "text": "もっと綺麗に",
           "start": 74.48,
           "end": 76.16,
-          "rom": "Motto kirei ni"
+          "rom": "Motto kirei ni",
+          "soramimi": "摸・偷 奇咧～尼"
         }
       ]
     }
@@ -672,7 +718,8 @@
           "text": "刻めたら",
           "start": 76.16,
           "end": 79.33,
-          "rom": "Kizametara"
+          "rom": "Kizametara",
+          "soramimi": "奇雜咩他拉"
         }
       ],
       "girl": [
@@ -680,7 +727,8 @@
           "text": "刻めたら",
           "start": 76.16,
           "end": 79.33,
-          "rom": "Kizametara"
+          "rom": "Kizametara",
+          "soramimi": "奇雜咩他拉"
         }
       ],
       "boy": [
@@ -688,7 +736,8 @@
           "text": "たら",
           "start": 77.7,
           "end": 79.33,
-          "rom": "tara"
+          "rom": "tara",
+          "soramimi": "他拉"
         }
       ]
     }
@@ -708,7 +757,8 @@
           "text": "足がすくんでしまっても",
           "start": 80.75,
           "end": 83.68,
-          "rom": "Ashi ga sukunde shimatte mo"
+          "rom": "Ashi ga sukunde shimatte mo",
+          "soramimi": "阿西嘎 斯昆得 西嘛・貼摸"
         }
       ],
       "girl": [],
@@ -730,7 +780,8 @@
           "text": "声が震えても",
           "start": 83.68,
           "end": 85.79,
-          "rom": "Koe ga furuete mo"
+          "rom": "Koe ga furuete mo",
+          "soramimi": "摳欸嘎 呼嚕欸貼摸"
         }
       ],
       "girl": [],
@@ -752,7 +803,8 @@
           "text": "お構いなし",
           "start": 85.79,
           "end": 87.73,
-          "rom": "Okamainashi"
+          "rom": "Okamainashi",
+          "soramimi": "喔卡麥那西"
         }
       ],
       "girl": [
@@ -760,7 +812,8 @@
           "text": "Ah ~~",
           "start": 86.76,
           "end": 89.16,
-          "rom": "Ah ~~"
+          "rom": "Ah ~~",
+          "soramimi": "啊～～"
         }
       ],
       "boy": [
@@ -768,7 +821,8 @@
           "text": "Ah ~~",
           "start": 86.76,
           "end": 89.16,
-          "rom": "Ah ~~"
+          "rom": "Ah ~~",
+          "soramimi": "啊～～"
         }
       ]
     }
@@ -788,7 +842,8 @@
           "text": "心は置き去りのままで",
           "start": 87.73,
           "end": 93.15,
-          "rom": "Kokoro wa okizari no mama de"
+          "rom": "Kokoro wa okizari no mama de",
+          "soramimi": "摳摳囉哇 喔奇雜哩諾 麻麻得"
         }
       ],
       "girl": [
@@ -796,7 +851,8 @@
           "text": "ままで",
           "start": 91.57,
           "end": 93.66,
-          "rom": "Mama de"
+          "rom": "Mama de",
+          "soramimi": "麻麻得"
         }
       ],
       "boy": [
@@ -804,7 +860,8 @@
           "text": "ままで",
           "start": 91.57,
           "end": 93.66,
-          "rom": "Mama de"
+          "rom": "Mama de",
+          "soramimi": "麻麻得"
         }
       ]
     }
@@ -824,7 +881,8 @@
           "text": "加速していくビート",
           "start": 93.15,
           "end": 95.57,
-          "rom": "Kasoku shite iku biito"
+          "rom": "Kasoku shite iku biito",
+          "soramimi": "卡搜庫 西貼伊庫 比～偷"
         }
       ],
       "girl": [
@@ -832,7 +890,8 @@
           "text": "Woo~",
           "start": 95.34,
           "end": 96.91,
-          "rom": "Woo~"
+          "rom": "Woo~",
+          "soramimi": "嗚～"
         }
       ],
       "boy": [
@@ -840,7 +899,8 @@
           "text": "Woo~",
           "start": 95.34,
           "end": 96.91,
-          "rom": "Woo~"
+          "rom": "Woo~",
+          "soramimi": "嗚～"
         }
       ]
     }
@@ -860,7 +920,8 @@
           "text": "まだ準備も出来ていないのに",
           "start": 95.57,
           "end": 99.08,
-          "rom": "Mada junbi mo dekite inai no ni"
+          "rom": "Mada junbi mo dekite inai no ni",
+          "soramimi": "嘛搭 準比摸 得奇貼 伊奈諾尼"
         }
       ],
       "girl": [],
@@ -882,7 +943,8 @@
           "text": "右向け右の通りに",
           "start": 100.12,
           "end": 103.7,
-          "rom": "Migi muke migi no toori ni"
+          "rom": "Migi muke migi no toori ni",
+          "soramimi": "咪基 姆ㄎㄟ 咪基諾 偷～哩尼"
         }
       ],
       "girl": [
@@ -890,7 +952,8 @@
           "text": "右向け右の通りに",
           "start": 100.12,
           "end": 103.7,
-          "rom": "Migi muke migi no toori ni"
+          "rom": "Migi muke migi no toori ni",
+          "soramimi": "咪基 姆ㄎㄟ 咪基諾 偷～哩尼"
         }
       ],
       "boy": [
@@ -898,7 +961,8 @@
           "text": "右向け右の通りに",
           "start": 100.12,
           "end": 103.7,
-          "rom": "Migi muke migi no toori ni"
+          "rom": "Migi muke migi no toori ni",
+          "soramimi": "咪基 姆ㄎㄟ 咪基諾 偷～哩尼"
         }
       ]
     }
@@ -918,7 +982,8 @@
           "text": "はみ出さないように",
           "start": 103.7,
           "end": 105.58,
-          "rom": "Hamidasanai you ni"
+          "rom": "Hamidasanai you ni",
+          "soramimi": "哈咪搭撒奈 優～尼"
         }
       ],
       "girl": [
@@ -926,7 +991,8 @@
           "text": "はみ出さないように",
           "start": 103.7,
           "end": 105.58,
-          "rom": "Hamidasanai you ni"
+          "rom": "Hamidasanai you ni",
+          "soramimi": "哈咪搭撒奈 優～尼"
         }
       ],
       "boy": [
@@ -934,7 +1000,8 @@
           "text": "はみ出さないように",
           "start": 103.7,
           "end": 105.58,
-          "rom": "Hamidasanai you ni"
+          "rom": "Hamidasanai you ni",
+          "soramimi": "哈咪搭撒奈 優～尼"
         }
       ]
     }
@@ -954,7 +1021,8 @@
           "text": "揃えられた僕を取り残したままで",
           "start": 105.58,
           "end": 112.96,
-          "rom": "Soroerareta boku o torinokoshita mama de"
+          "rom": "Soroerareta boku o torinokoshita mama de",
+          "soramimi": "搜囉欸拉咧他 波庫喔 偷哩諾摳西他 麻麻得"
         }
       ],
       "girl": [
@@ -962,7 +1030,8 @@
           "text": "揃えられた僕を取り残したままで",
           "start": 105.58,
           "end": 112.96,
-          "rom": "Soroerareta boku o torinokoshita mama de"
+          "rom": "Soroerareta boku o torinokoshita mama de",
+          "soramimi": "搜囉欸拉咧他 波庫喔 偷哩諾摳西他 麻麻得"
         }
       ],
       "boy": [
@@ -970,7 +1039,8 @@
           "text": "揃えられた僕を取り残したままで",
           "start": 105.58,
           "end": 112.96,
-          "rom": "Soroerareta boku o torinokoshita mama de"
+          "rom": "Soroerareta boku o torinokoshita mama de",
+          "soramimi": "搜囉欸拉咧他 波庫喔 偷哩諾摳西他 麻麻得"
         }
       ]
     }
@@ -990,7 +1060,8 @@
           "text": "加速する日々よ",
           "start": 112.96,
           "end": 115.36,
-          "rom": "Kasoku suru hibi yo"
+          "rom": "Kasoku suru hibi yo",
+          "soramimi": "卡搜庫 斯嚕 嘻比唷"
         }
       ],
       "girl": [
@@ -998,7 +1069,8 @@
           "text": "加速する日々よ",
           "start": 112.96,
           "end": 115.36,
-          "rom": "Kasoku suru hibi yo"
+          "rom": "Kasoku suru hibi yo",
+          "soramimi": "卡搜庫 斯嚕 嘻比唷"
         }
       ],
       "boy": [
@@ -1006,7 +1078,8 @@
           "text": "加速する日々よ",
           "start": 112.96,
           "end": 115.36,
-          "rom": "Kasoku suru hibi yo"
+          "rom": "Kasoku suru hibi yo",
+          "soramimi": "卡搜庫 斯嚕 嘻比唷"
         }
       ]
     }
@@ -1026,7 +1099,8 @@
           "text": "どんな風に歩いていたっけ",
           "start": 115.36,
           "end": 119.05,
-          "rom": "Donna fuu ni aruite ita kke"
+          "rom": "Donna fuu ni aruite ita kke",
+          "soramimi": "東那 呼～尼 阿嚕伊貼 伊他・ㄎㄟ"
         }
       ],
       "girl": [
@@ -1034,7 +1108,8 @@
           "text": "どんな風に歩いていたっけ",
           "start": 115.36,
           "end": 119.05,
-          "rom": "Donna fuu ni aruite ita kke"
+          "rom": "Donna fuu ni aruite ita kke",
+          "soramimi": "東那 呼～尼 阿嚕伊貼 伊他・ㄎㄟ"
         }
       ],
       "boy": [
@@ -1042,7 +1117,8 @@
           "text": "どんな風に歩いていたっけ",
           "start": 115.36,
           "end": 119.05,
-          "rom": "Donna fuu ni aruite ita kke"
+          "rom": "Donna fuu ni aruite ita kke",
+          "soramimi": "東那 呼～尼 阿嚕伊貼 伊他・ㄎㄟ"
         }
       ]
     }
@@ -1063,7 +1139,8 @@
           "text": "tu ru tu",
           "start": 119.28,
           "end": 120.29,
-          "rom": "tu ru tu"
+          "rom": "tu ru tu",
+          "soramimi": "嘟 嚕 嘟"
         }
       ],
       "boy": [
@@ -1071,7 +1148,8 @@
           "text": "tu ru tu",
           "start": 119.28,
           "end": 120.29,
-          "rom": "tu ru tu"
+          "rom": "tu ru tu",
+          "soramimi": "嘟 嚕 嘟"
         }
       ]
     }
@@ -1091,7 +1169,8 @@
           "text": "どんな僕が僕だったっけ",
           "start": 120.26,
           "end": 124.86,
-          "rom": "Donna boku ga boku datta kke"
+          "rom": "Donna boku ga boku datta kke",
+          "soramimi": "東那 波庫嘎 波庫 搭・他・ㄎㄟ"
         }
       ],
       "girl": [
@@ -1099,7 +1178,8 @@
           "text": "だったっけー",
           "start": 122.46,
           "end": 124.86,
-          "rom": "Datta kke"
+          "rom": "Datta kke",
+          "soramimi": "搭・他・ㄎㄟ～"
         }
       ],
       "boy": [
@@ -1107,7 +1187,8 @@
           "text": "だったっけー",
           "start": 122.46,
           "end": 124.86,
-          "rom": "Datta kke"
+          "rom": "Datta kke",
+          "soramimi": "搭・他・ㄎㄟ～"
         }
       ]
     }
@@ -1127,7 +1208,8 @@
           "text": "Ah-ah-ah",
           "rom": "Ah-ah-ah",
           "start": 124.89,
-          "end": 129.41
+          "end": 129.41,
+          "soramimi": "啊 啊 啊"
         }
       ],
       "girl": [],
@@ -1150,7 +1232,8 @@
           "text": "ずっと遠くに見ていた",
           "start": 126.76,
           "end": 131.34,
-          "rom": "Zutto tooku ni mite ita"
+          "rom": "Zutto tooku ni mite ita",
+          "soramimi": "租・偷 偷～庫尼 咪貼伊他"
         }
       ],
       "boy": [
@@ -1158,7 +1241,8 @@
           "text": "ずっと遠くに見ていた",
           "start": 126.76,
           "end": 131.34,
-          "rom": "Zutto tooku ni mite ita"
+          "rom": "Zutto tooku ni mite ita",
+          "soramimi": "租・偷 偷～庫尼 咪貼伊他"
         }
       ]
     }
@@ -1179,7 +1263,8 @@
           "text": "ずっと先の未来は",
           "start": 131.34,
           "end": 135.93,
-          "rom": "Zutto saki no mirai wa"
+          "rom": "Zutto saki no mirai wa",
+          "soramimi": "租・偷 撒奇諾 咪來哇"
         }
       ],
       "boy": [
@@ -1187,7 +1272,8 @@
           "text": "ずっと先の未来は",
           "start": 131.34,
           "end": 135.93,
-          "rom": "Zutto saki no mirai wa"
+          "rom": "Zutto saki no mirai wa",
+          "soramimi": "租・偷 撒奇諾 咪來哇"
         }
       ]
     }
@@ -1208,7 +1294,8 @@
           "text": "ずっと近くに来ていた",
           "start": 136.68,
           "end": 141.18,
-          "rom": "Zutto chikaku ni kite ita"
+          "rom": "Zutto chikaku ni kite ita",
+          "soramimi": "租・偷 七卡庫尼 奇貼伊他"
         }
       ],
       "boy": [
@@ -1216,7 +1303,8 @@
           "text": "ずっと近くに来ていた",
           "start": 136.68,
           "end": 141.18,
-          "rom": "Zutto chikaku ni kite ita"
+          "rom": "Zutto chikaku ni kite ita",
+          "soramimi": "租・偷 七卡庫尼 奇貼伊他"
         }
       ]
     }
@@ -1237,7 +1325,8 @@
           "text": "ずっとずっと",
           "start": 141.18,
           "end": 146.53,
-          "rom": "Zutto zutto"
+          "rom": "Zutto zutto",
+          "soramimi": "租・偷 租・偷"
         }
       ],
       "boy": [
@@ -1245,7 +1334,8 @@
           "text": "ずっとずっと",
           "start": 141.18,
           "end": 146.53,
-          "rom": "Zutto zutto"
+          "rom": "Zutto zutto",
+          "soramimi": "租・偷 租・偷"
         }
       ]
     }
@@ -1273,18 +1363,20 @@
       "lead": [],
       "girl": [
         {
-          "text": "Ooh-oh",
+          "text": "Ooh-ooh",
           "start": 149.55,
           "end": 159.75,
-          "rom": "Ooh-oh"
+          "rom": "Ooh-ooh",
+          "soramimi": "嗚～嗚"
         }
       ],
       "boy": [
         {
-          "text": "Ooh-oh",
+          "text": "Ooh-ooh",
           "start": 149.55,
           "end": 159.75,
-          "rom": "Ooh-oh"
+          "rom": "Ooh-ooh",
+          "soramimi": "嗚～嗚"
         }
       ]
     }
@@ -1305,7 +1397,8 @@
           "text": "Ah-ah-ah",
           "start": 160.73,
           "end": 165.3,
-          "rom": "Ah-ah-ah"
+          "rom": "Ah-ah-ah",
+          "soramimi": "啊 啊 啊"
         }
       ],
       "boy": [
@@ -1313,7 +1406,8 @@
           "text": "Ah-ah-ah",
           "start": 160.73,
           "end": 165.3,
-          "rom": "Ah-ah-ah"
+          "rom": "Ah-ah-ah",
+          "soramimi": "啊 啊 啊"
         }
       ]
     }
@@ -1333,7 +1427,8 @@
           "text": "本当に大事なことは",
           "start": 164.79,
           "end": 167.67,
-          "rom": "Hontou ni daiji na koto wa"
+          "rom": "Hontou ni daiji na koto wa",
+          "soramimi": "轟偷～尼 呆基那 摳偷哇"
         }
       ],
       "girl": [],
@@ -1342,7 +1437,8 @@
           "text": "本当に",
           "start": 166.67,
           "end": 169.46,
-          "rom": "Hontou ni"
+          "rom": "Hontou ni",
+          "soramimi": "轟偷～尼"
         }
       ]
     }
@@ -1362,7 +1458,8 @@
           "text": "いつも",
           "start": 167.67,
           "end": 168.36,
-          "rom": "Itsumo"
+          "rom": "Itsumo",
+          "soramimi": "伊次摸"
         }
       ],
       "girl": [
@@ -1370,7 +1467,8 @@
           "text": "誰も",
           "start": 168.62,
           "end": 169.26,
-          "rom": "Dare mo"
+          "rom": "Dare mo",
+          "soramimi": "搭咧摸"
         }
       ],
       "boy": []
@@ -1391,7 +1489,8 @@
           "text": "教えてくれない",
           "start": 169.15,
           "end": 171.33,
-          "rom": "Oshiete kurenai"
+          "rom": "Oshiete kurenai",
+          "soramimi": "喔西欸貼 庫咧奈"
         }
       ],
       "girl": [],
@@ -1400,7 +1499,8 @@
           "text": "誰もー",
           "start": 170.24,
           "end": 173.34,
-          "rom": "Dare mo"
+          "rom": "Dare mo",
+          "soramimi": "搭咧摸～"
         }
       ]
     }
@@ -1420,7 +1520,8 @@
           "text": "これからのこと",
           "start": 171.33,
           "end": 172.78,
-          "rom": "Kore kara no koto"
+          "rom": "Kore kara no koto",
+          "soramimi": "摳咧卡拉諾 摳偷"
         }
       ],
       "girl": [],
@@ -1442,7 +1543,8 @@
           "text": "肝心なとこ",
           "start": 172.78,
           "end": 174.82,
-          "rom": "Kanjin na toko"
+          "rom": "Kanjin na toko",
+          "soramimi": "勘金那 偷摳"
         }
       ],
       "girl": [
@@ -1450,7 +1552,8 @@
           "text": "肝心なとこ",
           "start": 174.09,
           "end": 177.14,
-          "rom": "Kanjin na toko"
+          "rom": "Kanjin na toko",
+          "soramimi": "勘金那 偷摳"
         }
       ],
       "boy": [
@@ -1458,7 +1561,8 @@
           "text": "肝心なとこ",
           "start": 174.09,
           "end": 177.14,
-          "rom": "Kanjin na toko"
+          "rom": "Kanjin na toko",
+          "soramimi": "勘金那 偷摳"
         }
       ]
     }
@@ -1478,7 +1582,8 @@
           "text": "今も考えれば考えるほど",
           "start": 174.82,
           "end": 178.78,
-          "rom": "Ima mo kangaereba kangaeru hodo"
+          "rom": "Ima mo kangaereba kangaeru hodo",
+          "soramimi": "伊嘛摸 康嘎欸咧巴 康嘎欸嚕 厚豆"
         }
       ],
       "girl": [
@@ -1486,7 +1591,8 @@
           "text": "ほど",
           "start": 178.52,
           "end": 178.78,
-          "rom": "Hodo"
+          "rom": "Hodo",
+          "soramimi": "厚豆"
         }
       ],
       "boy": [
@@ -1494,7 +1600,8 @@
           "text": "ほど",
           "start": 178.52,
           "end": 178.78,
-          "rom": "Hodo"
+          "rom": "Hodo",
+          "soramimi": "厚豆"
         }
       ]
     }
@@ -1514,7 +1621,8 @@
           "text": "分からなくて",
           "start": 178.78,
           "end": 180.69,
-          "rom": "Wakaranakute"
+          "rom": "Wakaranakute",
+          "soramimi": "哇卡拉那庫貼"
         }
       ],
       "girl": [
@@ -1522,7 +1630,8 @@
           "text": "分からなくて",
           "start": 178.78,
           "end": 180.69,
-          "rom": "Wakaranakute"
+          "rom": "Wakaranakute",
+          "soramimi": "哇卡拉那庫貼"
         }
       ],
       "boy": [
@@ -1530,7 +1639,8 @@
           "text": "分からなくて",
           "start": 178.78,
           "end": 180.69,
-          "rom": "Wakaranakute"
+          "rom": "Wakaranakute",
+          "soramimi": "哇卡拉那庫貼"
         }
       ]
     }
@@ -1550,7 +1660,8 @@
           "text": "もっと格好良く",
           "start": 180.69,
           "end": 182.84,
-          "rom": "Motto kakkoyoku"
+          "rom": "Motto kakkoyoku",
+          "soramimi": "摸・偷 卡・摳唷庫"
         }
       ],
       "girl": [
@@ -1558,7 +1669,8 @@
           "text": "もっと格好良く",
           "start": 180.69,
           "end": 182.84,
-          "rom": "Motto kakkoyoku"
+          "rom": "Motto kakkoyoku",
+          "soramimi": "摸・偷 卡・摳唷庫"
         }
       ],
       "boy": [
@@ -1566,7 +1678,8 @@
           "text": "もっと格好良く",
           "start": 180.69,
           "end": 182.84,
-          "rom": "Motto kakkoyoku"
+          "rom": "Motto kakkoyoku",
+          "soramimi": "摸・偷 卡・摳唷庫"
         }
       ]
     }
@@ -1586,7 +1699,8 @@
           "text": "もっと胸張って",
           "start": 183.33,
           "end": 184.95,
-          "rom": "Motto mune hatte"
+          "rom": "Motto mune hatte",
+          "soramimi": "摸・偷 姆捏 哈・貼"
         }
       ],
       "girl": [
@@ -1594,7 +1708,8 @@
           "text": "もっと胸張って",
           "start": 183.33,
           "end": 184.95,
-          "rom": "Motto mune hatte"
+          "rom": "Motto mune hatte",
+          "soramimi": "摸・偷 姆捏 哈・貼"
         }
       ],
       "boy": [
@@ -1602,7 +1717,8 @@
           "text": "もっと胸張って",
           "start": 183.33,
           "end": 184.95,
-          "rom": "Motto mune hatte"
+          "rom": "Motto mune hatte",
+          "soramimi": "摸・偷 姆捏 哈・貼"
         }
       ]
     }
@@ -1622,7 +1738,8 @@
           "text": "進めたら",
           "start": 184.95,
           "end": 188.57,
-          "rom": "Susumetara"
+          "rom": "Susumetara",
+          "soramimi": "速速咩他拉"
         }
       ],
       "girl": [],
@@ -1645,7 +1762,8 @@
           "text": "足がすくんでしまっても",
           "start": 189.57,
           "end": 192.42,
-          "rom": "Ashi ga sukunde shimatte mo"
+          "rom": "Ashi ga sukunde shimatte mo",
+          "soramimi": "阿西嘎 斯昆得 西嘛・貼摸"
         }
       ],
       "boy": [
@@ -1653,7 +1771,8 @@
           "text": "足がすくんでしまっても",
           "start": 189.57,
           "end": 192.42,
-          "rom": "Ashi ga sukunde shimatte mo"
+          "rom": "Ashi ga sukunde shimatte mo",
+          "soramimi": "阿西嘎 斯昆得 西嘛・貼摸"
         }
       ]
     }
@@ -1674,7 +1793,8 @@
           "text": "声が震えても",
           "start": 192.42,
           "end": 194.64,
-          "rom": "Koe ga furuete mo"
+          "rom": "Koe ga furuete mo",
+          "soramimi": "摳欸嘎 呼嚕欸貼摸"
         }
       ],
       "boy": [
@@ -1682,7 +1802,8 @@
           "text": "声が震えても",
           "start": 192.42,
           "end": 194.64,
-          "rom": "Koe ga furuete mo"
+          "rom": "Koe ga furuete mo",
+          "soramimi": "摳欸嘎 呼嚕欸貼摸"
         }
       ]
     }
@@ -1703,7 +1824,8 @@
           "text": "お構いなし",
           "start": 194.64,
           "end": 196.79,
-          "rom": "Okamainashi"
+          "rom": "Okamainashi",
+          "soramimi": "喔卡嘛伊那西"
         }
       ],
       "boy": [
@@ -1711,7 +1833,8 @@
           "text": "お構いなし",
           "start": 194.64,
           "end": 196.79,
-          "rom": "Okamainashi"
+          "rom": "Okamainashi",
+          "soramimi": "喔卡嘛伊那西"
         }
       ]
     }
@@ -1732,7 +1855,8 @@
           "text": "心は置き去りのままで",
           "start": 196.79,
           "end": 202.12,
-          "rom": "Kokoro wa okizari no mama de"
+          "rom": "Kokoro wa okizari no mama de",
+          "soramimi": "摳摳囉哇 喔奇雜哩諾 麻麻得"
         }
       ],
       "boy": [
@@ -1740,7 +1864,8 @@
           "text": "心は置き去りのままで",
           "start": 196.79,
           "end": 202.12,
-          "rom": "Kokoro wa okizari no mama de"
+          "rom": "Kokoro wa okizari no mama de",
+          "soramimi": "摳摳囉哇 喔奇雜哩諾 麻麻得"
         }
       ]
     }
@@ -1761,7 +1886,8 @@
           "text": "加速していくビート",
           "start": 202.12,
           "end": 204.41,
-          "rom": "Kasoku shite iku biito"
+          "rom": "Kasoku shite iku biito",
+          "soramimi": "卡搜庫 西貼伊庫 比～偷"
         }
       ],
       "boy": [
@@ -1769,7 +1895,8 @@
           "text": "加速していくビート",
           "start": 202.12,
           "end": 204.41,
-          "rom": "Kasoku shite iku biito"
+          "rom": "Kasoku shite iku biito",
+          "soramimi": "卡搜庫 西貼伊庫 比～偷"
         }
       ]
     }
@@ -1790,7 +1917,8 @@
           "text": "張り裂けてしまいそうだ",
           "start": 204.41,
           "end": 207.97,
-          "rom": "Harisakete shimai sou da"
+          "rom": "Harisakete shimai sou da",
+          "soramimi": "哈哩撒ㄎㄟ貼 西嘛伊 搜～搭"
         }
       ],
       "boy": [
@@ -1798,7 +1926,8 @@
           "text": "張り裂けてしまいそうだ",
           "start": 204.41,
           "end": 207.97,
-          "rom": "Harisakete shimai sou da"
+          "rom": "Harisakete shimai sou da",
+          "soramimi": "哈哩撒ㄎㄟ貼 西嘛伊 搜～搭"
         }
       ]
     }
@@ -1818,7 +1947,8 @@
           "text": "喉につかえた「ごめんね」",
           "start": 209.12,
           "end": 211.59,
-          "rom": "Nodo ni tsukaeta gomen ne"
+          "rom": "Nodo ni tsukaeta gomen ne",
+          "soramimi": "諾豆尼 次卡欸他 勾咩恩捏"
         }
       ],
       "girl": [
@@ -1826,7 +1956,8 @@
           "text": "Ah~ah",
           "start": 210.36,
           "end": 214.97,
-          "rom": "Ah~ah"
+          "rom": "Ah~ah",
+          "soramimi": "啊～啊"
         }
       ],
       "boy": [
@@ -1834,7 +1965,8 @@
           "text": "Ah~ah",
           "start": 210.36,
           "end": 214.97,
-          "rom": "Ah~ah"
+          "rom": "Ah~ah",
+          "soramimi": "啊～啊"
         }
       ]
     }
@@ -1854,7 +1986,8 @@
           "text": "揺れ動く指先",
           "start": 211.59,
           "end": 214.6,
-          "rom": "Yureugoku yubisaki"
+          "rom": "Yureugoku yubisaki",
+          "soramimi": "優咧烏勾庫 優比撒奇"
         }
       ],
       "girl": [
@@ -1862,7 +1995,8 @@
           "text": "Ah 延續",
           "start": 215.42,
           "end": 217.72,
-          "rom": ""
+          "rom": "",
+          "soramimi": "啊～～"
         }
       ],
       "boy": [
@@ -1870,7 +2004,8 @@
           "text": "Ah 延續",
           "start": 215.42,
           "end": 217.72,
-          "rom": ""
+          "rom": "",
+          "soramimi": "啊～～"
         }
       ]
     }
@@ -1890,7 +2025,8 @@
           "text": "いつも思えばこの胸の奥が",
           "start": 214.6,
           "end": 219.69,
-          "rom": "Itsumo omoeba kono mune no oku ga"
+          "rom": "Itsumo omoeba kono mune no oku ga",
+          "soramimi": "伊次摸 喔摸欸巴 摳諾 姆捏諾 喔庫嘎"
         }
       ],
       "girl": [
@@ -1898,7 +2034,8 @@
           "text": "胸の奥が",
           "start": 217.72,
           "end": 219.67,
-          "rom": "Mune no oku ga"
+          "rom": "Mune no oku ga",
+          "soramimi": "姆捏諾 喔庫嘎"
         }
       ],
       "boy": [
@@ -1906,7 +2043,8 @@
           "text": "胸の奥が",
           "start": 217.72,
           "end": 219.67,
-          "rom": "Mune no oku ga"
+          "rom": "Mune no oku ga",
+          "soramimi": "姆捏諾 喔庫嘎"
         }
       ]
     }
@@ -1926,7 +2064,8 @@
           "text": "痛いほど脈打つのは",
           "start": 219.69,
           "end": 223.51,
-          "rom": "Itai hodo myakuutsu no wa"
+          "rom": "Itai hodo myakuutsu no wa",
+          "soramimi": "伊呆 厚豆 喵庫嗚次 諾哇"
         }
       ],
       "girl": [
@@ -1934,7 +2073,8 @@
           "text": "Ah",
           "start": 220.85,
           "end": 223.39,
-          "rom": ""
+          "rom": "",
+          "soramimi": "啊"
         }
       ],
       "boy": [
@@ -1942,7 +2082,8 @@
           "text": "Ah",
           "start": 220.85,
           "end": 223.39,
-          "rom": ""
+          "rom": "",
+          "soramimi": "啊"
         }
       ]
     }
@@ -1962,7 +2103,8 @@
           "text": "かけがえないものに",
           "start": 223.51,
           "end": 226.56,
-          "rom": "Kakegaenai mono ni"
+          "rom": "Kakegaenai mono ni",
+          "soramimi": "卡ㄎㄟ嘎欸奈 摸諾尼"
         }
       ],
       "girl": [
@@ -1970,7 +2112,8 @@
           "text": "Ah 漸強",
           "start": 223.39,
           "end": 230.87,
-          "rom": ""
+          "rom": "",
+          "soramimi": "啊～↗"
         }
       ],
       "boy": [
@@ -1978,7 +2121,8 @@
           "text": "Ah 漸強",
           "start": 223.39,
           "end": 230.87,
-          "rom": ""
+          "rom": "",
+          "soramimi": "啊～↗"
         }
       ]
     }
@@ -1999,7 +2143,8 @@
           "text": "愛するべきものに",
           "start": 226.01,
           "end": 228.68,
-          "rom": "Aisuru beki mono ni"
+          "rom": "Aisuru beki mono ni",
+          "soramimi": "愛斯嚕 貝奇 摸諾尼"
         }
       ],
       "boy": [
@@ -2007,7 +2152,8 @@
           "text": "愛するべきものに",
           "start": 226.01,
           "end": 228.68,
-          "rom": "Aisuru beki mono ni"
+          "rom": "Aisuru beki mono ni",
+          "soramimi": "愛斯嚕 貝奇 摸諾尼"
         }
       ]
     }
@@ -2027,7 +2173,8 @@
           "text": "触れた瞬間ばかりだ",
           "start": 228.45,
           "end": 235.03,
-          "rom": "Fureta shunkan bakari da"
+          "rom": "Fureta shunkan bakari da",
+          "soramimi": "呼咧他 須嗯卡嗯 巴卡哩搭"
         }
       ],
       "girl": [
@@ -2035,7 +2182,8 @@
           "text": "ばかりだー Ah",
           "start": 230.87,
           "end": 235.03,
-          "rom": "Bakari da Ah"
+          "rom": "Bakari da Ah",
+          "soramimi": "巴卡哩搭～ 啊"
         }
       ],
       "boy": [
@@ -2043,7 +2191,8 @@
           "text": "ばかりだー Ah",
           "start": 230.87,
           "end": 235.03,
-          "rom": "Bakari da Ah"
+          "rom": "Bakari da Ah",
+          "soramimi": "巴卡哩搭～ 啊"
         }
       ]
     }
@@ -2063,7 +2212,8 @@
           "text": "きっと",
           "start": 236.19,
           "end": 237.23,
-          "rom": "Kitto"
+          "rom": "Kitto",
+          "soramimi": "奇・偷"
         }
       ],
       "girl": [],
@@ -2085,7 +2235,8 @@
           "text": "飛び跳ねる心臓が 鳴らした音は",
           "start": 237.23,
           "end": 241.68,
-          "rom": "Tobihaneru shinzou ga narashita oto wa"
+          "rom": "Tobihaneru shinzou ga narashita oto wa",
+          "soramimi": "偷比哈捏嚕 心走～嘎 那拉西他 喔偷哇"
         }
       ],
       "girl": [
@@ -2093,7 +2244,8 @@
           "text": "鳴らした音は",
           "start": 239.43,
           "end": 241.68,
-          "rom": "Narashita oto wa"
+          "rom": "Narashita oto wa",
+          "soramimi": "那拉西他 喔偷哇"
         }
       ],
       "boy": [
@@ -2101,7 +2253,8 @@
           "text": "鳴らした音は",
           "start": 239.43,
           "end": 241.68,
-          "rom": "Narashita oto wa"
+          "rom": "Narashita oto wa",
+          "soramimi": "那拉西他 喔偷哇"
         }
       ]
     }
@@ -2121,7 +2274,8 @@
           "text": "僕にとって本当に大切なものを",
           "start": 241.68,
           "end": 249.01,
-          "rom": "Boku ni totte hontou ni taisetsu na mono o"
+          "rom": "Boku ni totte hontou ni taisetsu na mono o",
+          "soramimi": "波庫尼 偷喔貼 轟嗯偷 尼 他伊色次那 摸諾喔"
         }
       ],
       "girl": [
@@ -2129,7 +2283,8 @@
           "text": "僕にとって本当に大切なものを",
           "start": 241.68,
           "end": 249.01,
-          "rom": "Boku ni totte hontou ni taisetsu na mono o"
+          "rom": "Boku ni totte hontou ni taisetsu na mono o",
+          "soramimi": "波庫尼 偷喔貼 轟嗯偷 尼 他伊色次那 摸諾喔"
         }
       ],
       "boy": [
@@ -2137,7 +2292,8 @@
           "text": "僕にとって本当に大切なものを",
           "start": 241.68,
           "end": 249.01,
-          "rom": "Boku ni totte hontou ni taisetsu na mono o"
+          "rom": "Boku ni totte hontou ni taisetsu na mono o",
+          "soramimi": "波庫尼 偷喔貼 轟嗯偷 尼 他伊色次那 摸諾喔"
         }
       ]
     }
@@ -2157,7 +2313,8 @@
           "text": "教えてくれていたんだずっと",
           "start": 249.01,
           "end": 252.99,
-          "rom": "Oshiete kurete ita n da zutto"
+          "rom": "Oshiete kurete ita n da zutto",
+          "soramimi": "喔西欸貼 庫咧貼 伊他恩搭 租・偷"
         }
       ],
       "girl": [
@@ -2165,7 +2322,8 @@
           "text": "教えてくれていたんだずっと",
           "start": 249.01,
           "end": 252.99,
-          "rom": "Oshiete kurete ita n da zutto"
+          "rom": "Oshiete kurete ita n da zutto",
+          "soramimi": "喔西欸貼 庫咧貼 伊他恩搭 租・偷"
         }
       ],
       "boy": [
@@ -2173,7 +2331,8 @@
           "text": "教えてくれていたんだずっと",
           "start": 249.01,
           "end": 252.99,
-          "rom": "Oshiete kurete ita n da zutto"
+          "rom": "Oshiete kurete ita n da zutto",
+          "soramimi": "喔西欸貼 庫咧貼 伊他恩搭 租・偷"
         }
       ]
     }
@@ -2193,7 +2352,8 @@
           "text": "いつだって",
           "start": 252.99,
           "end": 254.98,
-          "rom": "Itsu datte"
+          "rom": "Itsu datte",
+          "soramimi": "伊次 搭・貼"
         }
       ],
       "girl": [
@@ -2201,7 +2361,8 @@
           "text": "いつだって",
           "start": 252.99,
           "end": 254.98,
-          "rom": "Itsu datte"
+          "rom": "Itsu datte",
+          "soramimi": "伊次 搭・貼"
         }
       ],
       "boy": [
@@ -2209,7 +2370,8 @@
           "text": "いつだって",
           "start": 252.99,
           "end": 254.98,
-          "rom": "Itsu datte"
+          "rom": "Itsu datte",
+          "soramimi": "伊次 搭・貼"
         }
       ]
     }
@@ -2229,7 +2391,8 @@
           "text": "誰かに貼られた「らしさ」は要らない",
           "start": 255.74,
           "end": 261.07,
-          "rom": "Dareka ni harareta rashisa wa iranai"
+          "rom": "Dareka ni harareta rashisa wa iranai",
+          "soramimi": "搭咧卡尼 哈拉咧他 拉西撒哇 伊拉那伊"
         }
       ],
       "girl": [
@@ -2237,7 +2400,8 @@
           "text": "Ah",
           "start": 256.99,
           "end": 264.49,
-          "rom": ""
+          "rom": "",
+          "soramimi": "啊"
         }
       ],
       "boy": [
@@ -2245,7 +2409,8 @@
           "text": "Ah",
           "start": 256.99,
           "end": 264.49,
-          "rom": ""
+          "rom": "",
+          "soramimi": "啊"
         }
       ]
     }
@@ -2265,7 +2430,8 @@
           "text": "どこまでも 響け僕のハートビート",
           "start": 261.07,
           "end": 266.07,
-          "rom": "Doko made mo hibike boku no haato biito"
+          "rom": "Doko made mo hibike boku no haato biito",
+          "soramimi": "豆摳嘛得摸 嘻比ㄎㄟ 波庫諾 哈～偷 比～偷"
         }
       ],
       "girl": [
@@ -2273,13 +2439,15 @@
           "text": "(唱大聲!!🔊) どこまでも 響け僕の",
           "start": 261.07,
           "end": 264.49,
-          "rom": "(唱大聲!!🔊) Doko made mo hibike boku no"
+          "rom": "(唱大聲!!🔊) Doko made mo hibike boku no",
+          "soramimi": "豆摳嘛得摸 嘻比ㄎㄟ 波庫諾"
         },
         {
           "text": "(再大聲!!🔊) ハートビート",
           "rom": "(再大聲!!🔊) haato biito",
           "start": 264.49,
-          "end": 266.03
+          "end": 266.03,
+          "soramimi": "哈～偷 比～偷"
         }
       ],
       "boy": [
@@ -2287,13 +2455,15 @@
           "text": "(唱大聲!!🔊) どこまでも 響け僕の",
           "start": 261.07,
           "end": 264.49,
-          "rom": "(唱大聲!!🔊) Doko made mo hibike boku no"
+          "rom": "(唱大聲!!🔊) Doko made mo hibike boku no",
+          "soramimi": "豆摳嘛得摸 嘻比ㄎㄟ 波庫諾"
         },
         {
           "text": "(再大聲!!🔊) ハートビート",
           "rom": "(再大聲!!🔊) haato biito",
           "start": 264.49,
-          "end": 266.03
+          "end": 266.03,
+          "soramimi": "哈～偷 比～偷"
         }
       ]
     }
@@ -2313,7 +2483,8 @@
           "text": "誰でもない 自分の証",
           "start": 266.07,
           "end": 271.27,
-          "rom": "Dare demo nai jibun no akashi"
+          "rom": "Dare demo nai jibun no akashi",
+          "soramimi": "搭咧得摸那伊 基奔嗯 諾 阿卡西"
         }
       ],
       "girl": [
@@ -2321,7 +2492,8 @@
           "text": "Ah",
           "start": 266.29,
           "end": 271.27,
-          "rom": "Ah"
+          "rom": "Ah",
+          "soramimi": "啊"
         }
       ],
       "boy": [
@@ -2329,7 +2501,8 @@
           "text": "Ah",
           "start": 266.29,
           "end": 271.27,
-          "rom": "Ah"
+          "rom": "Ah",
+          "soramimi": "啊"
         }
       ]
     }
@@ -2349,7 +2522,8 @@
           "text": "誇らしく鳴らせ",
           "start": 271.27,
           "end": 274.79,
-          "rom": "Hokorashiku narase"
+          "rom": "Hokorashiku narase",
+          "soramimi": "厚摳拉西庫 那拉色"
         }
       ],
       "girl": [
@@ -2357,7 +2531,8 @@
           "text": "誇らしく鳴らせ",
           "start": 271.27,
           "end": 274.79,
-          "rom": "Hokorashiku narase"
+          "rom": "Hokorashiku narase",
+          "soramimi": "厚摳拉西庫 那拉色"
         }
       ],
       "boy": [
@@ -2365,7 +2540,8 @@
           "text": "誇らしく鳴らせ",
           "start": 271.27,
           "end": 274.79,
-          "rom": "Hokorashiku narase"
+          "rom": "Hokorashiku narase",
+          "soramimi": "厚摳拉西庫 那拉色"
         }
       ]
     }
@@ -2386,7 +2562,8 @@
           "text": "tu ru tu",
           "start": 275.15,
           "end": 276.62,
-          "rom": "tu ru tu"
+          "rom": "tu ru tu",
+          "soramimi": "嘟 嚕 嘟"
         }
       ],
       "boy": [
@@ -2394,7 +2571,8 @@
           "text": "tu ru tu",
           "start": 275.15,
           "end": 276.62,
-          "rom": "tu ru tu"
+          "rom": "tu ru tu",
+          "soramimi": "嘟 嚕 嘟"
         }
       ]
     }
@@ -2414,7 +2592,8 @@
           "text": "張り裂けそうな",
           "start": 276.25,
           "end": 278.62,
-          "rom": "Harisake sou na"
+          "rom": "Harisake sou na",
+          "soramimi": "哈哩撒ㄎㄟ 搜～那"
         }
       ],
       "girl": [
@@ -2422,7 +2601,8 @@
           "text": "Ah",
           "start": 277.14,
           "end": 280.54,
-          "rom": ""
+          "rom": "",
+          "soramimi": "啊"
         }
       ],
       "boy": [
@@ -2430,7 +2610,8 @@
           "text": "Ah",
           "start": 277.14,
           "end": 280.54,
-          "rom": ""
+          "rom": "",
+          "soramimi": "啊"
         }
       ]
     }
@@ -2450,7 +2631,8 @@
           "text": "心で鳴らせ",
           "start": 278.62,
           "end": 283.8,
-          "rom": "Kokoro de narase"
+          "rom": "Kokoro de narase",
+          "soramimi": "摳摳囉得 那拉色"
         }
       ],
       "girl": [
@@ -2458,7 +2640,8 @@
           "text": "せー",
           "start": 280.54,
           "end": 283.8,
-          "rom": "Se"
+          "rom": "Se",
+          "soramimi": "色～"
         }
       ],
       "boy": [
@@ -2466,7 +2649,8 @@
           "text": "せー",
           "start": 280.54,
           "end": 283.8,
-          "rom": "Se"
+          "rom": "Se",
+          "soramimi": "色～"
         }
       ]
     }
@@ -2486,7 +2670,8 @@
           "text": "世界で一つの証",
           "start": 284.8,
           "end": 288.38,
-          "rom": "Sekai de hitotsu no akashi"
+          "rom": "Sekai de hitotsu no akashi",
+          "soramimi": "色開得 嘻偷次諾 阿卡西"
         }
       ],
       "girl": [
@@ -2494,7 +2679,8 @@
           "text": "世界で一つの証",
           "start": 284.8,
           "end": 288.38,
-          "rom": "Sekai de hitotsu no akashi"
+          "rom": "Sekai de hitotsu no akashi",
+          "soramimi": "色開得 嘻偷次諾 阿卡西"
         }
       ],
       "boy": [
@@ -2502,7 +2688,8 @@
           "text": "世界で一つの証",
           "start": 284.8,
           "end": 288.38,
-          "rom": "Sekai de hitotsu no akashi"
+          "rom": "Sekai de hitotsu no akashi",
+          "soramimi": "色開得 嘻偷次諾 阿卡西"
         }
       ]
     }
@@ -2522,7 +2709,8 @@
           "text": "ずっと遠くに見ていた",
           "rom": "Zutto tooku ni mite ita",
           "start": 291.38,
-          "end": 295.7
+          "end": 295.7,
+          "soramimi": "租・偷 偷～庫尼 咪貼伊他"
         }
       ],
       "girl": [
@@ -2530,13 +2718,15 @@
           "text": "ずっと遠くに見ていた",
           "start": 291.38,
           "end": 295.7,
-          "rom": "Zutto tooku ni mite ita"
+          "rom": "Zutto tooku ni mite ita",
+          "soramimi": "租・偷 偷～庫尼 咪貼伊他"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
           "start": 290.89,
-          "end": 295.7
+          "end": 295.7,
+          "soramimi": "啊～"
         }
       ],
       "boy": [
@@ -2544,13 +2734,15 @@
           "text": "ずっと遠くに見ていた",
           "start": 291.38,
           "end": 295.7,
-          "rom": "Zutto tooku ni mite ita"
+          "rom": "Zutto tooku ni mite ita",
+          "soramimi": "租・偷 偷～庫尼 咪貼伊他"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
           "start": 290.89,
-          "end": 295.7
+          "end": 295.7,
+          "soramimi": "啊～"
         }
       ]
     }
@@ -2570,7 +2762,8 @@
           "text": "ずっと先の未来は",
           "rom": "Zutto saki no mirai wa",
           "start": 295.7,
-          "end": 300.63
+          "end": 300.63,
+          "soramimi": "租・偷 撒奇諾 咪來哇"
         }
       ],
       "girl": [
@@ -2578,13 +2771,15 @@
           "text": "ずっと先の未来は",
           "start": 295.7,
           "end": 300.63,
-          "rom": "Zutto saki no mirai wa"
+          "rom": "Zutto saki no mirai wa",
+          "soramimi": "租・偷 撒奇諾 咪來哇"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
           "start": 295.7,
-          "end": 300.63
+          "end": 300.63,
+          "soramimi": "啊～"
         }
       ],
       "boy": [
@@ -2592,13 +2787,15 @@
           "text": "ずっと先の未来は",
           "start": 295.7,
           "end": 300.63,
-          "rom": "Zutto saki no mirai wa"
+          "rom": "Zutto saki no mirai wa",
+          "soramimi": "租・偷 撒奇諾 咪來哇"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
           "start": 295.7,
-          "end": 300.63
+          "end": 300.63,
+          "soramimi": "啊～"
         }
       ]
     }
@@ -2618,7 +2815,8 @@
           "text": "ずっと近くに来ている",
           "rom": "Zutto chikaku ni kite iru",
           "start": 301.15,
-          "end": 305.63
+          "end": 305.63,
+          "soramimi": "租・偷 七卡庫尼 奇貼伊嚕"
         }
       ],
       "girl": [
@@ -2626,13 +2824,15 @@
           "text": "ずっと近くに来ている",
           "start": 301.15,
           "end": 305.63,
-          "rom": "Zutto chikaku ni kite iru"
+          "rom": "Zutto chikaku ni kite iru",
+          "soramimi": "租・偷 七卡庫尼 奇貼伊嚕"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
           "start": 300.63,
-          "end": 305.63
+          "end": 305.63,
+          "soramimi": "啊～"
         }
       ],
       "boy": [
@@ -2640,13 +2840,15 @@
           "text": "ずっと近くに来ている",
           "start": 301.15,
           "end": 305.63,
-          "rom": "Zutto chikaku ni kite iru"
+          "rom": "Zutto chikaku ni kite iru",
+          "soramimi": "租・偷 七卡庫尼 奇貼伊嚕"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
           "start": 300.63,
-          "end": 305.63
+          "end": 305.63,
+          "soramimi": "啊～"
         }
       ]
     }
@@ -2666,7 +2868,8 @@
           "text": "ずっとずっと",
           "rom": "Zutto zutto",
           "start": 305.63,
-          "end": 310.25
+          "end": 310.25,
+          "soramimi": "租・偷 租・偷"
         }
       ],
       "girl": [
@@ -2674,13 +2877,15 @@
           "text": "ずっとずっと",
           "start": 305.63,
           "end": 310.25,
-          "rom": "Zutto zutto"
+          "rom": "Zutto zutto",
+          "soramimi": "租・偷 租・偷"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
           "start": 305.63,
-          "end": 310.25
+          "end": 310.25,
+          "soramimi": "啊～"
         }
       ],
       "boy": [
@@ -2688,13 +2893,15 @@
           "text": "ずっとずっと",
           "start": 305.63,
           "end": 310.25,
-          "rom": "Zutto zutto"
+          "rom": "Zutto zutto",
+          "soramimi": "租・偷 租・偷"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
           "start": 305.63,
-          "end": 310.25
+          "end": 310.25,
+          "soramimi": "啊～"
         }
       ]
     }
@@ -2714,7 +2921,8 @@
           "text": "ずっと前から僕が",
           "rom": "Zutto mae kara boku ga",
           "start": 311.01,
-          "end": 315.56
+          "end": 315.56,
+          "soramimi": "租・偷 麻欸卡拉 波庫嘎"
         }
       ],
       "girl": [
@@ -2722,13 +2930,15 @@
           "text": "ずっと前から僕が",
           "start": 311.01,
           "end": 315.56,
-          "rom": "Zutto mae kara boku ga"
+          "rom": "Zutto mae kara boku ga",
+          "soramimi": "租・偷 麻欸卡拉 波庫嘎"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
           "start": 311.01,
-          "end": 315.56
+          "end": 315.56,
+          "soramimi": "啊～"
         }
       ],
       "boy": [
@@ -2736,13 +2946,15 @@
           "text": "ずっと前から僕が",
           "start": 311.01,
           "end": 315.56,
-          "rom": "Zutto mae kara boku ga"
+          "rom": "Zutto mae kara boku ga",
+          "soramimi": "租・偷 麻欸卡拉 波庫嘎"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
           "start": 311.01,
-          "end": 315.56
+          "end": 315.56,
+          "soramimi": "啊～"
         }
       ]
     }
@@ -2762,7 +2974,8 @@
           "text": "ずっと探していたものは",
           "rom": "Zutto sagashite ita mono wa",
           "start": 315.56,
-          "end": 320.3
+          "end": 320.3,
+          "soramimi": "租・偷 撒嘎西貼 伊他 摸諾哇"
         }
       ],
       "girl": [
@@ -2770,13 +2983,15 @@
           "text": "ずっと探していたものは",
           "start": 315.56,
           "end": 320.3,
-          "rom": "Zutto sagashite ita mono wa"
+          "rom": "Zutto sagashite ita mono wa",
+          "soramimi": "租・偷 撒嘎西貼 伊他 摸諾哇"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
           "start": 315.56,
-          "end": 320.3
+          "end": 320.3,
+          "soramimi": "啊～"
         }
       ],
       "boy": [
@@ -2784,13 +2999,15 @@
           "text": "ずっと探していたものは",
           "start": 315.56,
           "end": 320.3,
-          "rom": "Zutto sagashite ita mono wa"
+          "rom": "Zutto sagashite ita mono wa",
+          "soramimi": "租・偷 撒嘎西貼 伊他 摸諾哇"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
           "start": 315.56,
-          "end": 320.3
+          "end": 320.3,
+          "soramimi": "啊～"
         }
       ]
     }
@@ -2810,7 +3027,8 @@
           "text": "ずっと近くにあったんだ",
           "rom": "Zutto chikaku ni atta n da",
           "start": 320.3,
-          "end": 325.37
+          "end": 325.37,
+          "soramimi": "租・偷 七卡庫尼 阿・他恩搭"
         }
       ],
       "girl": [
@@ -2818,13 +3036,15 @@
           "text": "ずっと近くにあったんだ",
           "start": 320.3,
           "end": 325.37,
-          "rom": "Zutto chikaku ni atta n da"
+          "rom": "Zutto chikaku ni atta n da",
+          "soramimi": "租・偷 七卡庫尼 阿・他恩搭"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
           "start": 320.3,
-          "end": 325.37
+          "end": 325.37,
+          "soramimi": "啊～"
         }
       ],
       "boy": [
@@ -2832,13 +3052,15 @@
           "text": "ずっと近くにあったんだ",
           "start": 320.3,
           "end": 325.37,
-          "rom": "Zutto chikaku ni atta n da"
+          "rom": "Zutto chikaku ni atta n da",
+          "soramimi": "租・偷 七卡庫尼 阿・他恩搭"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
           "start": 320.3,
-          "end": 325.37
+          "end": 325.37,
+          "soramimi": "啊～"
         }
       ]
     }
@@ -2858,7 +3080,8 @@
           "text": "ずっとずっと",
           "rom": "Zutto zutto",
           "start": 325.37,
-          "end": 329.1
+          "end": 329.1,
+          "soramimi": "租・偷 租・偷"
         }
       ],
       "girl": [
@@ -2866,13 +3089,15 @@
           "text": "ずっとずっと",
           "start": 325.37,
           "end": 329.1,
-          "rom": "Zutto zutto"
+          "rom": "Zutto zutto",
+          "soramimi": "租・偷 租・偷"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
           "start": 325.37,
-          "end": 329.1
+          "end": 329.1,
+          "soramimi": "啊～"
         }
       ],
       "boy": [
@@ -2880,13 +3105,15 @@
           "text": "ずっとずっと",
           "start": 325.37,
           "end": 329.1,
-          "rom": "Zutto zutto"
+          "rom": "Zutto zutto",
+          "soramimi": "租・偷 租・偷"
         },
         {
           "text": "Ah~",
           "rom": "Ah~",
           "start": 325.37,
-          "end": 329.1
+          "end": 329.1,
+          "soramimi": "啊～"
         }
       ]
     }
@@ -2906,7 +3133,8 @@
           "text": "これは始まりの合図だ",
           "start": 329.38,
           "end": 332.65,
-          "rom": "Kore wa hajimari no aizu da"
+          "rom": "Kore wa hajimari no aizu da",
+          "soramimi": "摳咧哇 哈基嘛哩諾 愛伊租搭"
         }
       ],
       "girl": [
@@ -2914,7 +3142,8 @@
           "text": "始まりの合図だ",
           "start": 330.56,
           "end": 332.65,
-          "rom": "Hajimari no aizu da"
+          "rom": "Hajimari no aizu da",
+          "soramimi": "哈基嘛哩諾 愛伊租搭"
         }
       ],
       "boy": [
@@ -2922,7 +3151,8 @@
           "text": "始まりの合図だ",
           "start": 330.56,
           "end": 332.65,
-          "rom": "Hajimari no aizu da"
+          "rom": "Hajimari no aizu da",
+          "soramimi": "哈基嘛哩諾 愛伊租搭"
         }
       ]
     }
