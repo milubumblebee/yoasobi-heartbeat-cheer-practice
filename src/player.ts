@@ -75,6 +75,25 @@ export function player() {
     hold = 0,
     prev = -1;
   const loop = ref<number[]>([]);
+  const repeatSong = useStorage('hb-repeat-song', false);
+  // Segment loops can also be started from either calibration panel.
+  watch(
+    () => loop.value.length,
+    (length) => {
+      if (length) repeatSong.value = false;
+    },
+    { flush: 'sync' },
+  );
+  function toggleRepeatSong() {
+    loop.value = [];
+    repeatSong.value = !repeatSong.value;
+  }
+  function restart() {
+    loop.value = [];
+    time.value = 0;
+    remember();
+    play();
+  }
   const urls: Record<number, string> = {};
   const offset = () => offsets.value[mode.value] || 0;
   function remember() {
@@ -190,6 +209,8 @@ export function player() {
     if (loop.value.length === 2) {
       seek(loop.value[0]);
       play();
+    } else if (repeatSong.value) {
+      restart();
     } else {
       pause();
       time.value = 0;
@@ -368,6 +389,9 @@ export function player() {
     error,
     youtube,
     loop,
+    repeatSong,
+    toggleRepeatSong,
+    restart,
     seek,
     play,
     toggle,

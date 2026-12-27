@@ -848,6 +848,15 @@ option {
   width: 21px;
   height: 21px;
 }
+.transport .restart {
+  position: relative;
+}
+.transport .restart svg:last-child {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  transform: translateX(1px);
+}
 .transport .play {
   width: 54px;
   height: 54px;
@@ -1221,7 +1230,7 @@ dialog::backdrop {
     order: -1;
     width: 100%;
     justify-content: center;
-    gap: 6vw;
+    gap: clamp(3px, calc((100vw - 288px) / 6), 24px);
   }
   .controls .right input {
     width: clamp(44px, calc(100vw - 322px), 65px);
@@ -1312,6 +1321,16 @@ dialog::backdrop {
   .controls button {
     padding: 0 4px;
   }
+}
+@media (min-width: 561px) and (max-width: 650px) and (orientation: landscape) {
+  .controls .chapter select { max-width: 65px; }
+  .controls .right select { padding-inline: 2px; }
+  .controls .right input { width: 44px; }
+  .controls button { padding-inline: 2px; }
+  .controls .five { width: 32px; }
+}
+@media (min-width: 801px) and (max-width: 900px) {
+  .controls button { padding-inline: 7px; }
 }
 @media (max-width: 380px) {
   .controls .chapter select {

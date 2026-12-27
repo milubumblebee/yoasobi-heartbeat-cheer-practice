@@ -30,6 +30,7 @@ import {
   RotateCw,
   Repeat,
   Repeat1,
+  Repeat2,
   Volume2,
   VolumeX,
   Maximize,
@@ -94,6 +95,9 @@ const {
   error,
   youtube,
   loop,
+  repeatSong,
+  toggleRepeatSong,
+  restart,
   offset,
   offsets,
   seek,
@@ -809,6 +813,17 @@ useEventListener(window, 'keydown', (e) => {
           </button>
         </div>
         <div class="transport">
+          <button
+            class="restart"
+            title="從頭播放"
+            aria-label="從頭播放"
+            @click="
+              restart();
+              follow();
+            "
+          >
+            <RotateCcw /><Play fill="currentColor" />
+          </button>
           <button title="上一句" @click="jump(rows[Math.max(0, idx - 1)])">
             <SkipBack fill="currentColor" />
           </button>
@@ -843,6 +858,14 @@ useEventListener(window, 'keydown', (e) => {
             @click="jump(rows[Math.min(rows.length - 1, idx + 1)])"
           >
             <SkipForward fill="currentColor" />
+          </button>
+          <button
+            title="單曲循環"
+            aria-label="單曲循環"
+            :aria-pressed="repeatSong"
+            @click="toggleRepeatSong"
+          >
+            <Repeat2 />
           </button>
         </div>
         <div class="right">
@@ -985,8 +1008,8 @@ useEventListener(window, 'keydown', (e) => {
                 @change="restore" /></label
           ></template>
           <p>
-            點歌詞從前兩秒開始練習，按 A–B
-            依序標記起點、終點及取消。空白鍵播放，方向鍵快轉或倒退五秒。
+            播放鍵組最左側可從頭播放，最右側可切換單曲循環。點歌詞從前兩秒開始練習，按
+            A–B 依序標記起點、終點及取消。空白鍵播放，方向鍵快轉或倒退五秒。
           </p>
           <button class="choice" @click="show('聲明')">
             <Info />著作權聲明 / 著作権について
